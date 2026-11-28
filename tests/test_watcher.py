@@ -45,6 +45,15 @@ def _raw(gid, away, home, a, h, period, clock, state, tip, status=None):
 KNICKS_TIP = "2026-11-18T00:30:00Z"  # 7:30 PM EST
 
 
+def _attach_box(game):
+    """Box score the possession model needs. Points match the scoreboard."""
+    game["box"] = {
+        "away": {"fga": 78, "fta": 22, "oreb": 10, "tov": 12, "pts": game["away_score"]},
+        "home": {"fga": 76, "fta": 20, "oreb": 9, "tov": 11, "pts": game["home_score"]},
+    }
+    return game
+
+
 class WatcherTestCase(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="nba-watch-")
@@ -65,6 +74,7 @@ class WatcherTestCase(unittest.TestCase):
         os.environ.pop("NBA_MAX_POLLS", None)
         os.environ.pop("NBA_MAX_RUNTIME_S", None)
         watcher.DRY_RUN = False
+        watcher.ALLOW_FALLBACK_LIVE_PICKS = False
         watcher._LOGGED_ONCE.clear()
 
     def tearDown(self):
@@ -74,6 +84,7 @@ class WatcherTestCase(unittest.TestCase):
             else:
                 os.environ[key] = val
         watcher.DRY_RUN = False
+        watcher.ALLOW_FALLBACK_LIVE_PICKS = False
         watcher._LOGGED_ONCE.clear()
         shutil.rmtree(self.tmp, ignore_errors=True)
 
@@ -368,11 +379,17 @@ class WatcherTestCase(unittest.TestCase):
 
         res = watcher.yen_and_frank(inside, {"total": 229.5, "over": -110, "under": -110})
         self.assertGreaterEqual(abs(res["edge"]), watcher.MIN_EDGE)
-        self.assertEqual(res["verdict"], "OVER")
+        self.assertEqual(res["verdict"], "PASS / FALLBACK MODEL")
+        self.assertIsNone(res["tier"])
         self.assertEqual(res["model"], "pace_fallback")
         self.assertEqual(res["calibration"], "UNCALIBRATED")
         self.assertEqual(res["settlement"], "full_game_including_ot")
-        card = watcher.dell_format(inside, {"total": 229.5, "over": -110, "under": -110}, res, 226.5)
+        posted = _attach_box(dict(inside))
+        play = watcher.yen_and_frank(posted, {"total": 229.5, "over": -110, "under": -110}, 226.5)
+        self.assertEqual(play["model"], "possession_estimate")
+        self.assertEqual(play["verdict"], "OVER")
+        self.assertEqual(play["tier"], "play")
+        card = watcher.dell_format(posted, {"total": 229.5, "over": -110, "under": -110}, play, 226.5)
         self.assertIn("FINAL CALL: <b>OVER 229.5</b>", card)
         self.assertIn("Total <b>229.5</b>", card)
         self.assertIn("Projected Total: <b>", card)
@@ -382,18 +399,19 @@ class WatcherTestCase(unittest.TestCase):
         self.assertNotIn("Frank's Inside Note", card)
         self.assertNotIn("pace fallback", card)
         self.assertNotIn("possession estimate", card)
+        self.assertNotIn("FALLBACK MODEL", card)
 
-        close_under = watcher.scout(_raw(
+        close_under = _attach_box(watcher.scout(_raw(
             2, "Detroit Pistons", "San Antonio Spurs", 90, 94, 4, "6:00",
-            "in_progress", "2026-11-18T01:00:00Z", "4th Qtr"))
+            "in_progress", "2026-11-18T01:00:00Z", "4th Qtr")))
         res = watcher.yen_and_frank(close_under, {"total": 230.5, "over": -112, "under": -108})
         self.assertLess(res["edge"], 0)
         self.assertEqual(res["verdict"], "PASS / NO PLAY")
         self.assertIn("close-game fouling", res["reason"])
 
-        blowout = watcher.scout(_raw(
+        blowout = _attach_box(watcher.scout(_raw(
             3, "Utah Jazz", "LA Clippers", 70, 100, 4, "6:00",
-            "in_progress", "2026-11-18T03:30:00Z", "4th Qtr"))
+            "in_progress", "2026-11-18T03:30:00Z", "4th Qtr")))
         self.assertGreaterEqual(blowout["margin"], watcher.BLOWOUT_MARGIN)
         res = watcher.yen_and_frank(blowout, {"total": 220.5, "over": -105, "under": -115})
         self.assertEqual(res["verdict"], "UNDER")
@@ -408,30 +426,31 @@ class WatcherTestCase(unittest.TestCase):
             base = watcher.yen_and_frank(game, {"total": 0, "over": -110, "under": -110})
             return {"total": base["proj"] - edge, "over": -110, "under": -110}
 
-        margin21 = watcher.scout(_raw(
+        margin21 = _attach_box(watcher.scout(_raw(
             8, "Boston Celtics", "Miami Heat", 80, 101, 4, "6:30",
-            "in_progress", KNICKS_TIP, "4th Qtr"))
+            "in_progress", KNICKS_TIP, "4th Qtr")))
         self.assertEqual(margin21["margin"], 21)
         played = watcher.yen_and_frank(margin21, _edge_line(margin21, 4.0))
         self.assertEqual(played["tier"], "play")
         self.assertEqual(played["verdict"], "OVER")
-        margin22 = watcher.scout(_raw(
+        margin22 = _attach_box(watcher.scout(_raw(
             8, "Boston Celtics", "Miami Heat", 80, 102, 4, "6:30",
-            "in_progress", KNICKS_TIP, "4th Qtr"))
+            "in_progress", KNICKS_TIP, "4th Qtr")))
         vetoed = watcher.yen_and_frank(margin22, _edge_line(margin22, 4.0))
         self.assertEqual(vetoed["verdict"], "PASS / NO PLAY")
         self.assertIn("blowout contradicts OVER", vetoed["reason"])
 
-        lean = watcher.yen_and_frank(inside, _edge_line(inside, 3.2))
+        lean = watcher.yen_and_frank(posted, _edge_line(posted, 3.2))
+        self.assertEqual(lean["model"], "possession_estimate")
         self.assertEqual(lean["tier"], "lean")
-        self.assertIn("⚠️ LEAN: <b>OVER", watcher.dell_format(inside, {"total": lean["proj"] - 3.2, "over": -110, "under": -110}, lean))
-        soft = watcher.yen_and_frank(inside, _edge_line(inside, 2.9))
+        self.assertIn("⚠️ LEAN: <b>OVER", watcher.dell_format(posted, {"total": lean["proj"] - 3.2, "over": -110, "under": -110}, lean))
+        soft = watcher.yen_and_frank(posted, _edge_line(posted, 2.9))
         self.assertIsNone(soft["tier"])
         self.assertEqual(soft["verdict"], "PASS / NO PLAY")
 
-        late_q3 = watcher.scout(_raw(
+        late_q3 = _attach_box(watcher.scout(_raw(
             8, "Boston Celtics", "Miami Heat", 90, 88, 3, "1:30",
-            "in_progress", KNICKS_TIP, "3rd Qtr"))
+            "in_progress", KNICKS_TIP, "3rd Qtr")))
         self.assertTrue(late_q3["in_q3_late"])
         self.assertFalse(late_q3["in_window"])
         self.assertEqual([n for n, _ in watcher.checkpoint_names(watcher.scout(_raw(
@@ -551,9 +570,9 @@ class WatcherTestCase(unittest.TestCase):
         self.assertEqual(live_st["odds_calls"], 2)
 
     def test_second_eval_and_cap(self):
-        g = watcher.scout(_raw(
+        g = _attach_box(watcher.scout(_raw(
             7, "Boston Celtics", "Miami Heat", 80, 90, 3, "5:00",
-            "in_progress", KNICKS_TIP, "3rd Qtr"))
+            "in_progress", KNICKS_TIP, "3rd Qtr")))
         # Line sits on the projection so the edge is ~0 and Frank passes (no post).
         # A second eval is allowed after the gap, and a third is not.
         proj = watcher.yen_and_frank(g, {"total": 0, "over": -110, "under": -110})["proj"]
@@ -572,6 +591,185 @@ class WatcherTestCase(unittest.TestCase):
             watcher.evaluate(g, line, st, "", "")
         self.assertEqual(st["games"]["7"]["evals"], 2)
         self.assertFalse(watcher.due_for_eval(st["games"]["7"], __import__("time").time() + 10 * watcher.REEVAL_GAP_S))
+
+    def test_pace_fallback_is_not_posted_and_does_not_spend_an_eval(self):
+        """Q4 and late Q3: only possession_estimate may post. Fallback stays due."""
+        def edge_line(game, edge):
+            base = watcher.yen_and_frank(game, {"total": 0, "over": -110, "under": -110})
+            return {"total": base["proj"] - edge, "over": -110, "under": -110}
+
+        q4 = watcher.scout(_raw(
+            1, "New York Knicks", "Toronto Raptors", 110, 104, 4, "6:30",
+            "in_progress", KNICKS_TIP, "4th Qtr"))
+        self.assertTrue(q4["in_window"])
+        self.assertIsNone(q4.get("box"))
+        natural = {"total": 229.5, "over": -110, "under": -110}
+        blocked = watcher.yen_and_frank(q4, natural)
+        self.assertEqual(blocked["model"], "pace_fallback")
+        self.assertGreaterEqual(abs(blocked["edge"]), watcher.MIN_EDGE)
+        self.assertEqual(blocked["verdict"], "PASS / FALLBACK MODEL")
+        self.assertIsNone(blocked["tier"])
+        self.assertIn("pace_fallback is not posted live", blocked["reason"])
+        for edge, label in ((3.6, "full"), (3.2, "lean"), (2.9, "soft")):
+            res = watcher.yen_and_frank(q4, edge_line(q4, edge))
+            self.assertEqual(res["verdict"], "PASS / FALLBACK MODEL", label)
+            self.assertIsNone(res["tier"], label)
+            self.assertEqual(res["model"], "pace_fallback", label)
+
+        late = watcher.scout(_raw(
+            2, "Boston Celtics", "Miami Heat", 90, 88, 3, "1:30",
+            "in_progress", KNICKS_TIP, "3rd Qtr"))
+        self.assertTrue(late["in_q3_late"])
+        self.assertFalse(late["in_window"])
+        opening = watcher.scout(_raw(
+            3, "Boston Celtics", "Miami Heat", 100, 96, 4, "11:30",
+            "in_progress", KNICKS_TIP, "4th Qtr"))
+        self.assertTrue(opening["in_q3_late"])
+        self.assertFalse(opening["in_window"])
+        for game, edge, label in (
+                (late, 5.2, "q3 full"), (late, 4.6, "q3 lean"), (late, 4.2, "q3 soft"),
+                (opening, 5.2, "q4 open full"), (opening, 4.6, "q4 open lean")):
+            res = watcher.yen_and_frank(game, edge_line(game, edge))
+            self.assertEqual(res["model"], "pace_fallback", label)
+            self.assertEqual(res["verdict"], "PASS / FALLBACK MODEL", label)
+            self.assertIsNone(res["tier"], label)
+
+        posts = []
+
+        def spy(text, _token, _channel):
+            posts.append(text)
+            return True
+
+        orig_post = watcher.dell_post
+        watcher.dell_post = spy
+        watcher.DRY_RUN = False
+        st = {"slate": "2026-11-18", "pregame": {}, "games": {}}
+        try:
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                watcher.evaluate(q4, natural, st, "token-should-not-send", "@channel")
+                watcher.evaluate(q4, {"total": blocked["proj"], "over": -110, "under": -110}, st, "", "")
+                watcher.evaluate(late, edge_line(late, 5.2), st, "", "")
+            text = buf.getvalue()
+        finally:
+            watcher.dell_post = orig_post
+        self.assertEqual(posts, [])
+        self.assertIn("PASS / FALLBACK MODEL", text)
+        self.assertNotIn("[Livingston Dell] posted", text)
+        self.assertNotIn("would post", text)
+        for gid in ("1", "2"):
+            gs = st["games"][gid]
+            self.assertEqual(gs.get("evals", 0), 0)
+            self.assertNotIn("last_eval_ts", gs)
+            self.assertNotIn("posted", gs)
+            self.assertTrue(watcher.due_for_eval(gs, __import__("time").time()))
+            self.assertTrue(all(row["verdict"] == "PASS / FALLBACK MODEL" for row in gs["decisions"]))
+            self.assertTrue(all(row["model"] == "pace_fallback" for row in gs["decisions"]))
+        saved = json.loads(Path(self.tmp, "state-2026-11-18.json").read_text())
+        self.assertEqual(saved["games"]["1"]["decisions"][0]["verdict"], "PASS / FALLBACK MODEL")
+        self.assertNotIn("posted", saved["games"]["1"])
+
+        # Next poll, box arrives: the possession model posts and uses the first slot.
+        live = _attach_box(watcher.scout(_raw(
+            1, "New York Knicks", "Toronto Raptors", 110, 104, 4, "6:30",
+            "in_progress", KNICKS_TIP, "4th Qtr")))
+        ready = watcher.yen_and_frank(live, natural)
+        self.assertEqual(ready["model"], "possession_estimate")
+        self.assertEqual(ready["verdict"], "OVER")
+        self.assertEqual(ready["tier"], "play")
+        watcher.dell_post = spy
+        try:
+            with redirect_stdout(io.StringIO()):
+                watcher.evaluate(live, natural, st, "", "")
+        finally:
+            watcher.dell_post = orig_post
+        self.assertEqual(len(posts), 1)
+        self.assertIn("FINAL CALL: <b>OVER 229.5</b>", posts[0])
+        self.assertNotIn("FALLBACK", posts[0])
+        self.assertNotIn("pace fallback", posts[0].lower())
+        self.assertNotIn("possession estimate", posts[0].lower())
+        self.assertNotIn("UNCALIBRATED", posts[0])
+        self.assertEqual(st["games"]["1"]["evals"], 1)
+        self.assertTrue(st["games"]["1"]["posted"])
+        self.assertFalse(watcher.due_for_eval(st["games"]["1"], __import__("time").time()))
+        # The late-Q3 game still has its slot, because the fallback read did not take it.
+        self.assertEqual(st["games"]["2"].get("evals", 0), 0)
+        self.assertTrue(watcher.due_for_eval(st["games"]["2"], __import__("time").time()))
+
+        # Flipping the switch posts the fallback and spends an evaluation, as before.
+        watcher.ALLOW_FALLBACK_LIVE_PICKS = True
+        try:
+            again = watcher.scout(_raw(
+                99, "Phoenix Suns", "Denver Nuggets", 118, 112, 4, "6:30",
+                "in_progress", KNICKS_TIP, "4th Qtr"))
+            restored = watcher.yen_and_frank(again, {"total": 225.5, "over": -110, "under": -110})
+            self.assertEqual(restored["model"], "pace_fallback")
+            self.assertEqual(restored["verdict"], "OVER")
+            self.assertEqual(restored["tier"], "play")
+            soft = watcher.yen_and_frank(again, edge_line(again, 2.9))
+            self.assertEqual(soft["verdict"], "PASS / NO PLAY")
+            self.assertIsNone(soft["tier"])
+            st_on = {"slate": "2026-11-18", "pregame": {}, "games": {}}
+            watcher.dell_post = spy
+            posts.clear()
+            try:
+                with redirect_stdout(io.StringIO()):
+                    watcher.evaluate(again, {"total": 225.5, "over": -110, "under": -110}, st_on, "", "")
+            finally:
+                watcher.dell_post = orig_post
+            self.assertEqual(len(posts), 1)
+            self.assertIn("FINAL CALL:", posts[0])
+            self.assertEqual(st_on["games"]["99"]["evals"], 1)
+            self.assertTrue(st_on["games"]["99"]["posted"])
+            quiet = watcher.scout(_raw(
+                98, "Phoenix Suns", "Denver Nuggets", 118, 112, 4, "6:30",
+                "in_progress", KNICKS_TIP, "4th Qtr"))
+            quiet_st = {"slate": "2026-11-18", "pregame": {}, "games": {}}
+            with redirect_stdout(io.StringIO()):
+                watcher.evaluate(quiet, edge_line(quiet, 2.9), quiet_st, "", "")
+            self.assertEqual(quiet_st["games"]["98"]["evals"], 1)
+            self.assertNotIn("posted", quiet_st["games"]["98"])
+            self.assertEqual(quiet_st["games"]["98"]["decisions"][0]["verdict"], "PASS / NO PLAY")
+        finally:
+            watcher.ALLOW_FALLBACK_LIVE_PICKS = False
+
+    def test_checkpoints_still_record_pace_fallback(self):
+        sd = date(2026, 11, 18)
+        st = {"slate": sd.isoformat(), "games": {}, "pregame": {}}
+        samples = [
+            _raw(9, "Boston Celtics", "Miami Heat", 100, 98, 4, "6:30",
+                 "in_progress", KNICKS_TIP, "4th Qtr"),
+            _raw(10, "Utah Jazz", "LA Clippers", 90, 88, 3, "2:00",
+                 "in_progress", KNICKS_TIP, "3rd Qtr"),
+        ]
+        line = {"total": 221.5, "over": -110, "under": -110, "last_update": "2026-11-18T01:00:00Z"}
+        games = []
+        for raw in samples:
+            g = watcher.scout(raw)
+            games.append(g)
+            key = watcher.game_key(g["away"], g["home"])
+            st["pregame"][key] = 220.5
+            with redirect_stdout(io.StringIO()):
+                watcher.record_checkpoints(g, st, sd, {key: line})
+        doc = watcher.load_checkpoints(sd)
+        self.assertEqual({row["checkpoint"] for row in doc["records"]}, {"q4_6:30", "q3_2:00"})
+        for g, row in zip(games, doc["records"]):
+            pack = watcher.model.project_game(g, 220.5)
+            res = watcher.yen_and_frank(g, line, 220.5)
+            self.assertEqual(res["verdict"], "PASS / FALLBACK MODEL")
+            self.assertEqual(row["model"], "pace_fallback")
+            self.assertEqual(row["model"], pack["model"])
+            self.assertEqual(row["proj"], round(pack["proj"], 2))
+            self.assertEqual(row["proj_regulation"], round(pack["proj_regulation"], 2))
+            self.assertEqual(row["expected_ot_points"], round(pack["expected_ot_points"], 2))
+            self.assertEqual(row["lo_80"], round(res["lo_80"], 2))
+            self.assertEqual(row["hi_80"], round(res["hi_80"], 2))
+            self.assertEqual(row["p_over"], round(res["p_over"], 4))
+            self.assertEqual(row["p_under"], round(res["p_under"], 4))
+            self.assertEqual(row["line_total"], 221.5)
+            self.assertEqual(row["missing_inputs"], res["missing_inputs"])
+            self.assertNotIn("verdict", row)
+            self.assertEqual(st["games"][g["id"]].get("evals", 0), 0)
 
     def test_slate_job_exits_when_only_evening_games_remain(self):
         evening = watcher.scout(_raw(
@@ -844,8 +1042,10 @@ class WatcherTestCase(unittest.TestCase):
         self.assertIn("checkpoint: q4_6:30", text)
         self.assertIn("UNCALIBRATED", text)
         self.assertIn("PASS / NO PLAY", text)
+        self.assertIn("PASS / FALLBACK MODEL", text)
         self.assertIn("close-game fouling contradicts UNDER", text)
         self.assertIn("not in trigger window", text)
+        self.assertEqual(text.count("FINAL CALL:"), 2)
         self.assertIn("Tonight's NBA Slate (Nov 18)", text)
         self.assertIn("8:00 to 5:00 left in the 4th", text)
         self.assertNotIn("Odds credits", text)
@@ -861,10 +1061,12 @@ class WatcherTestCase(unittest.TestCase):
         self.assertNotIn("apiKey", text)
 
     def test_public_posts_omit_diagnostics(self):
-        game = watcher.scout(_raw(
+        game = _attach_box(watcher.scout(_raw(
             1, "New York Knicks", "Toronto Raptors", 110, 104, 4, "6:30",
-            "in_progress", KNICKS_TIP, "4th Qtr"))
+            "in_progress", KNICKS_TIP, "4th Qtr")))
         res = watcher.yen_and_frank(game, {"total": 229.5, "over": -110, "under": -110}, 226.5)
+        self.assertEqual(res["model"], "possession_estimate")
+        self.assertEqual(res["verdict"], "OVER")
         card = watcher.dell_format(game, {"total": 229.5, "over": -110, "under": -110}, res, 226.5)
         buyout = watcher.dell_buyout(
             game, {"posted_tier": "play", "posted_side": "OVER", "posted_line": 229.5}, res["proj"], res["p_over"])
@@ -889,6 +1091,8 @@ class WatcherTestCase(unittest.TestCase):
         )
         self.assertIn("FINAL CALL: <b>OVER 229.5</b>", proc.stdout)
         self.assertIn("FINAL CALL: <b>UNDER 220.5</b>", proc.stdout)
+        self.assertIn("PASS / FALLBACK MODEL", proc.stdout)
+        self.assertEqual(proc.stdout.count("FINAL CALL:"), 2)
         self.assertIn("TAKE THE BUYOUT", proc.stdout)
         self.assertIn("= 207", proc.stdout)
         self.assertEqual(proc.stderr, "")

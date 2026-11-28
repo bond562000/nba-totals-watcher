@@ -111,7 +111,8 @@ This workflow has no `push` trigger, so commits on `state` do not start it. Push
 - Alert window, while the possession model is still a hypothesis: 4th quarter with 8:00 through 5:00 left. The last 2:00 is logged and watched for a buyout, and it does not send a new pick.
 - Q4, 8:00 through 5:00: a full play needs an edge of at least 3.5. From 3.0 up to 3.5 the card is a lean (`⚠️ LEAN`), not a full play. Late Q3 (2:00 left through the end of the quarter, and the first minute of Q4) needs 5.0 for a play and 4.5 for a lean, because that part of the game has been noisier.
 - Frank passes an OVER when the margin is 22 or more, and an UNDER when the margin is 6 or less. The close-game line stays at 6. The replay measures projection error, not whether a close game's under is a bad bet, so that veto is unchanged. Neither veto changes the projected number.
-- One pick per game per night, plus at most one advisory buyout. At most two evaluations per game, at least 6 minutes apart. The testing window is often shorter than that gap, so most games get one evaluation. A quota skip does not use up an evaluation.
+- Live plays and leans, in the Q4 window and in late Q3, are posted only when the projection model is `possession_estimate`. A `pace_fallback` read is logged as `PASS / FALLBACK MODEL`, is not sent to Telegram, and does not use one of the two evaluations, so the next poll can try again once the possession model is in. Checkpoint rows are still written. Set `ALLOW_FALLBACK_LIVE_PICKS = True` next to the edge thresholds to post the fallback again.
+- One pick per game per night, plus at most one advisory buyout. At most two evaluations per game, at least 6 minutes apart. The testing window is often shorter than that gap, so most games get one evaluation. A quota skip does not use up an evaluation. A pace_fallback read does not either.
 - Odds API budget: one pregame call per slate (`totals,spreads`, 2 credits), at most 18 calls a night, and no call when fewer than 25 credits are left. The final board may add two prop calls (about 6 credits) when 60 or more credits remain and the month still projects under 500. The cap was 15 when the only live window was Q4. Late Q3 adds about one fetch per tip cluster, so three clusters is +3. Checkpoint logs still reuse the last fetch and add **0** credits. A normal night of live calls is still about 6–9 credits, not 18. "Reusing saved pregame totals" is logged once per process.
 
 ## Possession model (hypothesis)
@@ -220,7 +221,7 @@ python3 watcher.py --simulate
 python3 -m unittest discover -s tests -v
 ```
 
-`--simulate` fabricates four games and prints the slate card, a possession-model OVER, a pace-fallback UNDER, a Frank pass, a checkpoint, and a buyout. It does not touch the network.
+`--simulate` fabricates five games and prints the slate card, a possession-model OVER, a possession-model UNDER, a Frank pass, a pace-fallback that is logged and not posted, a checkpoint, and a buyout. It does not touch the network.
 
 ```bash
 BALLDONTLIE_API_KEY=... python3 watcher.py --check
