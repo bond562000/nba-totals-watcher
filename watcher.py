@@ -43,6 +43,10 @@ MIN_EDGE = 3.5          # full play in the Q4 8:00–5:00 window
 LEAN_EDGE = 3.0         # lean in that same window
 Q3_FULL_EDGE = 5.0      # full play from Q3 2:00 through the start of Q4
 Q3_LEAN_EDGE = 4.5      # lean in that late-Q3 window
+# Live plays and leans (Q4 and late Q3) post only from the possession model.
+# pace_fallback extrapolates the current scoring rate and over-projects hot
+# games. Set this to True to post those projections again.
+ALLOW_FALLBACK_LIVE_PICKS = False
 BLOWOUT_MARGIN = 22
 CLOSE_MARGIN = 6
 # The projection no longer applies a blowout pace trim or a close-game foul bump.
@@ -693,13 +697,19 @@ def edge_cutoffs(g):
     return MIN_EDGE, LEAN_EDGE
 
 
+def fallback_live_blocked(model_name):
+    """True when this projection must not become a live play or lean."""
+    return model_name == "pace_fallback" and not ALLOW_FALLBACK_LIVE_PICKS
+
+
 def yen_and_frank(g, line, pregame_total=None):
     """Project the full-game total, then apply Frank's vetoes.
 
     The projection does not slow a blowout or add points for a close game.
     Frank passes an OVER when the margin is 22+ and an UNDER when the margin
     is 6 or less. Q4 needs 3.5 for a play and 3.0 for a lean. Late Q3 needs
-    5.0 and 4.5 because that checkpoint has been noisier.
+    5.0 and 4.5 because that checkpoint has been noisier. A pace_fallback
+    projection is not a live pick unless ALLOW_FALLBACK_LIVE_PICKS is set.
     """
     pack = model.project_game(g, pregame_total)
     proj = pack["proj"]
@@ -724,7 +734,15 @@ def yen_and_frank(g, line, pregame_total=None):
     elif close and side == "UNDER":
         verdict, reason = "PASS / NO PLAY", "close-game fouling contradicts UNDER"
         tier = None
-    if verdict == "PASS / NO PLAY" and blowout and side == "OVER":
+    if fallback_live_blocked(pack["model"]):
+        # Keep the projection for the log and for checkpoints. Do not let it post.
+        verdict = "PASS / FALLBACK MODEL"
+        reason = f"pace_fallback is not posted live (would-be {side} {edge:+.1f})"
+        tier = None
+    if verdict == "PASS / FALLBACK MODEL":
+        note = (f"{g['margin']}-point game. Pace fallback (no live possession totals). "
+                f"Not posted. Only the possession model can send a live pick.")
+    elif verdict == "PASS / NO PLAY" and blowout and side == "OVER":
         note = (f"{g['margin']}-point margin. Frank passes OVER in a blowout of {BLOWOUT_MARGIN}+. "
                 f"The projection itself is not slowed down for the blowout.")
     elif verdict == "PASS / NO PLAY" and close and side == "UNDER":
@@ -1139,22 +1157,28 @@ def due_for_eval(gs, now_ts):
 
 def evaluate(g, line, st, tg_token, channel):
     gs = st["games"].setdefault(g["id"], {})
-    gs["evals"] = gs.get("evals", 0) + 1
-    gs["last_eval_ts"] = time.time()
     tag = f"{g['away']} @ {g['home']} Q{g['period']} {fmt_clock(g['clock_secs'])} {g['away_score']}-{g['home_score']}"
     if not line:
+        gs["evals"] = gs.get("evals", 0) + 1
+        gs["last_eval_ts"] = time.time()
         log(f"[Frank Catton] PASS / NO PLAY | {tag} | no FanDuel live total available (eval {gs['evals']})")
         save_state(st)
         return
     pre = st["pregame"].get(game_key(g["away"], g["home"]))
     res = yen_and_frank(g, line, pre)
+    # A pace_fallback read is logged and kept off Telegram, but it is not one
+    # of the two evaluations. Leave evals and last_eval_ts alone so the next
+    # poll can try again once the possession model is available.
+    if not fallback_live_blocked(res["model"]):
+        gs["evals"] = gs.get("evals", 0) + 1
+        gs["last_eval_ts"] = time.time()
     _log_projection(g, res, line, pre, tag)
     log(f"[Frank Catton] {res['verdict']} | {tag} | blowout={res['blowout']} close={res['close']} "
-        f"{res['reason']} | model={res['model']} | {res['note']} | eval {gs['evals']}/{MAX_EVALS_PER_GAME}")
+        f"{res['reason']} | model={res['model']} | {res['note']} | eval {gs.get('evals', 0)}/{MAX_EVALS_PER_GAME}")
     gs.setdefault("decisions", []).append({"at": now_et().isoformat(), "verdict": res["verdict"],
                                            "proj": round(res["proj"], 1), "line": line["total"],
                                            "edge": round(res["edge"], 1), "model": res["model"]})
-    if res.get("tier") in ("play", "lean"):
+    if res.get("tier") in ("play", "lean") and not fallback_live_blocked(res["model"]):
         msg = dell_format(g, line, res, pre)
         if dell_post(msg, tg_token, channel):
             gs["posted"] = True
@@ -1754,21 +1778,29 @@ def simulate():
           "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T00:30:00Z",
           "visitor_box": _sim_box(110, 104)["away"], "home_box": _sim_box(110, 104)["home"]},
          {"total": 229.5, "over": -110, "under": -110}, 226.5),
-        # Q4 6:00, close game whose projection is UNDER -> Frank PASS
+        # Q4 6:00, possession model, close game whose projection is UNDER -> Frank PASS
         ({"id": 2, "visitor_team": {"full_name": "Detroit Pistons"}, "home_team": {"full_name": "San Antonio Spurs"},
           "visitor_team_score": 90, "home_team_score": 94, "period": 4, "time": "6:00",
-          "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T01:00:00Z"},
+          "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T01:00:00Z",
+          "visitor_box": _sim_box(90, 94)["away"], "home_box": _sim_box(90, 94)["home"]},
          {"total": 230.5, "over": -112, "under": -108}, 222.5),
-        # Q4 6:00 blowout, projection UNDER -> play (Frank only blocks OVER in a blowout)
+        # Q4 6:00 blowout, possession model, projection UNDER -> play
+        # (Frank only blocks OVER in a blowout)
         ({"id": 3, "visitor_team": {"full_name": "Utah Jazz"}, "home_team": {"full_name": "LA Clippers"},
           "visitor_team_score": 70, "home_team_score": 100, "period": 4, "time": "6:00",
-          "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T03:30:00Z"},
+          "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T03:30:00Z",
+          "visitor_box": _sim_box(70, 100)["away"], "home_box": _sim_box(70, 100)["home"]},
          {"total": 220.5, "over": -105, "under": -115}, 221.5),
         # Q4 9:30 is outside the 8:00-5:00 testing window
         ({"id": 4, "visitor_team": {"full_name": "Portland Trail Blazers"}, "home_team": {"full_name": "Minnesota Timberwolves"},
           "visitor_team_score": 90, "home_team_score": 92, "period": 4, "time": "9:30",
           "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T01:00:00Z"},
          None, None),
+        # Q4 6:30, no box. Hot pace would be an OVER. pace_fallback is not posted.
+        ({"id": 5, "visitor_team": {"full_name": "Phoenix Suns"}, "home_team": {"full_name": "Denver Nuggets"},
+          "visitor_team_score": 118, "home_team_score": 112, "period": 4, "time": "6:30",
+          "status": "4th Qtr", "status_state": "in_progress", "datetime": "2026-11-18T02:00:00Z"},
+         {"total": 225.5, "over": -110, "under": -110}, 220.5),
     ]
     sim_games = [scout(dict(r, status_state="scheduled", period=0, time=None,
                             visitor_box=None, home_box=None)) for r, _, _ in fake]
