@@ -93,7 +93,10 @@
       "posted_tier": "lean"
     },
     "21718211": {
-      "last_clock": 477.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 188.0,
       "last_period": 3
     },
     "21718212": {
@@ -133,19 +136,19 @@
       "last_period": 4
     },
     "21718213": {
-      "last_clock": 317.0,
+      "last_clock": null,
       "last_period": 1
     },
     "21718214": {
-      "last_clock": 317.0,
+      "last_clock": null,
       "last_period": 1
     },
     "21718215": {
-      "last_clock": 295.0,
+      "last_clock": 62.0,
       "last_period": 1
     },
     "21718216": {
-      "last_clock": 356.0,
+      "last_clock": 79.0,
       "last_period": 1
     }
   },
