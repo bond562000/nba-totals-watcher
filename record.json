@@ -230,6 +230,19 @@
       "slate": "2026-11-29",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "Los Angeles Lakers",
+      "away_nick": "Lakers",
+      "game_id": "21718209",
+      "home": "Memphis Grizzlies",
+      "home_nick": "Grizzlies",
+      "line": 201.5,
+      "posted_at": "2026-11-29T18:05:45.191037-05:00",
+      "side": "UNDER",
+      "slate": "2026-11-29",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
