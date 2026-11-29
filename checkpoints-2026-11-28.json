@@ -673,6 +673,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-28T22:02:29.692187-05:00",
+      "away": "Oklahoma City Thunder",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 294.0,
+      "expected_ot_points": 0.29,
+      "final_total": null,
+      "game_id": "21718207",
+      "hi_80": 231.04,
+      "home": "Milwaukee Bucks",
+      "home_score": 105,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-29T02:49:07Z",
+      "line_over": -128,
+      "line_status": "reused",
+      "line_total": 227.5,
+      "line_under": -104,
+      "lo_80": 217.35,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2681,
+      "p_push": 0.0,
+      "p_under": 0.7319,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 224.2,
+      "proj_regulation": 223.91,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-28"
