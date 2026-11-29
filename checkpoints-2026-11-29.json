@@ -371,6 +371,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-29T18:17:03.976416-05:00",
+      "away": "Los Angeles Lakers",
+      "away_score": 99,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 147.0,
+      "expected_ot_points": 0.47,
+      "final_total": null,
+      "game_id": "21718209",
+      "hi_80": 207.94,
+      "home": "Memphis Grizzlies",
+      "home_score": 93,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-29T23:05:37Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 201.5,
+      "line_under": -114,
+      "lo_80": 198.36,
+      "missing_inputs": [
+        "recent_window_efficiency",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6702,
+      "p_push": 0.0,
+      "p_under": 0.3298,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 203.15,
+      "proj_regulation": 202.67,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-29"
