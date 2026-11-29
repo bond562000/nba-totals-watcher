@@ -110,6 +110,7 @@
     "21718206": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -133,7 +134,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 301.0,
+      "last_clock": 178.0,
       "last_eval_ts": 1795920561.8119905,
       "last_period": 4
     },
@@ -164,7 +165,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 136.0,
+      "last_clock": null,
       "last_eval_ts": 1795920380.3742905,
       "last_period": 4
     },
@@ -183,7 +184,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 156.0,
+      "last_clock": null,
       "last_eval_ts": 1795921773.9665787,
       "last_period": 3
     }
