@@ -200,7 +200,7 @@
       "evals": 2,
       "home": "Houston Rockets",
       "home_nick": "Rockets",
-      "last_clock": 149.0,
+      "last_clock": null,
       "last_eval_ts": 1795922379.6727808,
       "last_period": 4,
       "posted": true,
@@ -210,7 +210,7 @@
       "posted_tier": "play"
     }
   },
-  "grade_sig": "q3_2:00 n=4 MAE=5.8 cover=100% hit=100% pushes=0; q4_2:00 n=4 MAE=4.6 cover=50% hit=50% pushes=0; q4_5:00 n=4 MAE=3.7 cover=100% hit=50% pushes=0; q4_6:30 n=4 MAE=3.5 cover=100% hit=50% pushes=0; q4_8:00 n=4 MAE=3.4 cover=100% hit=75% pushes=0",
+  "grade_sig": "q3_2:00 n=5 MAE=4.7 cover=100% hit=100% pushes=0; q4_2:00 n=5 MAE=4.0 cover=60% hit=60% pushes=0; q4_5:00 n=5 MAE=3.0 cover=100% hit=60% pushes=0; q4_6:30 n=5 MAE=3.9 cover=100% hit=60% pushes=0; q4_8:00 n=5 MAE=3.5 cover=100% hit=80% pushes=0",
   "last_lines": {
     "76ers@hawks": {
       "away": "Philadelphia 76ers",
