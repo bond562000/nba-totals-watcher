@@ -14,6 +14,9 @@
   "final_board_posted": true,
   "games": {
     "21718209": {
+      "checkpoints": [
+        "q4_8:00"
+      ],
       "decisions": [
         {
           "at": "2026-11-29T17:54:24.968424-05:00",
@@ -33,7 +36,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 720.0,
+      "last_clock": 547.0,
       "last_eval_ts": 1795992929.2091823,
       "last_period": 4
     },
@@ -56,9 +59,9 @@
       "evals": 1,
       "home": "San Antonio Spurs",
       "home_nick": "Spurs",
-      "last_clock": 60.0,
+      "last_clock": 627.0,
       "last_eval_ts": 1795992864.969406,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 232.5,
       "posted_price": -104,
@@ -66,7 +69,7 @@
       "posted_tier": "lean"
     },
     "21718211": {
-      "last_clock": 331.0,
+      "last_clock": 100.0,
       "last_period": 2
     },
     "21718212": {
@@ -101,7 +104,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 184.0,
+      "last_clock": null,
       "last_eval_ts": 1795991237.4885643,
       "last_period": 4
     }
