@@ -17,6 +17,7 @@
       "away": "Los Angeles Lakers",
       "away_nick": "Lakers",
       "checkpoints": [
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -49,7 +50,7 @@
       "evals": 2,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": 424.0,
+      "last_clock": 340.0,
       "last_eval_ts": 1795993545.190848,
       "last_period": 4,
       "posted": true,
