@@ -1,9 +1,10 @@
 {
   "credits_by_feature": {
-    "pregame": 2
+    "pregame": 2,
+    "props": 3
   },
-  "credits_remaining": 359,
-  "credits_used_month": 141,
+  "credits_remaining": 356,
+  "credits_used_month": 144,
   "early_board_posted": true,
   "games": {},
   "last_lines": {
@@ -162,7 +163,7 @@
       "under": -110
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 3,
   "pregame": {
     "76ers@hawks": 230.5,
     "celtics@pistons": 206.5,
@@ -294,6 +295,503 @@
       "total": 220.5
     }
   },
+  "prop_events_done": [
+    "4bd283b56c39833be76560b01ffa13a4",
+    "9a5909940102f54ed4492ad19236373b"
+  ],
+  "prop_quotes": {
+    "4bd283b56c39833be76560b01ffa13a4": {
+      "andrew wiggins": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -128
+          }
+        ]
+      },
+      "bam adebayo": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 100
+          }
+        ],
+        "points": [
+          {
+            "point": 18.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": -142
+          }
+        ]
+      },
+      "bobby portis": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": 100
+          }
+        ]
+      },
+      "davion mitchell": {
+        "assists": [
+          {
+            "point": 8.5,
+            "price": -111
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -130
+          }
+        ]
+      },
+      "donovan mitchell": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -150
+          }
+        ],
+        "points": [
+          {
+            "point": 25.5,
+            "price": -120
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -102
+          }
+        ]
+      },
+      "giannis antetokounmpo": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -120
+          }
+        ],
+        "points": [
+          {
+            "point": 29.5,
+            "price": -115
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 12.5,
+            "price": -118
+          }
+        ]
+      },
+      "james harden": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -138
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -142
+          }
+        ]
+      },
+      "jarrett allen": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": -113
+          }
+        ]
+      },
+      "jaylon tyson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 126
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 126
+          }
+        ]
+      },
+      "klay thompson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 144
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": -102
+          }
+        ]
+      },
+      "meleek thomas": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -125
+          }
+        ]
+      },
+      "pelle larsson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -172
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": 106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 128
+          }
+        ]
+      },
+      "peyton watson": {
+        "points": [
+          {
+            "point": 11.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -130
+          }
+        ]
+      },
+      "ryan conwell": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -120
+          }
+        ]
+      },
+      "sam merrill": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": 112
+          }
+        ]
+      },
+      "tyrese proctor": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": 106
+          }
+        ]
+      }
+    },
+    "76ers@hawks": {},
+    "9a5909940102f54ed4492ad19236373b": {},
+    "heat@cavaliers": {
+      "andrew wiggins": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -128
+          }
+        ]
+      },
+      "bam adebayo": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 100
+          }
+        ],
+        "points": [
+          {
+            "point": 18.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": -142
+          }
+        ]
+      },
+      "bobby portis": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": 100
+          }
+        ]
+      },
+      "davion mitchell": {
+        "assists": [
+          {
+            "point": 8.5,
+            "price": -111
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -130
+          }
+        ]
+      },
+      "donovan mitchell": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -150
+          }
+        ],
+        "points": [
+          {
+            "point": 25.5,
+            "price": -120
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -102
+          }
+        ]
+      },
+      "giannis antetokounmpo": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -120
+          }
+        ],
+        "points": [
+          {
+            "point": 29.5,
+            "price": -115
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 12.5,
+            "price": -118
+          }
+        ]
+      },
+      "james harden": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -138
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -142
+          }
+        ]
+      },
+      "jarrett allen": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": -113
+          }
+        ]
+      },
+      "jaylon tyson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 126
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 126
+          }
+        ]
+      },
+      "klay thompson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 144
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": -102
+          }
+        ]
+      },
+      "meleek thomas": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -125
+          }
+        ]
+      },
+      "pelle larsson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -172
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": 106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 128
+          }
+        ]
+      },
+      "peyton watson": {
+        "points": [
+          {
+            "point": 11.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -130
+          }
+        ]
+      },
+      "ryan conwell": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -120
+          }
+        ]
+      },
+      "sam merrill": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": 112
+          }
+        ]
+      },
+      "tyrese proctor": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": 106
+          }
+        ]
+      }
+    }
+  },
+  "props_done": true,
   "slate": "2026-11-29",
   "slate_posted": true
 }
