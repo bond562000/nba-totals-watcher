@@ -369,6 +369,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-28T20:24:32.960708-05:00",
+      "away": "Brooklyn Nets",
+      "away_score": 115,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 170.0,
+      "expected_ot_points": 0.08,
+      "final_total": null,
+      "game_id": "21718205",
+      "hi_80": 238.71,
+      "home": "Charlotte Hornets",
+      "home_score": 105,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-29T01:04:14Z",
+      "line_over": -118,
+      "line_status": "reused",
+      "line_total": 236.5,
+      "line_under": -112,
+      "lo_80": 228.36,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2315,
+      "p_push": 0.0,
+      "p_under": 0.7685,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 233.54,
+      "proj_regulation": 233.45,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-28"
