@@ -633,6 +633,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-28T22:00:28.156399-05:00",
+      "away": "Indiana Pacers",
+      "away_score": 93,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 427.0,
+      "expected_ot_points": 0.68,
+      "final_total": null,
+      "game_id": "21718206",
+      "hi_80": 222.27,
+      "home": "Chicago Bulls",
+      "home_score": 88,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-29T02:49:07Z",
+      "line_over": -122,
+      "line_status": "reused",
+      "line_total": 220.5,
+      "line_under": -106,
+      "lo_80": 205.67,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1567,
+      "p_push": 0.0,
+      "p_under": 0.8433,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 213.97,
+      "proj_regulation": 213.29,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-28"
