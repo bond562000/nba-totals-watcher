@@ -14,15 +14,15 @@
   "final_board_posted": true,
   "games": {
     "21718209": {
-      "last_clock": 642.0,
+      "last_clock": 552.0,
       "last_period": 3
     },
     "21718210": {
-      "last_clock": 720.0,
+      "last_clock": 651.0,
       "last_period": 3
     },
     "21718211": {
-      "last_clock": 304.0,
+      "last_clock": 189.0,
       "last_period": 1
     },
     "21718212": {
@@ -56,7 +56,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 720.0,
+      "last_clock": 620.0,
       "last_eval_ts": 1795991237.4885643,
       "last_period": 4
     }
