@@ -169,6 +169,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-29T18:04:43.669529-05:00",
+      "away": "Boston Celtics",
+      "away_score": 90,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 536.0,
+      "expected_ot_points": 0.18,
+      "final_total": null,
+      "game_id": "21718210",
+      "hi_80": 245.48,
+      "home": "San Antonio Spurs",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-29T22:55:22Z",
+      "line_over": -122,
+      "line_status": "reused",
+      "line_total": 234.5,
+      "line_under": -108,
+      "lo_80": 226.87,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5912,
+      "p_push": 0.0,
+      "p_under": 0.4088,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 236.18,
+      "proj_regulation": 236.0,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-29"
