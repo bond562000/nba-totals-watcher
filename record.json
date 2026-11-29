@@ -200,6 +200,19 @@
       "slate": "2026-11-27",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "away_nick": "76ers",
+      "game_id": "21718208",
+      "home": "Houston Rockets",
+      "home_nick": "Rockets",
+      "line": 220.5,
+      "posted_at": "2026-11-28T22:19:39.673197-05:00",
+      "side": "OVER",
+      "slate": "2026-11-28",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
