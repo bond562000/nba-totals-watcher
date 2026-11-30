@@ -73,9 +73,12 @@ LINE_STALE_S = 15 * 60
 MAX_EVALS_PER_GAME = 2
 REEVAL_GAP_S = 6 * 60
 # 15 covered one pregame call plus the Q4 window. Late Q3 adds about one
-# fetch per tip cluster (early / national / west), so the cap is 18.
-# Expected spend is still ~6–9 credits a night, not the cap. Stop under 25.
-MAX_ODDS_CALLS_PER_NIGHT = 18
+# fetch per tip cluster (early / national / west), so the cap went to 18.
+# On 2026-11-29 a 10-game slate used those 18 calls by about 8 PM ET and
+# three west games never got a possession read. The cap is 24.
+# A blocked pace_fallback read does not spend a call. Expected live spend
+# is still ~6–9 credits a night, not the cap. Stop under 25.
+MAX_ODDS_CALLS_PER_NIGHT = 24
 MIN_CREDITS = 25
 FINAL_STATES = {"final", "postponed", "canceled", "abandoned"}
 
@@ -702,6 +705,23 @@ def fallback_live_blocked(model_name):
     return model_name == "pace_fallback" and not ALLOW_FALLBACK_LIVE_PICKS
 
 
+def projection_model(g):
+    """Model Yen will use for this read. Depends only on the live box.
+
+    project_game picks possession_estimate when both teams have a usable
+    box (FGA, OREB, TOV, FTA, and more than one estimated possession) and
+    the clock has elapsed time left. Anything else is pace_fallback. The
+    pregame total does not change that choice, so this can run before a
+    live line is bought.
+    """
+    return model.project_game(g)["model"]
+
+
+def needs_live_line(g):
+    """False when this read is a blocked pace_fallback and must not buy a line."""
+    return not fallback_live_blocked(projection_model(g))
+
+
 def yen_and_frank(g, line, pregame_total=None):
     """Project the full-game total, then apply Frank's vetoes.
 
@@ -1194,6 +1214,41 @@ def evaluate(g, line, st, tg_token, channel):
                 f"{' (dry run)' if DRY_RUN else ''}")
         else:
             log(f"[Livingston Dell] FAILED to post {res['verdict']} for {g['away']} @ {g['home']}")
+    save_state(st)
+
+
+def evaluate_blocked_fallback(g, st, tg_token, channel, fresh=None):
+    """Log PASS / FALLBACK MODEL without a new Odds API call or an evaluation.
+
+    A line this poll already paid for (some other game needed the board) is
+    used as-is. Otherwise the last cached total is used. With neither, the
+    pass is logged with no line. Checkpoints are written later and still do
+    not fetch.
+    """
+    key = game_key(g["away"], g["home"])
+    line = None
+    if fresh and fresh.get(key) and fresh[key].get("total") is not None:
+        line = fresh[key]
+    if line is None:
+        cached, _source = line_for(g, st, None)
+        if cached and cached.get("total") is not None:
+            line = cached
+    if line is not None:
+        evaluate(g, line, st, tg_token, channel)
+        return
+    gs = st["games"].setdefault(g["id"], {})
+    tag = (f"{g['away']} @ {g['home']} Q{g['period']} {fmt_clock(g['clock_secs'])} "
+           f"{g['away_score']}-{g['home_score']}")
+    pack = model.project_game(g, (st.get("pregame") or {}).get(key))
+    log(f"[Yen] {tag} | model={pack['model']} | full {pack['proj']:.1f} | "
+        f"no FanDuel line cached; Odds API not called")
+    log(f"[Frank Catton] PASS / FALLBACK MODEL | {tag} | "
+        f"pace_fallback is not posted live (no line) | model={pack['model']} | "
+        f"eval {gs.get('evals', 0)}/{MAX_EVALS_PER_GAME}")
+    gs.setdefault("decisions", []).append({
+        "at": now_et().isoformat(), "verdict": "PASS / FALLBACK MODEL",
+        "proj": round(pack["proj"], 1), "line": None, "edge": None, "model": pack["model"],
+    })
     save_state(st)
 
 
@@ -1710,20 +1765,35 @@ def run(args):
                     f"{fmt_clock(g['clock_secs'])} score {g['away_score']}-{g['home_score']} "
                     f"pace {g['pace_ppm']:.2f} ppm ({g['elapsed_min']:.1f} min elapsed)")
         due = [g for g in live if alert_window(g) and due_for_eval(st["games"].get(g["id"], {}), time.time())]
+        # Model comes from the box already on the game. A blocked pace_fallback
+        # read stays due (it is not an evaluation) but must not buy a line on
+        # every poll. A possession read, or a fallback read with posting turned
+        # back on, still fetches. One fetch covers the whole board.
+        payable, held = [], []
+        for g in due:
+            if needs_live_line(g):
+                payable.append(g)
+            else:
+                held.append(g)
         lines = None
-        if due:
+        if payable:
             why = ("afternoon " if slot == "slate" else "") + "live: " + ", ".join(
-                f"{g['away']} @ {g['home']}" for g in due)
+                f"{g['away']} @ {g['home']}" for g in payable)
             lines = reuben_fetch(st, odds_key, why)
             if slot == "slate" and lines is not None:
                 log(f"[Reuben Tishkoff] afternoon live credits left {st.get('credits_remaining')} "
                     f"(calls {st['odds_calls']}, by feature {st.get('credits_by_feature')})")
             if lines is None:
-                for g in due:  # quota skip / API failure: don't burn the game's eval slot
+                for g in payable:  # quota skip / API failure: don't burn the game's eval slot
                     log(f"[Frank Catton] PASS / NO PLAY | {g['away']} @ {g['home']} | odds unavailable (quota/API)")
             else:
-                for g in due:
+                for g in payable:
                     evaluate(g, lines.get(game_key(g["away"], g["home"])), st, tg_token, channel)
+        elif held:
+            names = ", ".join(f"{g['away']} @ {g['home']}" for g in held)
+            log(f"[Reuben Tishkoff] pace_fallback only -- skipping Odds API (live: {names})")
+        for g in held:
+            evaluate_blocked_fallback(g, st, tg_token, channel, lines)
         # Checkpoints reuse last_lines / this poll's fetch. They do not add an Odds API call.
         for g in watched:
             if g["state"] in ("in_progress", "final") or g.get("at_halftime") or g.get("at_end_q3"):
