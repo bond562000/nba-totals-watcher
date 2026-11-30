@@ -632,6 +632,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-29T19:13:47.590211-05:00",
+      "away": "Phoenix Suns",
+      "away_score": 100,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 146.0,
+      "expected_ot_points": 1.14,
+      "final_total": null,
+      "game_id": "21718211",
+      "hi_80": 219.84,
+      "home": "Utah Jazz",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-29T23:48:41Z",
+      "line_over": -130,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -102,
+      "lo_80": 210.3,
+      "missing_inputs": [
+        "quarter_splits",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2568,
+      "p_push": 0.0,
+      "p_under": 0.7432,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 215.07,
+      "proj_regulation": 213.93,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-29"
