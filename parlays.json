@@ -7943,7 +7943,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "17/17",
           "stat": "rebounds",
           "team": "Denver Nuggets",
@@ -7961,7 +7961,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "16/16",
           "stat": "points",
           "team": "Toronto Raptors",
@@ -8301,7 +8301,7 @@
           "probability": 0.5707450600000005,
           "probability_label": "UNCALIBRATED",
           "projection": 227.5,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         },
         {
