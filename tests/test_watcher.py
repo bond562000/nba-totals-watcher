@@ -20,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+import parlays  # noqa: E402
 import watcher  # noqa: E402
 
 
@@ -319,6 +320,14 @@ class WatcherTestCase(unittest.TestCase):
         self.assertNotIn("SUPERSECRET", log_text)
         self.assertEqual(ok["odds_calls"], 1)
         self.assertEqual(ok["credits_remaining"], 25)
+
+    def test_nightly_odds_cap_is_24(self):
+        self.assertEqual(watcher.MAX_ODDS_CALLS_PER_NIGHT, 24)
+        self.assertEqual(watcher.MIN_CREDITS, 25)
+        # Props still use this same nightly call counter, with their own floors.
+        self.assertEqual(parlays.PLAN_CREDITS, 500)
+        self.assertEqual(parlays.PROP_MIN_REMAINING, 60)
+        self.assertEqual(parlays.LIVE_RESERVE_PER_NIGHT, 9)
 
     def test_odds_http_error_does_not_log_url(self):
         def fake_urlopen(req, timeout=20):
@@ -771,6 +780,172 @@ class WatcherTestCase(unittest.TestCase):
             self.assertNotIn("verdict", row)
             self.assertEqual(st["games"][g["id"]].get("evals", 0), 0)
 
+    def _run_scripted(self, games, now, polls, fetch):
+        """One dry-run loop over a scripted scoreboard. Odds and Telegram are mocked."""
+        os.environ["NBA_SLOT"] = "manual"
+        os.environ["BALLDONTLIE_API_KEY"] = "test-bdl"
+        os.environ["ODDS_API_KEY"] = "test-odds"
+        os.environ["TELEGRAM_CHANNEL_ID"] = "@c"
+        os.environ["NBA_MAX_POLLS"] = str(polls)
+        watcher.DRY_RUN = True
+        origs = (watcher.rusty_poll, watcher.reuben_fetch, watcher.urllib.request.urlopen,
+                 watcher.now_et, watcher.time.sleep)
+        def no_network(*_a, **_k):
+            raise AssertionError("network was called")
+
+        watcher.rusty_poll = lambda _key, _sd: games
+        watcher.reuben_fetch = fetch
+        watcher.urllib.request.urlopen = no_network
+        watcher.now_et = lambda: now
+        watcher.time.sleep = lambda _s: None
+        try:
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                watcher.run(self._args(dry_run=True))
+            return buf.getvalue()
+        finally:
+            (watcher.rusty_poll, watcher.reuben_fetch, watcher.urllib.request.urlopen,
+             watcher.now_et, watcher.time.sleep) = origs
+
+    def test_pace_fallback_read_does_not_call_odds(self):
+        """A blocked fallback stays due, but the retry must not buy another line."""
+        now = datetime(2026, 11, 29, 20, 30, tzinfo=watcher.ET)
+        pelicans = watcher.scout(_raw(
+            1, "New Orleans Pelicans", "Portland Trail Blazers", 112, 108, 4, "6:30",
+            "in_progress", "2026-11-30T01:00:00Z", "4th Qtr"))
+        clippers = watcher.scout(_raw(
+            2, "LA Clippers", "Golden State Warriors", 100, 97, 4, "6:00",
+            "in_progress", "2026-11-30T01:30:00Z", "4th Qtr"))
+        self.assertEqual(watcher.projection_model(pelicans), "pace_fallback")
+        self.assertFalse(watcher.needs_live_line(pelicans))
+        partial = watcher.scout(_raw(
+            9, "Boston Celtics", "Miami Heat", 90, 88, 4, "6:30",
+            "in_progress", KNICKS_TIP, "4th Qtr"))
+        partial["box"] = {"away": {"fga": None, "oreb": 1, "tov": 1, "fta": 1, "pts": 90},
+                           "home": {"fga": 10, "oreb": 1, "tov": 1, "fta": 1, "pts": 88}}
+        self.assertEqual(watcher.projection_model(partial), "pace_fallback")
+        self.assertFalse(watcher.needs_live_line(partial))
+
+        slate = "2026-11-29"
+        state = {
+            "slate": slate, "pregame": {"pelicans@blazers": 230.5}, "pregame_done": True,
+            "slate_posted": True, "odds_calls": 0, "credits_remaining": 400, "games": {},
+            "last_lines": {
+                "pelicans@blazers": {
+                    "total": 228.5, "over": -110, "under": -110,
+                    "last_update": "2026-11-30T00:30:00Z",
+                },
+            },
+        }
+        Path(self.tmp, f"state-{slate}-dryrun.json").write_text(json.dumps(state))
+        fetches = {"n": 0, "why": []}
+
+        def fake_fetch(st, _key, why):
+            fetches["n"] += 1
+            fetches["why"].append(why)
+            st["odds_calls"] = st.get("odds_calls", 0) + 1
+            return {
+                "pelicans@blazers": {"total": 228.5, "over": -110, "under": -110},
+                "clippers@warriors": {"total": 220.5, "over": -110, "under": -110},
+            }
+
+        posts = []
+        orig_post = watcher.dell_post
+        watcher.dell_post = lambda text, _token, _channel: posts.append(text) or True
+        try:
+            text = self._run_scripted([pelicans, clippers], now, polls=2, fetch=fake_fetch)
+        finally:
+            watcher.dell_post = orig_post
+        self.assertEqual(fetches["n"], 0)
+        self.assertEqual(posts, [])
+        self.assertEqual(text.count("skipping Odds API"), 2)
+        self.assertIn("Pelicans", text)
+        self.assertIn("Clippers", text)
+        self.assertIn("PASS / FALLBACK MODEL", text)
+        self.assertIn("no FanDuel line cached", text)
+        self.assertNotIn("would post", text)
+        saved = json.loads(Path(self.tmp, f"state-{slate}-dryrun.json").read_text())
+        self.assertEqual(saved["odds_calls"], 0)
+        self.assertEqual(saved["credits_remaining"], 400)
+        for gid in ("1", "2"):
+            gs = saved["games"][gid]
+            self.assertEqual(gs.get("evals", 0), 0)
+            self.assertNotIn("posted", gs)
+            self.assertEqual(len(gs["decisions"]), 2)
+            self.assertTrue(all(row["verdict"] == "PASS / FALLBACK MODEL" for row in gs["decisions"]))
+            self.assertTrue(all(row["model"] == "pace_fallback" for row in gs["decisions"]))
+            self.assertTrue(watcher.due_for_eval(gs, __import__("time").time()))
+        self.assertEqual(saved["games"]["1"]["decisions"][0]["line"], 228.5)
+        self.assertIsNone(saved["games"]["2"]["decisions"][0]["line"])
+        doc = json.loads(Path(self.tmp, f"checkpoints-{slate}-dryrun.json").read_text())
+        by_game = {row["game_id"]: row for row in doc["records"]}
+        self.assertEqual(by_game["1"]["model"], "pace_fallback")
+        self.assertEqual(by_game["1"]["line_total"], 228.5)
+        self.assertEqual(by_game["1"]["line_status"], "reused")
+        self.assertEqual(by_game["2"]["model"], "pace_fallback")
+        self.assertIsNone(by_game["2"]["line_total"])
+        self.assertEqual(by_game["2"]["line_status"], "unavailable")
+
+        # Posting the fallback again is the switch next to the edge thresholds.
+        # Those reads buy a line. One call still covers every due game.
+        watcher.ALLOW_FALLBACK_LIVE_PICKS = True
+        try:
+            self._run_scripted([pelicans, clippers], now, polls=1, fetch=fake_fetch)
+        finally:
+            watcher.ALLOW_FALLBACK_LIVE_PICKS = False
+        self.assertEqual(fetches["n"], 1)
+        self.assertTrue(fetches["why"][0].startswith("live:"))
+        self.assertIn("Pelicans", fetches["why"][0])
+        self.assertIn("Clippers", fetches["why"][0])
+        bought = json.loads(Path(self.tmp, f"state-{slate}-dryrun.json").read_text())
+        self.assertEqual(bought["odds_calls"], 1)
+
+    def test_possession_read_still_fetches_a_live_line(self):
+        now = datetime(2026, 11, 29, 20, 30, tzinfo=watcher.ET)
+        wolves = _attach_box(watcher.scout(_raw(
+            3, "Minnesota Timberwolves", "Sacramento Kings", 100, 98, 4, "6:30",
+            "in_progress", "2026-11-30T03:30:00Z", "4th Qtr")))
+        pelicans = watcher.scout(_raw(
+            1, "New Orleans Pelicans", "Portland Trail Blazers", 112, 108, 4, "7:00",
+            "in_progress", "2026-11-30T03:00:00Z", "4th Qtr"))
+        self.assertEqual(watcher.projection_model(wolves), "possession_estimate")
+        self.assertTrue(watcher.needs_live_line(wolves))
+        self.assertFalse(watcher.needs_live_line(pelicans))
+        fetches = {"n": 0, "why": []}
+
+        def fake_fetch(st, _key, why):
+            fetches["n"] += 1
+            fetches["why"].append(why)
+            st["odds_calls"] = st.get("odds_calls", 0) + 1
+            st["credits_remaining"] = 380
+            key_w = watcher.game_key(wolves["away"], wolves["home"])
+            key_p = watcher.game_key(pelicans["away"], pelicans["home"])
+            return {
+                key_w: {"total": 225.5, "over": -110, "under": -110},
+                key_p: {"total": 228.5, "over": -110, "under": -110},
+            }
+
+        posts = []
+        orig_post = watcher.dell_post
+        watcher.dell_post = lambda text, _token, _channel: posts.append(text) or True
+        try:
+            text = self._run_scripted([wolves, pelicans], now, polls=1, fetch=fake_fetch)
+        finally:
+            watcher.dell_post = orig_post
+        self.assertEqual(fetches["n"], 1)
+        self.assertTrue(fetches["why"][0].startswith("live:"))
+        self.assertIn("Timberwolves", fetches["why"][0])
+        self.assertNotIn("Pelicans", fetches["why"][0])
+        self.assertIn("PASS / FALLBACK MODEL", text)
+        self.assertNotIn("skipping Odds API", text)
+        self.assertTrue(all("Pelicans" not in post for post in posts))
+        saved = json.loads(Path(self.tmp, "state-2026-11-29-dryrun.json").read_text())
+        self.assertEqual(saved["odds_calls"], 1)
+        self.assertEqual(saved["games"]["3"]["evals"], 1)
+        self.assertEqual(saved["games"]["1"].get("evals", 0), 0)
+        self.assertTrue(all(row["model"] == "pace_fallback" for row in saved["games"]["1"]["decisions"]))
+        self.assertEqual(saved["games"]["1"]["decisions"][0]["line"], 228.5)
+
     def test_slate_job_exits_when_only_evening_games_remain(self):
         evening = watcher.scout(_raw(
             21, "Los Angeles Lakers", "Golden State Warriors", 0, 0, 0, None,
@@ -863,9 +1038,9 @@ class WatcherTestCase(unittest.TestCase):
         self.assertEqual(state["odds_calls"], 0)
 
     def test_slate_watches_a_tipped_matinee_and_skips_the_evening_game(self):
-        matinee = watcher.scout(_raw(
+        matinee = _attach_box(watcher.scout(_raw(
             41, "Milwaukee Bucks", "Philadelphia 76ers", 90, 88, 4, "6:30",
-            "in_progress", "2026-11-21T18:00:00Z", "4th Qtr"))
+            "in_progress", "2026-11-21T18:00:00Z", "4th Qtr")))
         evening = watcher.scout(_raw(
             42, "Los Angeles Lakers", "Golden State Warriors", 10, 12, 4, "6:30",
             "in_progress", "2026-11-22T01:00:00Z", "4th Qtr"))
