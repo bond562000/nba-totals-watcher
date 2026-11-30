@@ -8253,7 +8253,7 @@
           "probability": 0.68,
           "probability_label": "UNCALIBRATED",
           "projection": 216.1,
-          "result": null,
+          "result": "win",
           "side": "OVER"
         },
         {
