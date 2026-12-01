@@ -11,7 +11,35 @@
     "fails": 0
   },
   "final_board_posted": true,
-  "games": {},
+  "games": {
+    "21718219": {
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 160.0,
+      "last_period": 3
+    },
+    "21718220": {
+      "last_clock": 395.0,
+      "last_period": 3
+    },
+    "21718221": {
+      "last_clock": null,
+      "last_period": 2
+    },
+    "21718222": {
+      "last_clock": null,
+      "last_period": 2
+    },
+    "21718223": {
+      "last_clock": 638.0,
+      "last_period": 2
+    },
+    "21718224": {
+      "last_clock": 549.0,
+      "last_period": 2
+    }
+  },
   "last_lines": {
     "76ers@hawks": {
       "away": "Philadelphia 76ers",

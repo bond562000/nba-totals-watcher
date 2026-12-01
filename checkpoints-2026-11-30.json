@@ -1,0 +1,47 @@
+{
+  "calibration": "UNCALIBRATED",
+  "records": [
+    {
+      "at": "2026-11-30T20:42:21.707021-05:00",
+      "away": "Washington Wizards",
+      "away_score": 65,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 160.0,
+      "expected_ot_points": 0.03,
+      "final_total": null,
+      "game_id": "21718219",
+      "hi_80": 230.85,
+      "home": "Charlotte Hornets",
+      "home_score": 88,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-11-30T17:11:52Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 213.5,
+      "line_under": -110,
+      "lo_80": 207.76,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7403,
+      "p_push": 0.0,
+      "p_under": 0.2597,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 219.3,
+      "proj_regulation": 219.27,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
+    }
+  ],
+  "slate": "2026-11-30"
+}
