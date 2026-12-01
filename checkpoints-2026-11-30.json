@@ -1429,6 +1429,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-01T00:24:22.880410-05:00",
+      "away": "New Orleans Pelicans",
+      "away_score": 105,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 183.0,
+      "expected_ot_points": 0.26,
+      "final_total": null,
+      "game_id": "21718225",
+      "hi_80": 221.66,
+      "home": "Sacramento Kings",
+      "home_score": 97,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-01T04:53:52Z",
+      "line_over": -120,
+      "line_status": "reused",
+      "line_total": 205.5,
+      "line_under": -110,
+      "lo_80": 210.72,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.9939,
+      "p_push": 0.0,
+      "p_under": 0.0061,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 216.19,
+      "proj_regulation": 215.93,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-30"
