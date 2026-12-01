@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 14,
+    "live": 15,
     "pregame": 2,
     "props": 3
   },
-  "credits_remaining": 486,
-  "credits_used_month": 14,
+  "credits_remaining": 485,
+  "credits_used_month": 15,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -165,7 +165,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 119.0,
+      "last_clock": 73.0,
       "last_eval_ts": 1796092127.753502,
       "last_period": 4
     },
@@ -181,12 +181,20 @@
           "model": "possession_estimate",
           "proj": 217.9,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-11-30T22:00:32.084305-05:00",
+          "edge": 4.5,
+          "line": 217.5,
+          "model": "pace_fallback",
+          "proj": 222.0,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1796093663.166681,
-      "last_period": 3
+      "last_period": 4
     },
     "21718224": {
       "checkpoints": [
@@ -226,7 +234,7 @@
       "commence": "2026-12-05T00:10:00Z",
       "event_id": "9a5909940102f54ed4492ad19236373b",
       "home": "Atlanta Hawks",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -110,
       "total": 230.5,
       "under": -110
@@ -236,17 +244,17 @@
       "commence": "2026-12-01T01:11:00Z",
       "event_id": "31e81e4a50181633553a1cc4f91472de",
       "home": "Dallas Mavericks",
-      "last_update": "2026-12-01T02:54:09Z",
-      "over": -112,
+      "last_update": "2026-12-01T03:00:24Z",
+      "over": -125,
       "total": 217.5,
-      "under": -118
+      "under": -104
     },
     "celtics@pistons": {
       "away": "Boston Celtics",
       "commence": "2026-12-06T00:40:00Z",
       "event_id": "660e53501179ad96e6e960f9b259529e",
       "home": "Detroit Pistons",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -105,
       "total": 206.5,
       "under": -115
@@ -256,7 +264,7 @@
       "commence": "2026-12-02T02:10:00Z",
       "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
       "home": "Phoenix Suns",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -110,
       "total": 221.5,
       "under": -110
@@ -266,7 +274,7 @@
       "commence": "2026-12-02T00:10:00Z",
       "event_id": "3247d10b995acdf0f33dcc9a9a41b199",
       "home": "Philadelphia 76ers",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -106,
       "total": 228.5,
       "under": -114
@@ -276,7 +284,7 @@
       "commence": "2026-12-06T03:10:00Z",
       "event_id": "c831f17ecf92e2899770e70dd077daad",
       "home": "Portland Trail Blazers",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -110,
       "total": 226.5,
       "under": -110
@@ -286,7 +294,7 @@
       "commence": "2026-12-02T00:40:00Z",
       "event_id": "9624072633d6831ccec878409de3e7f8",
       "home": "Miami Heat",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -114,
       "total": 235.5,
       "under": -106
@@ -296,7 +304,7 @@
       "commence": "2026-12-02T03:10:00Z",
       "event_id": "91ed2dba95756398ec7febd3bf857aab",
       "home": "Golden State Warriors",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -114,
       "total": 215.5,
       "under": -106
@@ -306,7 +314,7 @@
       "commence": "2026-12-02T01:10:00Z",
       "event_id": "0afc051c7af2551d2155356da71536b6",
       "home": "Chicago Bulls",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -114,
       "total": 220.5,
       "under": -106
@@ -316,10 +324,10 @@
       "commence": "2026-12-01T00:40:41Z",
       "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
       "home": "Houston Rockets",
-      "last_update": "2026-12-01T02:54:09Z",
-      "over": -106,
-      "total": 205.5,
-      "under": -128
+      "last_update": "2026-12-01T03:00:24Z",
+      "over": -108,
+      "total": 211.5,
+      "under": -122
     },
     "nuggets@pistons": {
       "away": "Denver Nuggets",
@@ -336,7 +344,7 @@
       "commence": "2026-12-02T00:10:00Z",
       "event_id": "968478b41b6e76e76d67c222a52b2506",
       "home": "Cleveland Cavaliers",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -108,
       "total": 237.5,
       "under": -112
@@ -346,7 +354,7 @@
       "commence": "2026-12-01T03:10:00Z",
       "event_id": "6f9f1ab05990653e8c9b6dc806d9ecae",
       "home": "Sacramento Kings",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -115,
       "total": 232.5,
       "under": -105
@@ -356,17 +364,17 @@
       "commence": "2026-12-01T01:10:14Z",
       "event_id": "8d7d3f1801bfae92801ef12a01683623",
       "home": "Milwaukee Bucks",
-      "last_update": "2026-12-01T02:54:09Z",
-      "over": -128,
-      "total": 242.5,
-      "under": -104
+      "last_update": "2026-12-01T03:00:24Z",
+      "over": -114,
+      "total": 243.5,
+      "under": -114
     },
     "spurs@mavericks": {
       "away": "San Antonio Spurs",
       "commence": "2026-12-05T02:40:00Z",
       "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
       "home": "Dallas Mavericks",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -110,
       "total": 223.5,
       "under": -110
@@ -386,7 +394,7 @@
       "commence": "2026-12-02T04:10:00Z",
       "event_id": "88fb69b40d4a7179985fb13ef4952d2e",
       "home": "Portland Trail Blazers",
-      "last_update": "2026-12-01T02:54:09Z",
+      "last_update": "2026-12-01T03:00:24Z",
       "over": -110,
       "total": 219.5,
       "under": -110
@@ -402,7 +410,7 @@
       "under": 118
     }
   },
-  "odds_calls": 17,
+  "odds_calls": 18,
   "pregame": {
     "76ers@hawks": 230.5,
     "celtics@mavericks": 219.5,
