@@ -1,9 +1,10 @@
 {
   "credits_by_feature": {
-    "pregame": 2
+    "pregame": 2,
+    "props": 3
   },
-  "credits_remaining": 481,
-  "credits_used_month": 19,
+  "credits_remaining": 478,
+  "credits_used_month": 22,
   "early_board_posted": true,
   "games": {},
   "last_lines": {
@@ -140,7 +141,7 @@
       "under": -108
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 3,
   "pregame": {
     "76ers@hawks": 230.5,
     "celtics@pistons": 206.5,
@@ -254,6 +255,467 @@
       "total": 215.5
     }
   },
+  "prop_events_done": [
+    "9624072633d6831ccec878409de3e7f8",
+    "9a5909940102f54ed4492ad19236373b"
+  ],
+  "prop_quotes": {
+    "76ers@hawks": {},
+    "9624072633d6831ccec878409de3e7f8": {
+      "aaron wiggins": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 104
+          }
+        ]
+      },
+      "andrew wiggins": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -106
+          }
+        ]
+      },
+      "bam adebayo": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 9.5,
+            "price": -102
+          }
+        ]
+      },
+      "davion mitchell": {
+        "assists": [
+          {
+            "point": 8.5,
+            "price": 110
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -132
+          }
+        ]
+      },
+      "dyson daniels": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 108
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -140
+          }
+        ]
+      },
+      "giannis antetokounmpo": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": 100
+          }
+        ],
+        "points": [
+          {
+            "point": 29.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 12.5,
+            "price": -114
+          }
+        ]
+      },
+      "jalen johnson": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -112
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 9.5,
+            "price": -125
+          }
+        ]
+      },
+      "kingston flemings": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -132
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 110
+          }
+        ]
+      },
+      "klay thompson": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ]
+      },
+      "luguentz dort": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -106
+          }
+        ]
+      },
+      "nickeil alexander-walker": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -130
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -158
+          }
+        ]
+      },
+      "onyeka okongwu": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -102
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -144
+          }
+        ]
+      },
+      "pelle larsson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -158
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 128
+          }
+        ]
+      }
+    },
+    "9a5909940102f54ed4492ad19236373b": {},
+    "hawks@heat": {
+      "aaron wiggins": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 104
+          }
+        ]
+      },
+      "andrew wiggins": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -106
+          }
+        ]
+      },
+      "bam adebayo": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 9.5,
+            "price": -102
+          }
+        ]
+      },
+      "davion mitchell": {
+        "assists": [
+          {
+            "point": 8.5,
+            "price": 110
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -132
+          }
+        ]
+      },
+      "dyson daniels": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 108
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -140
+          }
+        ]
+      },
+      "giannis antetokounmpo": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": 100
+          }
+        ],
+        "points": [
+          {
+            "point": 29.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 12.5,
+            "price": -114
+          }
+        ]
+      },
+      "jalen johnson": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -112
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 9.5,
+            "price": -125
+          }
+        ]
+      },
+      "kingston flemings": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -132
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 110
+          }
+        ]
+      },
+      "klay thompson": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ]
+      },
+      "luguentz dort": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -106
+          }
+        ]
+      },
+      "nickeil alexander-walker": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -130
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -158
+          }
+        ]
+      },
+      "onyeka okongwu": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -102
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -144
+          }
+        ]
+      },
+      "pelle larsson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -158
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 128
+          }
+        ]
+      }
+    }
+  },
+  "props_done": true,
   "slate": "2026-12-01",
   "slate_posted": true
 }
