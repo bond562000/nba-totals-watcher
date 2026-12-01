@@ -945,6 +945,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-30T21:54:23.169001-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 98,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 429.0,
+      "expected_ot_points": 0.1,
+      "final_total": null,
+      "game_id": "21718224",
+      "hi_80": 254.34,
+      "home": "Milwaukee Bucks",
+      "home_score": 112,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-01T02:54:09Z",
+      "line_over": -128,
+      "line_status": "fresh",
+      "line_total": 242.5,
+      "line_under": -104,
+      "lo_80": 237.57,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7013,
+      "p_push": 0.0,
+      "p_under": 0.2987,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 245.96,
+      "proj_regulation": 245.86,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-30"
