@@ -126,13 +126,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 179.0,
+      "last_clock": null,
       "last_eval_ts": 1796091573.1468308,
       "last_period": 4
     },
     "21718222": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -163,12 +164,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 412.0,
+      "last_clock": 308.0,
       "last_eval_ts": 1796092127.753502,
       "last_period": 4
     },
     "21718223": {
-      "last_clock": 359.0,
+      "last_clock": 226.0,
       "last_period": 3
     },
     "21718224": {
@@ -186,12 +187,12 @@
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 593.0,
       "last_eval_ts": 1796092803.431624,
-      "last_period": 3
+      "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=2 MAE=1.3 cover=100% hit=100% pushes=0; q4_2:00 n=2 MAE=5.3 cover=50% hit=50% pushes=0; q4_5:00 n=2 MAE=6.7 cover=100% hit=0% pushes=0; q4_6:30 n=2 MAE=6.8 cover=50% hit=100% pushes=0; q4_8:00 n=2 MAE=6.0 cover=50% hit=50% pushes=0",
+  "grade_sig": "q3_2:00 n=3 MAE=2.8 cover=100% hit=100% pushes=0; q4_2:00 n=3 MAE=5.5 cover=33% hit=67% pushes=0; q4_5:00 n=3 MAE=7.4 cover=67% hit=0% pushes=0; q4_6:30 n=3 MAE=7.2 cover=67% hit=100% pushes=0; q4_8:00 n=3 MAE=5.4 cover=67% hit=67% pushes=0",
   "last_lines": {
     "76ers@hawks": {
       "away": "Philadelphia 76ers",
