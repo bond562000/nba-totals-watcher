@@ -1163,6 +1163,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-30T22:17:56.536673-05:00",
+      "away": "Boston Celtics",
+      "away_score": 113,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 314.0,
+      "expected_ot_points": 0.0,
+      "final_total": null,
+      "game_id": "21718223",
+      "hi_80": 230.58,
+      "home": "Dallas Mavericks",
+      "home_score": 86,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-01T03:00:24Z",
+      "line_over": -125,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -104,
+      "lo_80": 216.11,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8499,
+      "p_push": 0.0,
+      "p_under": 0.1501,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 223.35,
+      "proj_regulation": 223.35,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-30"
