@@ -249,6 +249,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-11-30T21:08:12.952260-05:00",
+      "away": "Oklahoma City Thunder",
+      "away_score": 71,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 186.0,
+      "expected_ot_points": 0.54,
+      "final_total": null,
+      "game_id": "21718221",
+      "hi_80": 227.44,
+      "home": "Brooklyn Nets",
+      "home_score": 76,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-01T01:59:39Z",
+      "line_over": 104,
+      "line_status": "reused",
+      "line_total": 220.5,
+      "line_under": -138,
+      "lo_80": 203.89,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2994,
+      "p_push": 0.0,
+      "p_under": 0.7006,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 215.66,
+      "proj_regulation": 215.12,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-11-30"
