@@ -1,10 +1,319 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 462,
+  "credits_used_month": 38,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "76ers@hawks": {
+      "away": "Philadelphia 76ers",
+      "commence": "2026-12-05T00:10:00Z",
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "home": "Atlanta Hawks",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 1.5,
+      "total": 228.5,
+      "under": -110
+    },
+    "celtics@pistons": {
+      "away": "Boston Celtics",
+      "commence": "2026-12-06T00:40:00Z",
+      "event_id": "660e53501179ad96e6e960f9b259529e",
+      "home": "Detroit Pistons",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -105,
+      "spread": 1.5,
+      "total": 208.5,
+      "under": -115
+    },
+    "grizzlies@blazers": {
+      "away": "Memphis Grizzlies",
+      "commence": "2026-12-06T03:10:00Z",
+      "event_id": "c831f17ecf92e2899770e70dd077daad",
+      "home": "Portland Trail Blazers",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 6.5,
+      "total": 226.5,
+      "under": -110
+    },
+    "grizzlies@pistons": {
+      "away": "Memphis Grizzlies",
+      "commence": "2026-12-03T00:10:00Z",
+      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+      "home": "Detroit Pistons",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 6.5,
+      "total": 216.5,
+      "under": -110
+    },
+    "hornets@celtics": {
+      "away": "Charlotte Hornets",
+      "commence": "2026-12-03T00:40:00Z",
+      "event_id": "5facc89070f97fbf6de9a946d1560265",
+      "home": "Boston Celtics",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 12.5,
+      "total": 205.5,
+      "under": -110
+    },
+    "kings@suns": {
+      "away": "Sacramento Kings",
+      "commence": "2026-12-03T02:10:00Z",
+      "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "home": "Phoenix Suns",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 9.5,
+      "total": 221.5,
+      "under": -110
+    },
+    "knicks@bucks": {
+      "away": "New York Knicks",
+      "commence": "2026-12-03T01:10:00Z",
+      "event_id": "4e780cd917acc3de4a557ee4e415de25",
+      "home": "Milwaukee Bucks",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -115,
+      "spread": 7.5,
+      "total": 219.5,
+      "under": -105
+    },
+    "lakers@pelicans": {
+      "away": "Los Angeles Lakers",
+      "commence": "2026-12-03T01:10:00Z",
+      "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+      "home": "New Orleans Pelicans",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 9.5,
+      "total": 229.5,
+      "under": -110
+    },
+    "magic@mavericks": {
+      "away": "Orlando Magic",
+      "commence": "2026-12-03T01:10:00Z",
+      "event_id": "f329f72e7960849140f1eff6f520faec",
+      "home": "Dallas Mavericks",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 1.5,
+      "total": 218.5,
+      "under": -110
+    },
+    "nets@thunder": {
+      "away": "Brooklyn Nets",
+      "commence": "2026-12-03T01:10:00Z",
+      "event_id": "08eea00093454e2dd82966653810392e",
+      "home": "Oklahoma City Thunder",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 11.5,
+      "total": 222.5,
+      "under": -110
+    },
+    "nuggets@76ers": {
+      "away": "Denver Nuggets",
+      "commence": "2026-12-03T00:10:00Z",
+      "event_id": "553f927b33101f213f02080af0b0aa8f",
+      "home": "Philadelphia 76ers",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 6.5,
+      "total": 227.5,
+      "under": -110
+    },
+    "pacers@hawks": {
+      "away": "Indiana Pacers",
+      "commence": "2026-12-03T01:10:00Z",
+      "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+      "home": "Atlanta Hawks",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -108,
+      "spread": 5.5,
+      "total": 226.5,
+      "under": -112
+    },
+    "raptors@spurs": {
+      "away": "Toronto Raptors",
+      "commence": "2026-12-03T01:10:00Z",
+      "event_id": "f25c768a00d5a173b1e5e22a7176427c",
+      "home": "San Antonio Spurs",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 13.5,
+      "total": 215.5,
+      "under": -110
+    },
+    "spurs@mavericks": {
+      "away": "San Antonio Spurs",
+      "commence": "2026-12-05T02:40:00Z",
+      "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "home": "Dallas Mavericks",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 8.5,
+      "total": 223.5,
+      "under": -110
+    },
+    "timberwolves@clippers": {
+      "away": "Minnesota Timberwolves",
+      "commence": "2026-12-03T03:40:00Z",
+      "event_id": "5766d2e354a9bec31d848846edcf899e",
+      "home": "Los Angeles Clippers",
+      "last_update": "2026-12-02T17:07:06Z",
+      "over": -110,
+      "spread": 5.5,
+      "total": 213.5,
+      "under": -110
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "76ers@hawks": 228.5,
+    "celtics@pistons": 208.5,
+    "grizzlies@blazers": 226.5,
+    "grizzlies@pistons": 216.5,
+    "hornets@celtics": 205.5,
+    "kings@suns": 221.5,
+    "knicks@bucks": 219.5,
+    "lakers@pelicans": 229.5,
+    "magic@mavericks": 218.5,
+    "nets@thunder": 222.5,
+    "nuggets@76ers": 227.5,
+    "pacers@hawks": 226.5,
+    "raptors@spurs": 215.5,
+    "spurs@mavericks": 223.5,
+    "timberwolves@clippers": 213.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "76ers@hawks": {
+      "away": "Philadelphia 76ers",
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "home": "Atlanta Hawks",
+      "key": "76ers@hawks",
+      "spread": 1.5,
+      "total": 228.5
+    },
+    "celtics@pistons": {
+      "away": "Boston Celtics",
+      "event_id": "660e53501179ad96e6e960f9b259529e",
+      "home": "Detroit Pistons",
+      "key": "celtics@pistons",
+      "spread": 1.5,
+      "total": 208.5
+    },
+    "grizzlies@blazers": {
+      "away": "Memphis Grizzlies",
+      "event_id": "c831f17ecf92e2899770e70dd077daad",
+      "home": "Portland Trail Blazers",
+      "key": "grizzlies@blazers",
+      "spread": 6.5,
+      "total": 226.5
+    },
+    "grizzlies@pistons": {
+      "away": "Memphis Grizzlies",
+      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+      "home": "Detroit Pistons",
+      "key": "grizzlies@pistons",
+      "spread": 6.5,
+      "total": 216.5
+    },
+    "hornets@celtics": {
+      "away": "Charlotte Hornets",
+      "event_id": "5facc89070f97fbf6de9a946d1560265",
+      "home": "Boston Celtics",
+      "key": "hornets@celtics",
+      "spread": 12.5,
+      "total": 205.5
+    },
+    "kings@suns": {
+      "away": "Sacramento Kings",
+      "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "home": "Phoenix Suns",
+      "key": "kings@suns",
+      "spread": 9.5,
+      "total": 221.5
+    },
+    "knicks@bucks": {
+      "away": "New York Knicks",
+      "event_id": "4e780cd917acc3de4a557ee4e415de25",
+      "home": "Milwaukee Bucks",
+      "key": "knicks@bucks",
+      "spread": 7.5,
+      "total": 219.5
+    },
+    "lakers@pelicans": {
+      "away": "Los Angeles Lakers",
+      "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+      "home": "New Orleans Pelicans",
+      "key": "lakers@pelicans",
+      "spread": 9.5,
+      "total": 229.5
+    },
+    "magic@mavericks": {
+      "away": "Orlando Magic",
+      "event_id": "f329f72e7960849140f1eff6f520faec",
+      "home": "Dallas Mavericks",
+      "key": "magic@mavericks",
+      "spread": 1.5,
+      "total": 218.5
+    },
+    "nets@thunder": {
+      "away": "Brooklyn Nets",
+      "event_id": "08eea00093454e2dd82966653810392e",
+      "home": "Oklahoma City Thunder",
+      "key": "nets@thunder",
+      "spread": 11.5,
+      "total": 222.5
+    },
+    "nuggets@76ers": {
+      "away": "Denver Nuggets",
+      "event_id": "553f927b33101f213f02080af0b0aa8f",
+      "home": "Philadelphia 76ers",
+      "key": "nuggets@76ers",
+      "spread": 6.5,
+      "total": 227.5
+    },
+    "pacers@hawks": {
+      "away": "Indiana Pacers",
+      "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+      "home": "Atlanta Hawks",
+      "key": "pacers@hawks",
+      "spread": 5.5,
+      "total": 226.5
+    },
+    "raptors@spurs": {
+      "away": "Toronto Raptors",
+      "event_id": "f25c768a00d5a173b1e5e22a7176427c",
+      "home": "San Antonio Spurs",
+      "key": "raptors@spurs",
+      "spread": 13.5,
+      "total": 215.5
+    },
+    "spurs@mavericks": {
+      "away": "San Antonio Spurs",
+      "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "home": "Dallas Mavericks",
+      "key": "spurs@mavericks",
+      "spread": 8.5,
+      "total": 223.5
+    },
+    "timberwolves@clippers": {
+      "away": "Minnesota Timberwolves",
+      "event_id": "5766d2e354a9bec31d848846edcf899e",
+      "home": "Los Angeles Clippers",
+      "key": "timberwolves@clippers",
+      "spread": 5.5,
+      "total": 213.5
+    }
+  },
   "slate": "2026-12-02",
-  "slate_posted": false
+  "slate_posted": true
 }
