@@ -214,6 +214,7 @@
       "away_nick": "Clippers",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -230,7 +231,7 @@
       "evals": 1,
       "home": "Phoenix Suns",
       "home_nick": "Suns",
-      "last_clock": 424.0,
+      "last_clock": 324.0,
       "last_eval_ts": 1796183262.1190374,
       "last_period": 4,
       "posted": true,
