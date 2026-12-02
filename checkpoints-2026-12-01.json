@@ -867,6 +867,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-01T22:30:31.477583-05:00",
+      "away": "Toronto Raptors",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 518.0,
+      "expected_ot_points": 0.79,
+      "final_total": null,
+      "game_id": "21718230",
+      "hi_80": 240.69,
+      "home": "Houston Rockets",
+      "home_score": 94,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-02T03:15:53Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 229.5,
+      "line_under": -130,
+      "lo_80": 222.44,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6142,
+      "p_push": 0.0,
+      "p_under": 0.3858,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 231.57,
+      "proj_regulation": 230.78,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-01"
