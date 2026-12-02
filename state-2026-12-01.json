@@ -13,14 +13,17 @@
   "final_board_posted": true,
   "games": {
     "21718226": {
-      "last_clock": 235.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 165.0,
       "last_period": 3
     },
     "21718227": {
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 171.0,
+      "last_clock": 145.0,
       "last_period": 3
     },
     "21718228": {
@@ -28,11 +31,11 @@
       "last_period": 2
     },
     "21718229": {
-      "last_clock": null,
-      "last_period": 1
+      "last_clock": 717.0,
+      "last_period": 2
     },
     "21718230": {
-      "last_clock": 717.0,
+      "last_clock": 621.0,
       "last_period": 1
     }
   },
