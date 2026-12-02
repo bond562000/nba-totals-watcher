@@ -165,6 +165,7 @@
     "21718230": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -202,17 +203,17 @@
         }
       ],
       "evals": 2,
-      "last_clock": 489.0,
+      "last_clock": 404.0,
       "last_eval_ts": 1796182534.845261,
       "last_period": 4
     },
     "21718231": {
-      "last_clock": 460.0,
+      "last_clock": 389.0,
       "last_period": 3
     },
     "21718233": {
-      "last_clock": null,
-      "last_period": 1
+      "last_clock": 720.0,
+      "last_period": 2
     }
   },
   "grade_sig": "q3_2:00 n=4 MAE=9.8 cover=50% hit=100% pushes=0; q4_2:00 n=4 MAE=4.1 cover=50% hit=75% pushes=0; q4_5:00 n=4 MAE=7.3 cover=75% hit=100% pushes=0; q4_6:30 n=4 MAE=5.6 cover=50% hit=100% pushes=0; q4_8:00 n=4 MAE=10.7 cover=50% hit=50% pushes=0",
