@@ -16,6 +16,7 @@
     "21718226": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -47,7 +48,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 222.0,
+      "last_clock": 177.0,
       "last_eval_ts": 1796176497.3356597,
       "last_period": 4
     },
@@ -91,7 +92,7 @@
       "last_period": 4
     },
     "21718228": {
-      "last_clock": 382.0,
+      "last_clock": 354.0,
       "last_period": 3
     },
     "21718229": {
@@ -99,11 +100,11 @@
       "last_period": 2
     },
     "21718230": {
-      "last_clock": 604.0,
+      "last_clock": 549.0,
       "last_period": 2
     },
     "21718231": {
-      "last_clock": 611.0,
+      "last_clock": 550.0,
       "last_period": 1
     }
   },
