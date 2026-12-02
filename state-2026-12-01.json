@@ -135,6 +135,7 @@
       "away_nick": "Knicks",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -151,7 +152,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 406.0,
+      "last_clock": 329.0,
       "last_eval_ts": 1796179919.2911563,
       "last_period": 4,
       "posted": true,
@@ -161,12 +162,16 @@
       "posted_tier": "play"
     },
     "21718230": {
-      "last_clock": 397.0,
+      "last_clock": 261.0,
       "last_period": 3
     },
     "21718231": {
       "last_clock": null,
       "last_period": 2
+    },
+    "21718233": {
+      "last_clock": 654.0,
+      "last_period": 1
     }
   },
   "grade_sig": "q3_2:00 n=3 MAE=12.6 cover=33% hit=100% pushes=0; q4_2:00 n=3 MAE=5.4 cover=33% hit=67% pushes=0; q4_5:00 n=3 MAE=8.9 cover=67% hit=100% pushes=0; q4_6:30 n=3 MAE=7.2 cover=33% hit=100% pushes=0; q4_8:00 n=3 MAE=13.1 cover=33% hit=33% pushes=0",
