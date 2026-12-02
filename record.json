@@ -285,6 +285,19 @@
       "slate": "2026-12-01",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "LA Clippers",
+      "away_nick": "Clippers",
+      "game_id": "21718231",
+      "home": "Phoenix Suns",
+      "home_nick": "Suns",
+      "line": 208.5,
+      "posted_at": "2026-12-01T22:47:42.119285-05:00",
+      "side": "UNDER",
+      "slate": "2026-12-01",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
