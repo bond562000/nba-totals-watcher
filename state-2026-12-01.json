@@ -94,6 +94,7 @@
     "21718228": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -125,7 +126,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 285.0,
+      "last_clock": 180.0,
       "last_eval_ts": 1796178705.6590793,
       "last_period": 4
     },
@@ -148,7 +149,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 139.0,
+      "last_clock": 62.0,
       "last_eval_ts": 1796179919.2911563,
       "last_period": 3,
       "posted": true,
@@ -158,11 +159,11 @@
       "posted_tier": "play"
     },
     "21718230": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 701.0,
+      "last_period": 3
     },
     "21718231": {
-      "last_clock": 439.0,
+      "last_clock": 374.0,
       "last_period": 2
     }
   },
