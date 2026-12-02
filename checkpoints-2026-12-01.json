@@ -1125,6 +1125,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-01T23:07:55.426761-05:00",
+      "away": "LA Clippers",
+      "away_score": 88,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 424.0,
+      "expected_ot_points": 0.68,
+      "final_total": null,
+      "game_id": "21718231",
+      "hi_80": 210.58,
+      "home": "Phoenix Suns",
+      "home_score": 83,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-02T03:47:24Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 208.5,
+      "line_under": -114,
+      "lo_80": 193.99,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1686,
+      "p_push": 0.0,
+      "p_under": 0.8314,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 202.29,
+      "proj_regulation": 201.61,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-01"

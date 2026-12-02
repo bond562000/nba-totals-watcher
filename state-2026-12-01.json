@@ -214,6 +214,7 @@
       "away_nick": "Clippers",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -229,7 +230,7 @@
       "evals": 1,
       "home": "Phoenix Suns",
       "home_nick": "Suns",
-      "last_clock": 529.0,
+      "last_clock": 424.0,
       "last_eval_ts": 1796183262.1190374,
       "last_period": 4,
       "posted": true,
@@ -239,7 +240,7 @@
       "posted_tier": "play"
     },
     "21718233": {
-      "last_clock": 82.0,
+      "last_clock": null,
       "last_period": 2
     }
   },
