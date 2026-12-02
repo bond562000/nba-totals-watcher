@@ -242,11 +242,14 @@
       "posted_tier": "play"
     },
     "21718232": {
-      "last_clock": 215.0,
-      "last_period": 1
+      "last_clock": 609.0,
+      "last_period": 2
     },
     "21718233": {
-      "last_clock": 499.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 185.0,
       "last_period": 3
     }
   },
