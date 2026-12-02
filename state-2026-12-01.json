@@ -229,7 +229,7 @@
       "evals": 1,
       "home": "Phoenix Suns",
       "home_nick": "Suns",
-      "last_clock": 532.0,
+      "last_clock": 529.0,
       "last_eval_ts": 1796183262.1190374,
       "last_period": 4,
       "posted": true,
@@ -239,11 +239,11 @@
       "posted_tier": "play"
     },
     "21718233": {
-      "last_clock": 246.0,
+      "last_clock": 82.0,
       "last_period": 2
     }
   },
-  "grade_sig": "q3_2:00 n=4 MAE=9.8 cover=50% hit=100% pushes=0; q4_2:00 n=4 MAE=4.1 cover=50% hit=75% pushes=0; q4_5:00 n=4 MAE=7.3 cover=75% hit=100% pushes=0; q4_6:30 n=4 MAE=5.6 cover=50% hit=100% pushes=0; q4_8:00 n=4 MAE=10.7 cover=50% hit=50% pushes=0",
+  "grade_sig": "q3_2:00 n=5 MAE=8.6 cover=60% hit=100% pushes=0; q4_2:00 n=5 MAE=4.5 cover=40% hit=60% pushes=0; q4_5:00 n=5 MAE=6.8 cover=80% hit=80% pushes=0; q4_6:30 n=5 MAE=5.2 cover=60% hit=80% pushes=0; q4_8:00 n=5 MAE=8.9 cover=60% hit=60% pushes=0",
   "last_lines": {
     "76ers@hawks": {
       "away": "Philadelphia 76ers",
