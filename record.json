@@ -268,6 +268,19 @@
       "slate": "2026-11-30",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "New York Knicks",
+      "away_nick": "Knicks",
+      "game_id": "21718229",
+      "home": "Chicago Bulls",
+      "home_nick": "Bulls",
+      "line": 233.5,
+      "posted_at": "2026-12-01T21:51:59.291389-05:00",
+      "side": "OVER",
+      "slate": "2026-12-01",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
