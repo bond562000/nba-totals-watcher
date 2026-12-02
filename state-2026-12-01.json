@@ -135,6 +135,7 @@
       "away_nick": "Knicks",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -150,7 +151,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 444.0,
+      "last_clock": 406.0,
       "last_eval_ts": 1796179919.2911563,
       "last_period": 4,
       "posted": true,
