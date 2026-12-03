@@ -163,7 +163,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 400.0,
+      "last_clock": 351.0,
       "last_eval_ts": 1796266956.7954812,
       "last_period": 4
     },
@@ -172,6 +172,7 @@
       "away_nick": "Knicks",
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -189,7 +190,7 @@
       "evals": 1,
       "home": "Milwaukee Bucks",
       "home_nick": "Bucks",
-      "last_clock": 229.0,
+      "last_clock": 188.0,
       "last_eval_ts": 1796265899.744775,
       "last_period": 4,
       "posted": true,
@@ -317,7 +318,7 @@
       "evals": 2,
       "home": "Atlanta Hawks",
       "home_nick": "Hawks",
-      "last_clock": 284.0,
+      "last_clock": 248.0,
       "last_eval_ts": 1796266705.8352435,
       "last_period": 4,
       "posted": true,
@@ -351,7 +352,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 431.0,
+      "last_clock": 402.0,
       "last_eval_ts": 1796266768.6053584,
       "last_period": 4
     }
