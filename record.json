@@ -302,6 +302,19 @@
       "slate": "2026-12-01",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "New York Knicks",
+      "away_nick": "Knicks",
+      "game_id": "21718238",
+      "home": "Milwaukee Bucks",
+      "home_nick": "Bucks",
+      "line": 223.5,
+      "posted_at": "2026-12-02T21:44:59.744958-05:00",
+      "side": "OVER",
+      "slate": "2026-12-02",
+      "source": "watcher",
+      "tier": "lean"
     }
   ],
   "confirmed": []
