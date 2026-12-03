@@ -164,7 +164,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 206.0,
+      "last_clock": 195.0,
       "last_eval_ts": 1796266956.7954812,
       "last_period": 4
     },
@@ -269,12 +269,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 99.0,
+      "last_clock": 94.0,
       "last_eval_ts": 1796266644.490518,
       "last_period": 4
     },
     "21718242": {
-      "last_clock": 647.0,
+      "last_clock": 608.0,
       "last_period": 3
     },
     "21718244": {
@@ -361,12 +361,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 171.0,
+      "last_clock": 139.0,
       "last_eval_ts": 1796266768.6053584,
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=4 MAE=6.9 cover=75% hit=50% pushes=0; q4_2:00 n=4 MAE=6.2 cover=25% hit=50% pushes=0; q4_5:00 n=4 MAE=6.0 cover=50% hit=50% pushes=0; q4_6:30 n=4 MAE=5.2 cover=75% hit=75% pushes=0; q4_8:00 n=4 MAE=5.6 cover=75% hit=25% pushes=0",
+  "grade_sig": "q3_2:00 n=5 MAE=7.6 cover=80% hit=40% pushes=0; q4_2:00 n=5 MAE=6.5 cover=20% hit=40% pushes=0; q4_5:00 n=5 MAE=6.1 cover=60% hit=60% pushes=0; q4_6:30 n=5 MAE=5.8 cover=80% hit=60% pushes=0; q4_8:00 n=5 MAE=6.0 cover=80% hit=40% pushes=0",
   "last_lines": {
     "76ers@hawks": {
       "away": "Philadelphia 76ers",
