@@ -164,7 +164,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 228.0,
+      "last_clock": 206.0,
       "last_eval_ts": 1796266956.7954812,
       "last_period": 4
     },
@@ -269,13 +269,13 @@
         }
       ],
       "evals": 2,
-      "last_clock": 138.0,
+      "last_clock": 99.0,
       "last_eval_ts": 1796266644.490518,
       "last_period": 4
     },
     "21718242": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 647.0,
+      "last_period": 3
     },
     "21718244": {
       "away": "Indiana Pacers",
@@ -324,7 +324,7 @@
       "evals": 2,
       "home": "Atlanta Hawks",
       "home_nick": "Hawks",
-      "last_clock": 72.0,
+      "last_clock": null,
       "last_eval_ts": 1796266705.8352435,
       "last_period": 4,
       "posted": true,
@@ -336,6 +336,7 @@
     "21718247": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -359,7 +360,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 221.0,
+      "last_clock": 171.0,
       "last_eval_ts": 1796266768.6053584,
       "last_period": 4
     }
