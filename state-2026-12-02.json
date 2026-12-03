@@ -316,7 +316,7 @@
       "posted_tier": "play"
     },
     "21718243": {
-      "last_clock": 303.0,
+      "last_clock": 274.0,
       "last_period": 2
     },
     "21718244": {
@@ -408,7 +408,7 @@
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=9 MAE=6.8 cover=89% hit=67% pushes=0; q4_2:00 n=9 MAE=5.5 cover=33% hit=56% pushes=0; q4_5:00 n=9 MAE=5.1 cover=67% hit=67% pushes=0; q4_6:30 n=9 MAE=5.1 cover=78% hit=56% pushes=0; q4_8:00 n=9 MAE=5.6 cover=89% hit=44% pushes=0",
+  "grade_sig": "q3_2:00 n=10 MAE=6.9 cover=90% hit=70% pushes=0; q4_2:00 n=10 MAE=5.7 cover=30% hit=50% pushes=0; q4_5:00 n=10 MAE=5.0 cover=70% hit=70% pushes=0; q4_6:30 n=10 MAE=5.1 cover=80% hit=60% pushes=0; q4_8:00 n=10 MAE=6.1 cover=80% hit=40% pushes=0",
   "last_lines": {
     "76ers@hawks": {
       "away": "Philadelphia 76ers",
