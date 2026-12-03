@@ -1978,6 +1978,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-02T23:05:52.535387-05:00",
+      "away": "Sacramento Kings",
+      "away_score": 86,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 428.0,
+      "expected_ot_points": 0.04,
+      "final_total": null,
+      "game_id": "21718242",
+      "hi_80": 230.4,
+      "home": "Phoenix Suns",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-03T03:56:30Z",
+      "line_over": -125,
+      "line_status": "reused",
+      "line_total": 222.5,
+      "line_under": -106,
+      "lo_80": 213.7,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4722,
+      "p_push": 0.0,
+      "p_under": 0.5278,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 222.05,
+      "proj_regulation": 222.01,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-02"
