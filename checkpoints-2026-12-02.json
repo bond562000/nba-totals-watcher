@@ -1827,6 +1827,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-02T22:28:25.280308-05:00",
+      "away": "Orlando Magic",
+      "away_score": 98,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 146.0,
+      "expected_ot_points": 0.67,
+      "final_total": null,
+      "game_id": "21718237",
+      "hi_80": 207.01,
+      "home": "Dallas Mavericks",
+      "home_score": 93,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-03T03:01:45Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 206.5,
+      "line_under": -130,
+      "lo_80": 197.32,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1255,
+      "p_push": 0.0,
+      "p_under": 0.8745,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 202.16,
+      "proj_regulation": 201.49,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-02"
