@@ -2185,6 +2185,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-03T00:35:47.466361-05:00",
+      "away": "Minnesota Timberwolves",
+      "away_score": 107,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 427.0,
+      "expected_ot_points": 0.81,
+      "final_total": null,
+      "game_id": "21718243",
+      "hi_80": 255.53,
+      "home": "LA Clippers",
+      "home_score": 104,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-03T05:16:37Z",
+      "line_over": -136,
+      "line_status": "reused",
+      "line_total": 246.5,
+      "line_under": 102,
+      "lo_80": 238.77,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5395,
+      "p_push": 0.0,
+      "p_under": 0.4605,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 247.15,
+      "proj_regulation": 246.34,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-02"
