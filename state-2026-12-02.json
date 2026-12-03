@@ -161,7 +161,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 627.0,
+      "last_clock": 568.0,
       "last_eval_ts": 1796266956.7954812,
       "last_period": 4
     },
@@ -187,7 +187,7 @@
       "evals": 1,
       "home": "Milwaukee Bucks",
       "home_nick": "Bucks",
-      "last_clock": 308.0,
+      "last_clock": 295.0,
       "last_eval_ts": 1796265899.744775,
       "last_period": 4,
       "posted": true,
@@ -216,7 +216,7 @@
       "evals": 1,
       "home": "New Orleans Pelicans",
       "home_nick": "Pelicans",
-      "last_clock": 488.0,
+      "last_clock": 465.0,
       "last_eval_ts": 1796266211.6452267,
       "last_period": 4,
       "posted": true,
@@ -257,7 +257,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 538.0,
+      "last_clock": 500.0,
       "last_eval_ts": 1796266644.490518,
       "last_period": 4
     },
@@ -270,6 +270,7 @@
       "away_nick": "Pacers",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -309,7 +310,7 @@
       "evals": 2,
       "home": "Atlanta Hawks",
       "home_nick": "Hawks",
-      "last_clock": 466.0,
+      "last_clock": 419.0,
       "last_eval_ts": 1796266705.8352435,
       "last_period": 4,
       "posted": true,
@@ -320,7 +321,8 @@
     },
     "21718247": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -341,7 +343,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 597.0,
+      "last_clock": 550.0,
       "last_eval_ts": 1796266768.6053584,
       "last_period": 4
     }
