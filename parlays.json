@@ -12146,7 +12146,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "16/16",
           "stat": "rebounds",
           "team": "New York Knicks",
@@ -12621,7 +12621,7 @@
           "probability": 0.5794493560000001,
           "probability_label": "UNCALIBRATED",
           "projection": 224.0,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         }
       ],
