@@ -543,6 +543,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-02T21:36:42.402201-05:00",
+      "away": "Charlotte Hornets",
+      "away_score": 84,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 318.0,
+      "expected_ot_points": 0.4,
+      "final_total": null,
+      "game_id": "21718236",
+      "hi_80": 205.67,
+      "home": "Boston Celtics",
+      "home_score": 92,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-03T02:27:13Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 199.5,
+      "line_under": -130,
+      "lo_80": 191.63,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4386,
+      "p_push": 0.0,
+      "p_under": 0.5614,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 198.65,
+      "proj_regulation": 198.26,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-02"
