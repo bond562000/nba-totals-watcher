@@ -353,6 +353,19 @@
       "slate": "2026-12-02",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Sacramento Kings",
+      "away_nick": "Kings",
+      "game_id": "21718242",
+      "home": "Phoenix Suns",
+      "home_nick": "Suns",
+      "line": 222.5,
+      "posted_at": "2026-12-02T22:56:46.611328-05:00",
+      "side": "OVER",
+      "slate": "2026-12-02",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
