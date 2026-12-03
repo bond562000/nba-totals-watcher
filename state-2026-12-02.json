@@ -141,6 +141,7 @@
     "21718237": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -162,7 +163,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 451.0,
+      "last_clock": 420.0,
       "last_eval_ts": 1796266956.7954812,
       "last_period": 4
     },
@@ -219,7 +220,7 @@
       "evals": 1,
       "home": "New Orleans Pelicans",
       "home_nick": "Pelicans",
-      "last_clock": 323.0,
+      "last_clock": 262.0,
       "last_eval_ts": 1796266211.6452267,
       "last_period": 4,
       "posted": true,
@@ -231,6 +232,7 @@
     "21718241": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -260,7 +262,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 450.0,
+      "last_clock": 383.0,
       "last_eval_ts": 1796266644.490518,
       "last_period": 4
     },
