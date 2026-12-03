@@ -60,35 +60,43 @@
           "model": "pace_fallback",
           "proj": 234.0,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-02T20:51:54.982965-05:00",
+          "edge": 1.5,
+          "line": 232.5,
+          "model": "pace_fallback",
+          "proj": 234.0,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1796262157.5166287,
-      "last_period": 3
+      "last_period": 4
     },
     "21718236": {
       "last_clock": null,
       "last_period": 2
     },
     "21718237": {
-      "last_clock": 599.0,
+      "last_clock": 556.0,
       "last_period": 2
     },
     "21718238": {
-      "last_clock": 296.0,
+      "last_clock": 267.0,
       "last_period": 2
     },
     "21718240": {
-      "last_clock": 521.0,
+      "last_clock": 504.0,
       "last_period": 2
     },
     "21718241": {
-      "last_clock": 425.0,
+      "last_clock": 375.0,
       "last_period": 2
     },
     "21718244": {
-      "last_clock": 464.0,
+      "last_clock": 437.0,
       "last_period": 2
     },
     "21718247": {
