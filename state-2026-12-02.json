@@ -164,7 +164,7 @@
       "evals": 1,
       "home": "Milwaukee Bucks",
       "home_nick": "Bucks",
-      "last_clock": 619.0,
+      "last_clock": 589.0,
       "last_eval_ts": 1796265899.744775,
       "last_period": 4,
       "posted": true,
@@ -213,15 +213,23 @@
           "model": "possession_estimate",
           "proj": 220.9,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-02T21:55:21.256749-05:00",
+          "edge": 2.8,
+          "line": 223.5,
+          "model": "pace_fallback",
+          "proj": 226.3,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1796266147.2670097,
-      "last_period": 3
+      "last_period": 4
     },
     "21718242": {
-      "last_clock": 315.0,
+      "last_clock": 310.0,
       "last_period": 2
     },
     "21718244": {
