@@ -315,6 +315,19 @@
       "slate": "2026-12-02",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "Los Angeles Lakers",
+      "away_nick": "Lakers",
+      "game_id": "21718240",
+      "home": "New Orleans Pelicans",
+      "home_nick": "Pelicans",
+      "line": 243.5,
+      "posted_at": "2026-12-02T21:50:11.645405-05:00",
+      "side": "OVER",
+      "slate": "2026-12-02",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
