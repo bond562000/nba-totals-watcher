@@ -370,6 +370,19 @@
       "slate": "2026-12-02",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Minnesota Timberwolves",
+      "away_nick": "Timberwolves",
+      "game_id": "21718243",
+      "home": "LA Clippers",
+      "home_nick": "Clippers",
+      "line": 246.5,
+      "posted_at": "2026-12-03T00:16:40.573980-05:00",
+      "side": "OVER",
+      "slate": "2026-12-02",
+      "source": "watcher",
+      "tier": "lean"
     }
   ],
   "confirmed": []
