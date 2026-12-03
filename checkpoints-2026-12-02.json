@@ -923,6 +923,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-02T21:59:28.606883-05:00",
+      "away": "New York Knicks",
+      "away_score": 95,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 425.0,
+      "expected_ot_points": 0.86,
+      "final_total": null,
+      "game_id": "21718238",
+      "hi_80": 234.29,
+      "home": "Milwaukee Bucks",
+      "home_score": 97,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-03T02:59:12Z",
+      "line_over": 108,
+      "line_status": "fresh",
+      "line_total": 225.5,
+      "line_under": -144,
+      "lo_80": 217.61,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5276,
+      "p_push": 0.0,
+      "p_under": 0.4724,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 225.95,
+      "proj_regulation": 225.09,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-02"
