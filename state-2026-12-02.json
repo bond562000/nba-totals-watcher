@@ -318,6 +318,7 @@
     "21718243": {
       "away": "Minnesota Timberwolves",
       "away_nick": "Timberwolves",
+      "buyout_posted": true,
       "checkpoints": [
         "q3_2:00",
         "q4_2:00",
@@ -338,7 +339,7 @@
       "evals": 1,
       "home": "LA Clippers",
       "home_nick": "Clippers",
-      "last_clock": 178.0,
+      "last_clock": null,
       "last_eval_ts": 1796275000.5736678,
       "last_period": 4,
       "posted": true,
