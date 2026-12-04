@@ -537,6 +537,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-04T00:10:29.243276-05:00",
+      "away": "Utah Jazz",
+      "away_score": 92,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 338.0,
+      "expected_ot_points": 0.13,
+      "final_total": null,
+      "game_id": "21718248",
+      "hi_80": 229.94,
+      "home": "Portland Trail Blazers",
+      "home_score": 104,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-04T04:53:15Z",
+      "line_over": -136,
+      "line_status": "reused",
+      "line_total": 216.5,
+      "line_under": 102,
+      "lo_80": 214.88,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8427,
+      "p_push": 0.0,
+      "p_under": 0.1573,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 222.41,
+      "proj_regulation": 222.28,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-03"
