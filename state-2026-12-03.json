@@ -86,6 +86,7 @@
     "21718248": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -115,7 +116,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 544.0,
+      "last_clock": 424.0,
       "last_eval_ts": 1796360004.3032231,
       "last_period": 4
     }
