@@ -203,6 +203,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-03T21:49:00.671493-05:00",
+      "away": "Washington Wizards",
+      "away_score": 107,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 166.0,
+      "expected_ot_points": 1.11,
+      "final_total": null,
+      "game_id": "21718245",
+      "hi_80": 236.79,
+      "home": "Miami Heat",
+      "home_score": 110,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-04T02:25:27Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 227.5,
+      "line_under": -130,
+      "lo_80": 226.1,
+      "missing_inputs": [
+        "current_lineup",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8277,
+      "p_push": 0.0,
+      "p_under": 0.1723,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 231.44,
+      "proj_regulation": 230.34,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-03"
