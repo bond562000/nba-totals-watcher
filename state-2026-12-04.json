@@ -33,6 +33,14 @@
           "model": "pace_fallback",
           "proj": 214.2,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-04T21:04:24.505080-05:00",
+          "edge": -4.3,
+          "line": 218.5,
+          "model": "pace_fallback",
+          "proj": 214.2,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
