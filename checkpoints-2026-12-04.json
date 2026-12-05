@@ -122,6 +122,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-04T21:18:31.285400-05:00",
+      "away": "Philadelphia 76ers",
+      "away_score": 86,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 318.0,
+      "expected_ot_points": 0.31,
+      "final_total": null,
+      "game_id": "24974479",
+      "hi_80": 211.52,
+      "home": "Atlanta Hawks",
+      "home_score": 95,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-05T02:05:00Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 212.5,
+      "line_under": -130,
+      "lo_80": 197.4,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0723,
+      "p_push": 0.0,
+      "p_under": 0.9277,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 204.46,
+      "proj_regulation": 204.16,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-04"
