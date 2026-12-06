@@ -250,6 +250,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-05T23:57:44.336408-05:00",
+      "away": "Memphis Grizzlies",
+      "away_score": 83,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 548.0,
+      "expected_ot_points": 0.11,
+      "final_total": null,
+      "game_id": "24974482",
+      "hi_80": 198.28,
+      "home": "Portland Trail Blazers",
+      "home_score": 68,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-06T04:46:17Z",
+      "line_over": 108,
+      "line_status": "reused",
+      "line_total": 190.5,
+      "line_under": -144,
+      "lo_80": 179.59,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4152,
+      "p_push": 0.0,
+      "p_under": 0.5848,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 188.94,
+      "proj_regulation": 188.83,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-05"
