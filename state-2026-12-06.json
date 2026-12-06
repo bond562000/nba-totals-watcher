@@ -33,7 +33,7 @@
       "evals": 1,
       "home": "Houston Rockets",
       "home_nick": "Rockets",
-      "last_clock": 539.0,
+      "last_clock": 521.0,
       "last_eval_ts": 1796595345.9672313,
       "last_period": 4,
       "posted": true,
@@ -43,7 +43,7 @@
       "posted_tier": "play"
     },
     "24975407": {
-      "last_clock": 311.0,
+      "last_clock": 244.0,
       "last_period": 1
     }
   },
