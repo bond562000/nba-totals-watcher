@@ -17,7 +17,8 @@
       "away": "Phoenix Suns",
       "away_nick": "Suns",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -32,9 +33,9 @@
       "evals": 1,
       "home": "Houston Rockets",
       "home_nick": "Rockets",
-      "last_clock": 170.0,
+      "last_clock": 539.0,
       "last_eval_ts": 1796595345.9672313,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 224.5,
       "posted_price": -122,
@@ -42,7 +43,7 @@
       "posted_tier": "play"
     },
     "24975407": {
-      "last_clock": 598.0,
+      "last_clock": 311.0,
       "last_period": 1
     }
   },
