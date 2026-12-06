@@ -421,6 +421,19 @@
       "slate": "2026-12-05",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Phoenix Suns",
+      "away_nick": "Suns",
+      "game_id": "24975406",
+      "home": "Houston Rockets",
+      "home_nick": "Rockets",
+      "line": 224.5,
+      "posted_at": "2026-12-06T17:15:45.967583-05:00",
+      "side": "OVER",
+      "slate": "2026-12-06",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
