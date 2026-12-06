@@ -6,6 +6,10 @@
   "credits_remaining": 409,
   "credits_used_month": 91,
   "early_board_posted": true,
+  "espn": {
+    "backoff_until": 0,
+    "fails": 0
+  },
   "final_board_posted": true,
   "games": {},
   "last_lines": {
