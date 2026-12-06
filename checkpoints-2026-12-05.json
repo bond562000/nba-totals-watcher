@@ -81,6 +81,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-05T21:40:17.699245-05:00",
+      "away": "Boston Celtics",
+      "away_score": 104,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 397.0,
+      "expected_ot_points": 0.22,
+      "final_total": null,
+      "game_id": "24974481",
+      "hi_80": 235.85,
+      "home": "Detroit Pistons",
+      "home_score": 93,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-06T02:20:59Z",
+      "line_over": 104,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -138,
+      "lo_80": 220.03,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.9546,
+      "p_push": 0.0,
+      "p_under": 0.0454,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 227.94,
+      "proj_regulation": 227.73,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-05"
