@@ -455,6 +455,19 @@
       "slate": "2026-12-06",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Sacramento Kings",
+      "away_nick": "Kings",
+      "game_id": "24975412",
+      "home": "Denver Nuggets",
+      "home_nick": "Nuggets",
+      "line": 211.5,
+      "posted_at": "2026-12-06T22:36:44.857844-05:00",
+      "side": "UNDER",
+      "slate": "2026-12-06",
+      "source": "watcher",
+      "tier": "lean"
     }
   ],
   "confirmed": []
