@@ -99,7 +99,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 423.0,
+      "last_clock": 386.0,
       "last_eval_ts": 1796604928.7194679,
       "last_period": 4
     },
@@ -108,6 +108,7 @@
       "away_nick": "Wizards",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -123,7 +124,7 @@
       "evals": 1,
       "home": "New York Knicks",
       "home_nick": "Knicks",
-      "last_clock": 471.0,
+      "last_clock": 411.0,
       "last_eval_ts": 1796604805.9477553,
       "last_period": 4,
       "posted": true,
@@ -133,7 +134,7 @@
       "posted_tier": "play"
     },
     "24975410": {
-      "last_clock": 89.0,
+      "last_clock": null,
       "last_period": 2
     },
     "24975411": {
