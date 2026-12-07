@@ -381,6 +381,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-06T19:51:23.840762-05:00",
+      "away": "Washington Wizards",
+      "away_score": 80,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 157.0,
+      "expected_ot_points": 0.55,
+      "final_total": null,
+      "game_id": "24975409",
+      "hi_80": 234.26,
+      "home": "New York Knicks",
+      "home_score": 75,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-07T00:49:15Z",
+      "line_over": 100,
+      "line_status": "reused",
+      "line_total": 219.5,
+      "line_under": -132,
+      "lo_80": 210.92,
+      "missing_inputs": [
+        "quarter_splits",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6329,
+      "p_push": 0.0,
+      "p_under": 0.3671,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 222.59,
+      "proj_regulation": 222.05,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-06"
