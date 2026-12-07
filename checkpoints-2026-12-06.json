@@ -1360,6 +1360,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-06T23:07:08.201965-05:00",
+      "away": "Sacramento Kings",
+      "away_score": 95,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 180.0,
+      "expected_ot_points": 0.02,
+      "final_total": null,
+      "game_id": "24975412",
+      "hi_80": 222.13,
+      "home": "Denver Nuggets",
+      "home_score": 108,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-07T03:36:36Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 211.5,
+      "line_under": -114,
+      "lo_80": 211.36,
+      "missing_inputs": [
+        "current_lineup",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8941,
+      "p_push": 0.0,
+      "p_under": 0.1059,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 216.74,
+      "proj_regulation": 216.73,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-06"
