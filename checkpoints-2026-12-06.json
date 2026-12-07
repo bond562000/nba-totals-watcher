@@ -1103,6 +1103,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-06T21:13:46.813105-05:00",
+      "away": "Los Angeles Lakers",
+      "away_score": 111,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 168.0,
+      "expected_ot_points": 0.91,
+      "final_total": null,
+      "game_id": "24975411",
+      "hi_80": 237.45,
+      "home": "Oklahoma City Thunder",
+      "home_score": 107,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-07T01:58:16Z",
+      "line_over": -136,
+      "line_status": "reused",
+      "line_total": 228.5,
+      "line_under": 102,
+      "lo_80": 227.06,
+      "missing_inputs": [
+        "recent_window_efficiency",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8227,
+      "p_push": 0.0,
+      "p_under": 0.1773,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 232.26,
+      "proj_regulation": 231.35,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-06"
