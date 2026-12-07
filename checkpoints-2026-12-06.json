@@ -510,6 +510,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-06T20:08:41.736437-05:00",
+      "away": "Orlando Magic",
+      "away_score": 97,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 423.0,
+      "expected_ot_points": 0.05,
+      "final_total": null,
+      "game_id": "24975408",
+      "hi_80": 217.48,
+      "home": "Cleveland Cavaliers",
+      "home_score": 81,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-07T00:55:20Z",
+      "line_over": -104,
+      "line_status": "reused",
+      "line_total": 201.5,
+      "line_under": -128,
+      "lo_80": 201.12,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8893,
+      "p_push": 0.0,
+      "p_under": 0.1107,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 209.3,
+      "proj_regulation": 209.25,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-06"
