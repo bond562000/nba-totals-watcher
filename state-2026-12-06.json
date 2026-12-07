@@ -77,6 +77,7 @@
     "24975408": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -100,7 +101,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 340.0,
+      "last_clock": 159.0,
       "last_eval_ts": 1796604928.7194679,
       "last_period": 4
     },
@@ -127,7 +128,7 @@
       "evals": 1,
       "home": "New York Knicks",
       "home_nick": "Knicks",
-      "last_clock": 324.0,
+      "last_clock": 207.0,
       "last_eval_ts": 1796604805.9477553,
       "last_period": 4,
       "posted": true,
@@ -141,8 +142,8 @@
       "last_period": 2
     },
     "24975411": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 565.0,
+      "last_period": 3
     }
   },
   "grade_sig": "q3_2:00 n=2 MAE=4.5 cover=100% hit=100% pushes=0; q4_2:00 n=2 MAE=3.7 cover=100% hit=100% pushes=0; q4_5:00 n=1 MAE=10.4 cover=0% hit=100% pushes=0; q4_6:30 n=1 MAE=15.5 cover=0% hit=0% pushes=0; q4_8:00 n=2 MAE=9.4 cover=50% hit=50% pushes=0",
