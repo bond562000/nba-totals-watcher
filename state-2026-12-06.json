@@ -139,7 +139,10 @@
       "posted_tier": "play"
     },
     "24975410": {
-      "last_clock": 326.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 176.0,
       "last_period": 3
     },
     "24975411": {
@@ -165,7 +168,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 119.0,
+      "last_clock": null,
       "last_eval_ts": 1796607682.8979878,
       "last_period": 3
     }
