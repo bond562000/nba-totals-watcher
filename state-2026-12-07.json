@@ -1,10 +1,11 @@
 {
   "credits_by_feature": {
+    "live": 1,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 380,
-  "credits_used_month": 120,
+  "credits_remaining": 379,
+  "credits_used_month": 121,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -13,22 +14,43 @@
   "final_board_posted": true,
   "games": {
     "24975413": {
+      "away": "Miami Heat",
+      "away_nick": "Heat",
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 165.0,
-      "last_period": 3
+      "decisions": [
+        {
+          "at": "2026-12-07T20:52:16.710532-05:00",
+          "edge": 10.7,
+          "line": 263.5,
+          "model": "possession_estimate",
+          "proj": 274.2,
+          "verdict": "OVER"
+        }
+      ],
+      "evals": 1,
+      "home": "Indiana Pacers",
+      "home_nick": "Pacers",
+      "last_clock": 122.0,
+      "last_eval_ts": 1796694736.710272,
+      "last_period": 3,
+      "posted": true,
+      "posted_line": 263.5,
+      "posted_price": -106,
+      "posted_side": "OVER",
+      "posted_tier": "play"
     },
     "24975414": {
       "last_clock": null,
       "last_period": 2
     },
     "24975415": {
-      "last_clock": 456.0,
+      "last_clock": 433.0,
       "last_period": 2
     },
     "24975416": {
-      "last_clock": 559.0,
+      "last_clock": 493.0,
       "last_period": 2
     }
   },
@@ -38,69 +60,63 @@
       "commence": "2026-12-09T00:10:00Z",
       "event_id": "d227a4aed470de9d15141e0e5fd3191e",
       "home": "Atlanta Hawks",
-      "last_update": "2026-12-07T17:05:59Z",
-      "over": -115,
-      "spread": 3.5,
-      "total": 214.5,
-      "under": -105
+      "last_update": "2026-12-08T01:52:13Z",
+      "over": -108,
+      "total": 216.5,
+      "under": -112
     },
     "heat@pacers": {
       "away": "Miami Heat",
-      "commence": "2026-12-08T00:10:00Z",
+      "commence": "2026-12-08T00:11:00Z",
       "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
       "home": "Indiana Pacers",
-      "last_update": "2026-12-07T17:05:59Z",
-      "over": -110,
-      "spread": 1.5,
-      "total": 235.5,
-      "under": -110
+      "last_update": "2026-12-08T01:52:13Z",
+      "over": -106,
+      "total": 263.5,
+      "under": -125
     },
     "hornets@raptors": {
       "away": "Charlotte Hornets",
-      "commence": "2026-12-08T00:40:00Z",
+      "commence": "2026-12-08T00:42:00Z",
       "event_id": "59ebce97464775b69a51777d9647b2e8",
       "home": "Toronto Raptors",
-      "last_update": "2026-12-07T17:05:59Z",
-      "over": -114,
-      "spread": 6.5,
-      "total": 208.5,
-      "under": -106
+      "last_update": "2026-12-08T01:52:13Z",
+      "over": -108,
+      "total": 215.5,
+      "under": -122
     },
     "nets@bulls": {
       "away": "Brooklyn Nets",
-      "commence": "2026-12-08T01:10:00Z",
+      "commence": "2026-12-08T01:11:00Z",
       "event_id": "47d21aa0e127c074ea66dd811163731b",
       "home": "Chicago Bulls",
-      "last_update": "2026-12-07T17:05:59Z",
-      "over": -114,
-      "spread": 3.5,
-      "total": 228.5,
-      "under": -106
+      "last_update": "2026-12-08T01:52:13Z",
+      "over": -108,
+      "total": 226.5,
+      "under": -122
     },
     "spurs@grizzlies": {
       "away": "San Antonio Spurs",
       "commence": "2026-12-09T02:40:00Z",
       "event_id": "c3b57d1696c9a70238a581ec77f73205",
       "home": "Memphis Grizzlies",
-      "last_update": "2026-12-07T17:05:59Z",
-      "over": -110,
-      "spread": 7.5,
-      "total": 220.5,
-      "under": -110
+      "last_update": "2026-12-08T01:52:13Z",
+      "over": -106,
+      "total": 218.5,
+      "under": -114
     },
     "warriors@pelicans": {
       "away": "Golden State Warriors",
-      "commence": "2026-12-08T01:10:00Z",
+      "commence": "2026-12-08T01:11:00Z",
       "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
       "home": "New Orleans Pelicans",
-      "last_update": "2026-12-07T17:05:59Z",
-      "over": -108,
-      "spread": 3.5,
-      "total": 232.5,
-      "under": -112
+      "last_update": "2026-12-08T01:52:13Z",
+      "over": -120,
+      "total": 227.5,
+      "under": -110
     }
   },
-  "odds_calls": 3,
+  "odds_calls": 4,
   "pregame": {
     "celtics@hawks": 214.5,
     "heat@pacers": 235.5,
