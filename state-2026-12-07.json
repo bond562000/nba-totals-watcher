@@ -120,7 +120,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 125.0,
+      "last_clock": 68.0,
       "last_eval_ts": 1796698336.0640266,
       "last_period": 4
     },
@@ -147,12 +147,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 605.0,
+      "last_clock": 567.0,
       "last_eval_ts": 1796699371.1441126,
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=1 MAE=20.6 cover=0% hit=100% pushes=0; q4_2:00 n=1 MAE=6.4 cover=0% hit=100% pushes=0; q4_5:00 n=1 MAE=17.9 cover=0% hit=0% pushes=0; q4_6:30 n=1 MAE=20.8 cover=0% hit=0% pushes=0; q4_8:00 n=1 MAE=18.6 cover=0% hit=0% pushes=0",
+  "grade_sig": "q3_2:00 n=2 MAE=14.8 cover=50% hit=100% pushes=0; q4_2:00 n=2 MAE=4.7 cover=50% hit=50% pushes=0; q4_5:00 n=2 MAE=10.3 cover=50% hit=50% pushes=0; q4_6:30 n=2 MAE=14.5 cover=0% hit=50% pushes=0; q4_8:00 n=2 MAE=13.0 cover=50% hit=50% pushes=0",
   "last_lines": {
     "celtics@hawks": {
       "away": "Boston Celtics",
