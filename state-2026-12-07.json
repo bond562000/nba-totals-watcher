@@ -49,6 +49,7 @@
     "24975414": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -78,7 +79,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 477.0,
+      "last_clock": 408.0,
       "last_eval_ts": 1796697177.6357794,
       "last_period": 4
     },
@@ -97,12 +98,12 @@
         }
       ],
       "evals": 1,
-      "last_clock": 163.0,
+      "last_clock": 120.0,
       "last_eval_ts": 1796697909.448075,
       "last_period": 3
     },
     "24975416": {
-      "last_clock": 496.0,
+      "last_clock": 485.0,
       "last_period": 3
     }
   },
