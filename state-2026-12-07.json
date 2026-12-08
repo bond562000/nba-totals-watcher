@@ -37,7 +37,7 @@
       "evals": 1,
       "home": "Indiana Pacers",
       "home_nick": "Pacers",
-      "last_clock": 164.0,
+      "last_clock": null,
       "last_eval_ts": 1796694736.710272,
       "last_period": 4,
       "posted": true,
@@ -58,15 +58,23 @@
           "model": "possession_estimate",
           "proj": 220.1,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-07T21:31:56.827624-05:00",
+          "edge": 5.2,
+          "line": 217.5,
+          "model": "pace_fallback",
+          "proj": 222.7,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": 121.0,
+      "last_clock": null,
       "last_eval_ts": 1796696751.5658448,
       "last_period": 3
     },
     "24975415": {
-      "last_clock": 606.0,
+      "last_clock": 576.0,
       "last_period": 3
     },
     "24975416": {
