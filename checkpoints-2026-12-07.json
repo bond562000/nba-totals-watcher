@@ -421,6 +421,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-07T21:57:20.203510-05:00",
+      "away": "Golden State Warriors",
+      "away_score": 78,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 176.0,
+      "expected_ot_points": 0.51,
+      "final_total": null,
+      "game_id": "24975416",
+      "hi_80": 232.73,
+      "home": "New Orleans Pelicans",
+      "home_score": 72,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-08T02:52:08Z",
+      "line_over": -118,
+      "line_status": "reused",
+      "line_total": 229.5,
+      "line_under": -112,
+      "lo_80": 207.74,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1711,
+      "p_push": 0.0,
+      "p_under": 0.8289,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 220.24,
+      "proj_regulation": 219.73,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-07"
