@@ -1,10 +1,586 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2,
+    "props": 3
+  },
+  "credits_remaining": 356,
+  "credits_used_month": 144,
   "early_board_posted": true,
+  "final_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "bulls@magic": {
+      "away": "Chicago Bulls",
+      "commence": "2026-12-11T00:10:00Z",
+      "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
+      "home": "Orlando Magic",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -115,
+      "spread": 8.5,
+      "total": 222.5,
+      "under": -105
+    },
+    "knicks@hornets": {
+      "away": "New York Knicks",
+      "commence": "2026-12-11T00:10:00Z",
+      "event_id": "9cfc9baa9752f981c0113b26b79b944b",
+      "home": "Charlotte Hornets",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -114,
+      "spread": 5.5,
+      "total": 206.5,
+      "under": -106
+    },
+    "pacers@wizards": {
+      "away": "Indiana Pacers",
+      "commence": "2026-12-11T00:10:00Z",
+      "event_id": "97c753cd144d320869fe16855811442c",
+      "home": "Washington Wizards",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -108,
+      "spread": 4.5,
+      "total": 232.5,
+      "under": -112
+    },
+    "pelicans@nets": {
+      "away": "New Orleans Pelicans",
+      "commence": "2026-12-11T00:40:00Z",
+      "event_id": "b7805ab7469f9b223ebcc6617187b894",
+      "home": "Brooklyn Nets",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -114,
+      "spread": 1.5,
+      "total": 230.5,
+      "under": -106
+    },
+    "raptors@bucks": {
+      "away": "Toronto Raptors",
+      "commence": "2026-12-11T01:10:00Z",
+      "event_id": "90fc937b955e4c01e41b871f73b867df",
+      "home": "Milwaukee Bucks",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -110,
+      "spread": 6.5,
+      "total": 225.5,
+      "under": -110
+    },
+    "rockets@clippers": {
+      "away": "Houston Rockets",
+      "commence": "2026-12-11T03:40:00Z",
+      "event_id": "34ff61dda661c447d568b9cfa765c26d",
+      "home": "Los Angeles Clippers",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -106,
+      "spread": 9.5,
+      "total": 221.5,
+      "under": -114
+    },
+    "spurs@celtics": {
+      "away": "San Antonio Spurs",
+      "commence": "2026-12-12T01:10:00Z",
+      "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "home": "Boston Celtics",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -110,
+      "spread": 2.5,
+      "total": 211.5,
+      "under": -110
+    },
+    "thunder@suns": {
+      "away": "Oklahoma City Thunder",
+      "commence": "2026-12-11T02:10:00Z",
+      "event_id": "88c22bc043ecfdd25c812ef826078964",
+      "home": "Phoenix Suns",
+      "last_update": "2026-12-09T20:30:52Z",
+      "over": -105,
+      "spread": 2.5,
+      "total": 221.5,
+      "under": -115
+    }
+  },
+  "odds_calls": 3,
+  "pregame": {
+    "bulls@magic": 222.5,
+    "knicks@hornets": 206.5,
+    "pacers@wizards": 232.5,
+    "pelicans@nets": 230.5,
+    "raptors@bucks": 225.5,
+    "rockets@clippers": 221.5,
+    "spurs@celtics": 211.5,
+    "thunder@suns": 221.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "bulls@magic": {
+      "away": "Chicago Bulls",
+      "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
+      "home": "Orlando Magic",
+      "key": "bulls@magic",
+      "spread": 8.5,
+      "total": 222.5
+    },
+    "knicks@hornets": {
+      "away": "New York Knicks",
+      "event_id": "9cfc9baa9752f981c0113b26b79b944b",
+      "home": "Charlotte Hornets",
+      "key": "knicks@hornets",
+      "spread": 5.5,
+      "total": 206.5
+    },
+    "pacers@wizards": {
+      "away": "Indiana Pacers",
+      "event_id": "97c753cd144d320869fe16855811442c",
+      "home": "Washington Wizards",
+      "key": "pacers@wizards",
+      "spread": 4.5,
+      "total": 232.5
+    },
+    "pelicans@nets": {
+      "away": "New Orleans Pelicans",
+      "event_id": "b7805ab7469f9b223ebcc6617187b894",
+      "home": "Brooklyn Nets",
+      "key": "pelicans@nets",
+      "spread": 1.5,
+      "total": 230.5
+    },
+    "raptors@bucks": {
+      "away": "Toronto Raptors",
+      "event_id": "90fc937b955e4c01e41b871f73b867df",
+      "home": "Milwaukee Bucks",
+      "key": "raptors@bucks",
+      "spread": 6.5,
+      "total": 225.5
+    },
+    "rockets@clippers": {
+      "away": "Houston Rockets",
+      "event_id": "34ff61dda661c447d568b9cfa765c26d",
+      "home": "Los Angeles Clippers",
+      "key": "rockets@clippers",
+      "spread": 9.5,
+      "total": 221.5
+    },
+    "spurs@celtics": {
+      "away": "San Antonio Spurs",
+      "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "home": "Boston Celtics",
+      "key": "spurs@celtics",
+      "spread": 2.5,
+      "total": 211.5
+    },
+    "thunder@suns": {
+      "away": "Oklahoma City Thunder",
+      "event_id": "88c22bc043ecfdd25c812ef826078964",
+      "home": "Phoenix Suns",
+      "key": "thunder@suns",
+      "spread": 2.5,
+      "total": 221.5
+    }
+  },
+  "prop_events_done": [
+    "88c22bc043ecfdd25c812ef826078964",
+    "b7805ab7469f9b223ebcc6617187b894"
+  ],
+  "prop_quotes": {
+    "88c22bc043ecfdd25c812ef826078964": {
+      "ajay mitchell": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": 132
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": 102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -166
+          }
+        ]
+      },
+      "alex caruso": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -158
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -132
+          }
+        ]
+      },
+      "collin gillespie": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -130
+          }
+        ]
+      },
+      "dejounte murray": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -136
+          }
+        ]
+      },
+      "devin booker": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": 110
+          }
+        ],
+        "points": [
+          {
+            "point": 24.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 118
+          }
+        ]
+      },
+      "dillon brooks": {
+        "points": [
+          {
+            "point": 15.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -112
+          }
+        ]
+      },
+      "isaiah hartenstein": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -130
+          }
+        ],
+        "points": [
+          {
+            "point": 8.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": -102
+          }
+        ]
+      },
+      "jared mccain": {
+        "points": [
+          {
+            "point": 14.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 106
+          }
+        ]
+      },
+      "khaman maluach": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -106
+          }
+        ]
+      },
+      "miles bridges": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": 100
+          }
+        ]
+      },
+      "shai gilgeous-alexander": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 30.5,
+            "price": -110
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 124
+          }
+        ]
+      }
+    },
+    "b7805ab7469f9b223ebcc6617187b894": {},
+    "pelicans@nets": {},
+    "thunder@suns": {
+      "ajay mitchell": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": 132
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": 102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -166
+          }
+        ]
+      },
+      "alex caruso": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -158
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -132
+          }
+        ]
+      },
+      "collin gillespie": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -130
+          }
+        ]
+      },
+      "dejounte murray": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -136
+          }
+        ]
+      },
+      "devin booker": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": 110
+          }
+        ],
+        "points": [
+          {
+            "point": 24.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 118
+          }
+        ]
+      },
+      "dillon brooks": {
+        "points": [
+          {
+            "point": 15.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -112
+          }
+        ]
+      },
+      "isaiah hartenstein": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -130
+          }
+        ],
+        "points": [
+          {
+            "point": 8.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": -102
+          }
+        ]
+      },
+      "jared mccain": {
+        "points": [
+          {
+            "point": 14.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 106
+          }
+        ]
+      },
+      "khaman maluach": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -106
+          }
+        ]
+      },
+      "miles bridges": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": 100
+          }
+        ]
+      },
+      "shai gilgeous-alexander": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 30.5,
+            "price": -110
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 124
+          }
+        ]
+      }
+    }
+  },
+  "props_done": true,
   "slate": "2026-12-09",
   "slate_posted": false
 }
