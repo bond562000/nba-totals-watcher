@@ -130,6 +130,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-08T21:17:30.623294-05:00",
+      "away": "Boston Celtics",
+      "away_score": 104,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 321.0,
+      "expected_ot_points": 0.02,
+      "final_total": null,
+      "game_id": "25173183",
+      "hi_80": 223.49,
+      "home": "Atlanta Hawks",
+      "home_score": 88,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-09T02:09:14Z",
+      "line_over": 110,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -146,
+      "lo_80": 209.03,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4129,
+      "p_push": 0.0,
+      "p_under": 0.5871,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 216.26,
+      "proj_regulation": 216.24,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-08"
