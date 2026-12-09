@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 3,
+    "live": 4,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 362,
-  "credits_used_month": 138,
+  "credits_remaining": 361,
+  "credits_used_month": 139,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -87,11 +87,19 @@
           "model": "pace_fallback",
           "proj": 212.5,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-08T23:51:20.819708-05:00",
+          "edge": 0.1,
+          "line": 209.5,
+          "model": "possession_estimate",
+          "proj": 209.6,
+          "verdict": "PASS / NO PLAY"
         }
       ],
-      "evals": 1,
+      "evals": 2,
       "last_clock": 720.0,
-      "last_eval_ts": 1796791335.1458364,
+      "last_eval_ts": 1796791880.8194416,
       "last_period": 4
     }
   },
@@ -112,13 +120,13 @@
       "commence": "2026-12-09T02:48:15Z",
       "event_id": "c3b57d1696c9a70238a581ec77f73205",
       "home": "Memphis Grizzlies",
-      "last_update": "2026-12-09T04:41:59Z",
-      "over": -130,
+      "last_update": "2026-12-09T04:50:54Z",
+      "over": 100,
       "total": 209.5,
-      "under": -102
+      "under": -132
     }
   },
-  "odds_calls": 6,
+  "odds_calls": 7,
   "pregame": {
     "celtics@hawks": 217.5,
     "spurs@grizzlies": 218.5
