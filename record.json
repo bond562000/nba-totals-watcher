@@ -489,6 +489,19 @@
       "slate": "2026-12-07",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "New York Knicks",
+      "away_nick": "Knicks",
+      "game_id": "24975417",
+      "home": "Charlotte Hornets",
+      "home_nick": "Hornets",
+      "line": 219.5,
+      "posted_at": "2026-12-10T20:59:45.207098-05:00",
+      "side": "OVER",
+      "slate": "2026-12-10",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
