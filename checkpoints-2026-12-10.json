@@ -289,6 +289,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-10T21:01:54.562073-05:00",
+      "away": "Indiana Pacers",
+      "away_score": 87,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 527.0,
+      "expected_ot_points": 0.74,
+      "final_total": null,
+      "game_id": "24975419",
+      "hi_80": 227.92,
+      "home": "Washington Wizards",
+      "home_score": 90,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-11T01:59:25Z",
+      "line_over": -112,
+      "line_status": "reused",
+      "line_total": 220.5,
+      "line_under": -118,
+      "lo_80": 208.95,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3901,
+      "p_push": 0.0,
+      "p_under": 0.6099,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 218.44,
+      "proj_regulation": 217.69,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-10"
