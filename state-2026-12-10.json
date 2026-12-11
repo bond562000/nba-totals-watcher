@@ -241,11 +241,11 @@
       "last_period": 4
     },
     "24975423": {
-      "last_clock": 666.0,
+      "last_clock": 599.0,
       "last_period": 3
     },
     "24975424": {
-      "last_clock": 178.0,
+      "last_clock": 119.0,
       "last_period": 1
     },
     "24975425": {
@@ -253,7 +253,7 @@
       "last_period": 1
     },
     "24975426": {
-      "last_clock": 72.0,
+      "last_clock": null,
       "last_period": 1
     },
     "25173195": {
@@ -290,6 +290,7 @@
     "25175318": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -313,7 +314,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 226.0,
+      "last_clock": 150.0,
       "last_eval_ts": 1796958594.899793,
       "last_period": 4
     }
