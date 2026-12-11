@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 20,
+    "live": 21,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 328,
-  "credits_used_month": 172,
+  "credits_remaining": 327,
+  "credits_used_month": 173,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -302,7 +302,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 678.0,
+      "last_clock": 668.0,
       "last_eval_ts": 1796965034.579582,
       "last_period": 4
     },
@@ -310,7 +310,19 @@
       "checkpoints": [
         "q3_2:00"
       ],
+      "decisions": [
+        {
+          "at": "2026-12-10T23:59:17.060385-05:00",
+          "edge": 3.5,
+          "line": 239.5,
+          "model": "possession_estimate",
+          "proj": 243.0,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
       "last_clock": 176.0,
+      "last_eval_ts": 1796965157.0600517,
       "last_period": 3
     },
     "24975426": {
@@ -341,8 +353,8 @@
       "last_period": 3
     },
     "24975427": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 717.0,
+      "last_period": 3
     },
     "25173195": {
       "checkpoints": [
@@ -444,10 +456,10 @@
       "commence": "2026-12-11T03:12:00Z",
       "event_id": "478c873076947541deaa246014de6935",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-11T04:56:51Z",
-      "over": -122,
-      "total": 237.5,
-      "under": -108
+      "last_update": "2026-12-11T04:59:12Z",
+      "over": 102,
+      "total": 239.5,
+      "under": -136
     },
     "knicks@hornets": {
       "away": "New York Knicks",
@@ -464,10 +476,10 @@
       "commence": "2026-12-11T03:11:00Z",
       "event_id": "082229b34046755cce9df8b6652744d5",
       "home": "Golden State Warriors",
-      "last_update": "2026-12-11T04:56:51Z",
-      "over": 110,
-      "total": 242.5,
-      "under": -146
+      "last_update": "2026-12-11T04:59:12Z",
+      "over": -132,
+      "total": 243.5,
+      "under": 100
     },
     "pacers@wizards": {
       "away": "Indiana Pacers",
@@ -514,17 +526,17 @@
       "commence": "2026-12-11T03:41:00Z",
       "event_id": "34ff61dda661c447d568b9cfa765c26d",
       "home": "Los Angeles Clippers",
-      "last_update": "2026-12-11T04:56:51Z",
-      "over": -118,
+      "last_update": "2026-12-11T04:59:12Z",
+      "over": -125,
       "total": 233.5,
-      "under": -112
+      "under": -106
     },
     "spurs@celtics": {
       "away": "San Antonio Spurs",
       "commence": "2026-12-12T01:10:00Z",
       "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
       "home": "Boston Celtics",
-      "last_update": "2026-12-11T04:56:51Z",
+      "last_update": "2026-12-11T04:59:12Z",
       "over": -115,
       "total": 211.5,
       "under": -105
@@ -544,13 +556,13 @@
       "commence": "2026-12-11T03:11:00Z",
       "event_id": "ab300cf206757206cdec046fb0c4c002",
       "home": "Sacramento Kings",
-      "last_update": "2026-12-11T04:56:51Z",
-      "over": -114,
-      "total": 210.5,
-      "under": -114
+      "last_update": "2026-12-11T04:59:12Z",
+      "over": -110,
+      "total": 208.5,
+      "under": -120
     }
   },
-  "odds_calls": 23,
+  "odds_calls": 24,
   "pregame": {
     "blazers@mavericks": 226.5,
     "bulls@magic": 221.5,
