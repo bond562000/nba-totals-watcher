@@ -36,7 +36,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 189.0,
+      "last_clock": null,
       "last_eval_ts": 1796954385.2067628,
       "last_period": 4,
       "posted": true,
@@ -163,7 +163,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 535.0,
+      "last_clock": 464.0,
       "last_eval_ts": 1796956008.8483768,
       "last_period": 4
     },
@@ -191,16 +191,16 @@
         }
       ],
       "evals": 2,
-      "last_clock": 512.0,
+      "last_clock": 465.0,
       "last_eval_ts": 1796955947.834279,
       "last_period": 4
     },
     "24975422": {
-      "last_clock": 589.0,
+      "last_clock": 405.0,
       "last_period": 3
     },
     "24975423": {
-      "last_clock": 165.0,
+      "last_clock": null,
       "last_period": 1
     },
     "25173195": {
@@ -235,11 +235,11 @@
       "last_period": 4
     },
     "25175318": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 664.0,
+      "last_period": 3
     }
   },
-  "grade_sig": "q3_2:00 n=2 MAE=7.3 cover=50% hit=50% pushes=0; q4_2:00 n=2 MAE=1.6 cover=100% hit=100% pushes=0; q4_5:00 n=2 MAE=2.2 cover=100% hit=100% pushes=0; q4_6:30 n=2 MAE=4.4 cover=100% hit=50% pushes=0; q4_8:00 n=2 MAE=5.9 cover=100% hit=100% pushes=0",
+  "grade_sig": "q3_2:00 n=3 MAE=7.8 cover=67% hit=67% pushes=0; q4_2:00 n=3 MAE=1.2 cover=100% hit=100% pushes=0; q4_5:00 n=3 MAE=3.6 cover=100% hit=100% pushes=0; q4_6:30 n=3 MAE=5.5 cover=100% hit=67% pushes=0; q4_8:00 n=3 MAE=6.6 cover=100% hit=67% pushes=0",
   "last_lines": {
     "blazers@mavericks": {
       "away": "Portland Trail Blazers",
