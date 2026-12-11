@@ -306,7 +306,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 162.0,
+      "last_clock": 130.0,
       "last_eval_ts": 1796965034.579582,
       "last_period": 4
     },
@@ -336,13 +336,14 @@
         }
       ],
       "evals": 1,
-      "last_clock": 304.0,
+      "last_clock": 269.0,
       "last_eval_ts": 1796965157.0600517,
       "last_period": 4
     },
     "24975426": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -366,7 +367,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 230.0,
+      "last_clock": 149.0,
       "last_eval_ts": 1796964911.2102969,
       "last_period": 4
     },
@@ -374,7 +375,7 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 67.0,
+      "last_clock": null,
       "last_period": 3
     },
     "25173195": {
