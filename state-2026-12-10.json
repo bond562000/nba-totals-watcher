@@ -17,7 +17,8 @@
       "away": "New York Knicks",
       "away_nick": "Knicks",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -32,7 +33,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 563.0,
+      "last_clock": 541.0,
       "last_eval_ts": 1796954385.2067628,
       "last_period": 4,
       "posted": true,
@@ -67,13 +68,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 329.0,
+      "last_clock": 250.0,
       "last_eval_ts": 1796954203.1470902,
       "last_period": 4
     },
     "24975419": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -120,16 +122,16 @@
         }
       ],
       "evals": 2,
-      "last_clock": 376.0,
+      "last_clock": 291.0,
       "last_eval_ts": 1796954698.4436045,
       "last_period": 4
     },
     "24975420": {
-      "last_clock": 418.0,
+      "last_clock": 366.0,
       "last_period": 3
     },
     "24975421": {
-      "last_clock": 373.0,
+      "last_clock": 325.0,
       "last_period": 3
     },
     "24975422": {
@@ -162,7 +164,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 278.0,
+      "last_clock": 253.0,
       "last_eval_ts": 1796953956.6315095,
       "last_period": 4
     },
