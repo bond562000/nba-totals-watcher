@@ -1953,6 +1953,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-10T23:50:02.663704-05:00",
+      "away": "Minnesota Timberwolves",
+      "away_score": 70,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 180.0,
+      "expected_ot_points": 0.59,
+      "final_total": null,
+      "game_id": "24975426",
+      "hi_80": 214.71,
+      "home": "Sacramento Kings",
+      "home_score": 67,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-11T03:59:44Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 212.5,
+      "line_under": -122,
+      "lo_80": 190.2,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1468,
+      "p_push": 0.0,
+      "p_under": 0.8532,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 202.46,
+      "proj_regulation": 201.87,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-10"
