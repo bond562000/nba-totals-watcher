@@ -337,7 +337,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 139.0,
+      "last_clock": null,
       "last_eval_ts": 1796965157.0600517,
       "last_period": 4
     },
@@ -374,7 +374,8 @@
     },
     "24975427": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -386,7 +387,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 619.0,
+      "last_clock": 525.0,
       "last_period": 4
     },
     "25173195": {
@@ -452,7 +453,7 @@
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=10 MAE=9.6 cover=60% hit=70% pushes=0; q4_2:00 n=10 MAE=3.8 cover=90% hit=100% pushes=0; q4_5:00 n=10 MAE=5.7 cover=80% hit=80% pushes=0; q4_6:30 n=10 MAE=6.6 cover=80% hit=70% pushes=0; q4_8:00 n=10 MAE=8.2 cover=70% hit=60% pushes=0",
+  "grade_sig": "q3_2:00 n=11 MAE=9.9 cover=55% hit=64% pushes=0; q4_2:00 n=11 MAE=3.5 cover=91% hit=100% pushes=0; q4_5:00 n=11 MAE=6.0 cover=73% hit=73% pushes=0; q4_6:30 n=11 MAE=6.6 cover=82% hit=73% pushes=0; q4_8:00 n=11 MAE=8.4 cover=64% hit=55% pushes=0",
   "last_lines": {
     "blazers@mavericks": {
       "away": "Portland Trail Blazers",

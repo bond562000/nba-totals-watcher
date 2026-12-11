@@ -19219,7 +19219,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "23/23",
           "stat": "rebounds",
           "team": "Minnesota Timberwolves",
@@ -19237,7 +19237,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "22/22",
           "stat": "assists",
           "team": "Sacramento Kings",
@@ -19281,7 +19281,7 @@
         }
       ],
       "probability_label": "UNCALIBRATED",
-      "result": null,
+      "result": "loss",
       "same_game": true,
       "slate": "2026-12-10"
     },
@@ -19563,7 +19563,7 @@
           "probability": 0.6329500160000003,
           "probability_label": "UNCALIBRATED",
           "projection": 222.6,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         },
         {
