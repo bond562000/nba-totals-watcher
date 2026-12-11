@@ -1,10 +1,39 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 325,
+  "credits_used_month": 175,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "spurs@celtics": {
+      "away": "San Antonio Spurs",
+      "commence": "2026-12-12T01:10:00Z",
+      "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "home": "Boston Celtics",
+      "last_update": "2026-12-11T17:08:21Z",
+      "over": -114,
+      "spread": 2.5,
+      "total": 213.5,
+      "under": -106
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "spurs@celtics": 213.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "spurs@celtics": {
+      "away": "San Antonio Spurs",
+      "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "home": "Boston Celtics",
+      "key": "spurs@celtics",
+      "spread": 2.5,
+      "total": 213.5
+    }
+  },
   "slate": "2026-12-11",
-  "slate_posted": false
+  "slate_posted": true
 }
