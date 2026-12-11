@@ -1696,6 +1696,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-10T22:49:38.128251-05:00",
+      "away": "Oklahoma City Thunder",
+      "away_score": 82,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 174.0,
+      "expected_ot_points": 0.44,
+      "final_total": null,
+      "game_id": "24975423",
+      "hi_80": 237.6,
+      "home": "Phoenix Suns",
+      "home_score": 74,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-11T03:09:22Z",
+      "line_over": -104,
+      "line_status": "reused",
+      "line_total": 228.5,
+      "line_under": -128,
+      "lo_80": 213.96,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3841,
+      "p_push": 0.0,
+      "p_under": 0.6159,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 225.78,
+      "proj_regulation": 225.34,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-10"
