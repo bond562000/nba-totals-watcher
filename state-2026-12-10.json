@@ -164,13 +164,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 409.0,
+      "last_clock": 399.0,
       "last_eval_ts": 1796956008.8483768,
       "last_period": 4
     },
     "24975421": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -193,7 +194,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 355.0,
+      "last_clock": 333.0,
       "last_eval_ts": 1796955947.834279,
       "last_period": 4
     },
