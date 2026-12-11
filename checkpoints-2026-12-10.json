@@ -1142,6 +1142,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-10T21:40:30.471502-05:00",
+      "away": "New Orleans Pelicans",
+      "away_score": 94,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 296.0,
+      "expected_ot_points": 1.06,
+      "final_total": null,
+      "game_id": "24975420",
+      "hi_80": 219.05,
+      "home": "Brooklyn Nets",
+      "home_score": 95,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-11T02:26:18Z",
+      "line_over": 110,
+      "line_status": "reused",
+      "line_total": 211.5,
+      "line_under": -146,
+      "lo_80": 205.34,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5519,
+      "p_push": 0.0,
+      "p_under": 0.4481,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 212.2,
+      "proj_regulation": 211.14,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-10"
