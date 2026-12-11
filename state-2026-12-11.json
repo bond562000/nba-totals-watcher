@@ -1,10 +1,12 @@
 {
   "credits_by_feature": {
-    "pregame": 2
+    "pregame": 2,
+    "props": 3
   },
-  "credits_remaining": 325,
-  "credits_used_month": 175,
+  "credits_remaining": 322,
+  "credits_used_month": 178,
   "early_board_posted": true,
+  "final_board_posted": true,
   "games": {},
   "last_lines": {
     "spurs@celtics": {
@@ -19,7 +21,7 @@
       "under": -106
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 2,
   "pregame": {
     "spurs@celtics": 213.5
   },
@@ -34,6 +36,436 @@
       "total": 213.5
     }
   },
+  "prop_events_done": [
+    "dbacd94b21acb42d8ed42a76ed0f7a73"
+  ],
+  "prop_quotes": {
+    "dbacd94b21acb42d8ed42a76ed0f7a73": {
+      "baylor scheierman": {
+        "points": [
+          {
+            "point": 4.5,
+            "price": 100
+          }
+        ]
+      },
+      "deaaron fox": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -120
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": -120
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -114
+          }
+        ]
+      },
+      "derrick white": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -104
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 106
+          }
+        ]
+      },
+      "devin vassell": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -114
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -132
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -154
+          }
+        ]
+      },
+      "dylan harper": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 16.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 104
+          }
+        ]
+      },
+      "jayson tatum": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 116
+          }
+        ],
+        "points": [
+          {
+            "point": 25.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": 102
+          }
+        ]
+      },
+      "mitchell robinson": {
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": -136
+          }
+        ]
+      },
+      "neemias queta": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": -114
+          }
+        ]
+      },
+      "paul george": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 100
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -110
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -158
+          }
+        ]
+      },
+      "payton pritchard": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -160
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -172
+          }
+        ]
+      },
+      "stephon castle": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -102
+          }
+        ],
+        "points": [
+          {
+            "point": 16.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": 106
+          }
+        ]
+      },
+      "victor wembanyama": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 134
+          }
+        ],
+        "points": [
+          {
+            "point": 30.5,
+            "price": -110
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": -138
+          }
+        ]
+      }
+    },
+    "spurs@celtics": {
+      "baylor scheierman": {
+        "points": [
+          {
+            "point": 4.5,
+            "price": 100
+          }
+        ]
+      },
+      "deaaron fox": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -120
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": -120
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -114
+          }
+        ]
+      },
+      "derrick white": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -104
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 106
+          }
+        ]
+      },
+      "devin vassell": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -114
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -132
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -154
+          }
+        ]
+      },
+      "dylan harper": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ],
+        "points": [
+          {
+            "point": 16.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 104
+          }
+        ]
+      },
+      "jayson tatum": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 116
+          }
+        ],
+        "points": [
+          {
+            "point": 25.5,
+            "price": -114
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": 102
+          }
+        ]
+      },
+      "mitchell robinson": {
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": -136
+          }
+        ]
+      },
+      "neemias queta": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": -114
+          }
+        ]
+      },
+      "paul george": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 100
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -110
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -158
+          }
+        ]
+      },
+      "payton pritchard": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -160
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -172
+          }
+        ]
+      },
+      "stephon castle": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -102
+          }
+        ],
+        "points": [
+          {
+            "point": 16.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": 106
+          }
+        ]
+      },
+      "victor wembanyama": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 134
+          }
+        ],
+        "points": [
+          {
+            "point": 30.5,
+            "price": -110
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": -138
+          }
+        ]
+      }
+    }
+  },
+  "props_done": true,
   "slate": "2026-12-11",
   "slate_posted": true
 }
