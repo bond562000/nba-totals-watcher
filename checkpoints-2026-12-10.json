@@ -1311,6 +1311,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-10T22:01:48.685040-05:00",
+      "away": "Portland Trail Blazers",
+      "away_score": 70,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 139.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "25175318",
+      "hi_80": 252.05,
+      "home": "Dallas Mavericks",
+      "home_score": 99,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-11T02:56:29Z",
+      "line_over": -144,
+      "line_status": "reused",
+      "line_total": 230.5,
+      "line_under": 108,
+      "lo_80": 227.64,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8368,
+      "p_push": 0.0,
+      "p_under": 0.1632,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 239.85,
+      "proj_regulation": 239.84,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-10"
