@@ -306,7 +306,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 130.0,
+      "last_clock": null,
       "last_eval_ts": 1796965034.579582,
       "last_period": 4
     },
@@ -336,7 +336,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 269.0,
+      "last_clock": 227.0,
       "last_eval_ts": 1796965157.0600517,
       "last_period": 4
     },
@@ -367,7 +367,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 149.0,
+      "last_clock": null,
       "last_eval_ts": 1796964911.2102969,
       "last_period": 4
     },
@@ -375,8 +375,18 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": null,
-      "last_period": 3
+      "decisions": [
+        {
+          "at": "2026-12-11T00:29:59.430797-05:00",
+          "edge": -3.2,
+          "line": 233.5,
+          "model": "pace_fallback",
+          "proj": 230.3,
+          "verdict": "PASS / FALLBACK MODEL"
+        }
+      ],
+      "last_clock": 667.0,
+      "last_period": 4
     },
     "25173195": {
       "checkpoints": [
@@ -441,7 +451,7 @@
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=9 MAE=9.2 cover=67% hit=67% pushes=0; q4_2:00 n=9 MAE=4.2 cover=89% hit=100% pushes=0; q4_5:00 n=9 MAE=5.2 cover=89% hit=78% pushes=0; q4_6:30 n=9 MAE=5.9 cover=89% hit=67% pushes=0; q4_8:00 n=9 MAE=7.7 cover=78% hit=56% pushes=0",
+  "grade_sig": "q3_2:00 n=10 MAE=9.6 cover=60% hit=70% pushes=0; q4_2:00 n=10 MAE=3.8 cover=90% hit=100% pushes=0; q4_5:00 n=10 MAE=5.7 cover=80% hit=80% pushes=0; q4_6:30 n=10 MAE=6.6 cover=80% hit=70% pushes=0; q4_8:00 n=10 MAE=8.2 cover=70% hit=60% pushes=0",
   "last_lines": {
     "blazers@mavericks": {
       "away": "Portland Trail Blazers",
