@@ -294,19 +294,29 @@
         }
       ],
       "evals": 1,
-      "last_clock": 149.0,
+      "last_clock": null,
       "last_eval_ts": 1796964665.2622035,
       "last_period": 3
     },
     "24975425": {
-      "last_clock": 364.0,
+      "last_clock": 271.0,
       "last_period": 3
     },
     "24975426": {
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 180.0,
+      "decisions": [
+        {
+          "at": "2026-12-10T23:54:09.814104-05:00",
+          "edge": -0.9,
+          "line": 207.5,
+          "model": "pace_fallback",
+          "proj": 206.6,
+          "verdict": "PASS / FALLBACK MODEL"
+        }
+      ],
+      "last_clock": 124.0,
       "last_period": 3
     },
     "24975427": {
