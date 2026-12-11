@@ -2542,6 +2542,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-11T00:32:02.089596-05:00",
+      "away": "Utah Jazz",
+      "away_score": 111,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 139.0,
+      "expected_ot_points": 1.37,
+      "final_total": null,
+      "game_id": "24975425",
+      "hi_80": 241.52,
+      "home": "Los Angeles Lakers",
+      "home_score": 113,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-11T04:59:12Z",
+      "line_over": 102,
+      "line_status": "reused",
+      "line_total": 239.5,
+      "line_under": -136,
+      "lo_80": 231.74,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2261,
+      "p_push": 0.0,
+      "p_under": 0.7739,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 236.63,
+      "proj_regulation": 235.26,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-10"
