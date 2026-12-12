@@ -1,0 +1,48 @@
+{
+  "calibration": "UNCALIBRATED",
+  "records": [
+    {
+      "at": "2026-12-12T18:40:00.457417-05:00",
+      "away": "Milwaukee Bucks",
+      "away_score": 71,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 175.0,
+      "expected_ot_points": 0.22,
+      "final_total": null,
+      "game_id": "21718250",
+      "hi_80": 238.81,
+      "home": "Memphis Grizzlies",
+      "home_score": 85,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-12T17:13:07Z",
+      "line_over": -112,
+      "line_status": "reused",
+      "line_total": 225.5,
+      "line_under": -108,
+      "lo_80": 214.43,
+      "missing_inputs": [
+        "current_lineup",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5468,
+      "p_push": 0.0,
+      "p_under": 0.4532,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 226.62,
+      "proj_regulation": 226.4,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
+    }
+  ],
+  "slate": "2026-12-12"
+}
