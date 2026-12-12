@@ -11,7 +11,12 @@
     "fails": 0
   },
   "final_board_posted": true,
-  "games": {},
+  "games": {
+    "21718250": {
+      "last_clock": 224.0,
+      "last_period": 1
+    }
+  },
   "last_lines": {
     "bucks@grizzlies": {
       "away": "Milwaukee Bucks",
