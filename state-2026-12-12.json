@@ -1,10 +1,179 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 318,
+  "credits_used_month": 182,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "bucks@grizzlies": {
+      "away": "Milwaukee Bucks",
+      "commence": "2026-12-12T22:10:00Z",
+      "event_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "home": "Memphis Grizzlies",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -112,
+      "spread": 8.5,
+      "total": 225.5,
+      "under": -108
+    },
+    "hawks@blazers": {
+      "away": "Atlanta Hawks",
+      "commence": "2026-12-13T03:10:00Z",
+      "event_id": "eb651a48ccd86464f3eb0a41dd67d465",
+      "home": "Portland Trail Blazers",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -110,
+      "spread": 1.5,
+      "total": 226.5,
+      "under": -110
+    },
+    "hornets@wizards": {
+      "away": "Charlotte Hornets",
+      "commence": "2026-12-13T00:10:00Z",
+      "event_id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+      "home": "Washington Wizards",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -106,
+      "spread": 1.5,
+      "total": 215.5,
+      "under": -114
+    },
+    "knicks@heat": {
+      "away": "New York Knicks",
+      "commence": "2026-12-13T01:40:00Z",
+      "event_id": "107805571c077145074f4d64f1f3fc7d",
+      "home": "Miami Heat",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -108,
+      "spread": 2.5,
+      "total": 223.5,
+      "under": -112
+    },
+    "magic@76ers": {
+      "away": "Orlando Magic",
+      "commence": "2026-12-13T00:40:00Z",
+      "event_id": "ce52f05acc97569d227181b0b9bc145d",
+      "home": "Philadelphia 76ers",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -108,
+      "spread": 2.5,
+      "total": 214.5,
+      "under": -112
+    },
+    "nuggets@jazz": {
+      "away": "Denver Nuggets",
+      "commence": "2026-12-13T02:40:00Z",
+      "event_id": "35922eac8c75252400466bad9209f15b",
+      "home": "Utah Jazz",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -114,
+      "spread": 5.5,
+      "total": 235.5,
+      "under": -106
+    },
+    "timberwolves@suns": {
+      "away": "Minnesota Timberwolves",
+      "commence": "2026-12-13T02:10:00Z",
+      "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+      "home": "Phoenix Suns",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -108,
+      "spread": 2.5,
+      "total": 216.5,
+      "under": -112
+    },
+    "warriors@cavaliers": {
+      "away": "Golden State Warriors",
+      "commence": "2026-12-13T01:10:00Z",
+      "event_id": "85fb474afed9c2bc86f25ee774cce375",
+      "home": "Cleveland Cavaliers",
+      "last_update": "2026-12-12T17:13:07Z",
+      "over": -114,
+      "spread": 2.5,
+      "total": 232.5,
+      "under": -106
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "bucks@grizzlies": 225.5,
+    "hawks@blazers": 226.5,
+    "hornets@wizards": 215.5,
+    "knicks@heat": 223.5,
+    "magic@76ers": 214.5,
+    "nuggets@jazz": 235.5,
+    "timberwolves@suns": 216.5,
+    "warriors@cavaliers": 232.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "bucks@grizzlies": {
+      "away": "Milwaukee Bucks",
+      "event_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "home": "Memphis Grizzlies",
+      "key": "bucks@grizzlies",
+      "spread": 8.5,
+      "total": 225.5
+    },
+    "hawks@blazers": {
+      "away": "Atlanta Hawks",
+      "event_id": "eb651a48ccd86464f3eb0a41dd67d465",
+      "home": "Portland Trail Blazers",
+      "key": "hawks@blazers",
+      "spread": 1.5,
+      "total": 226.5
+    },
+    "hornets@wizards": {
+      "away": "Charlotte Hornets",
+      "event_id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+      "home": "Washington Wizards",
+      "key": "hornets@wizards",
+      "spread": 1.5,
+      "total": 215.5
+    },
+    "knicks@heat": {
+      "away": "New York Knicks",
+      "event_id": "107805571c077145074f4d64f1f3fc7d",
+      "home": "Miami Heat",
+      "key": "knicks@heat",
+      "spread": 2.5,
+      "total": 223.5
+    },
+    "magic@76ers": {
+      "away": "Orlando Magic",
+      "event_id": "ce52f05acc97569d227181b0b9bc145d",
+      "home": "Philadelphia 76ers",
+      "key": "magic@76ers",
+      "spread": 2.5,
+      "total": 214.5
+    },
+    "nuggets@jazz": {
+      "away": "Denver Nuggets",
+      "event_id": "35922eac8c75252400466bad9209f15b",
+      "home": "Utah Jazz",
+      "key": "nuggets@jazz",
+      "spread": 5.5,
+      "total": 235.5
+    },
+    "timberwolves@suns": {
+      "away": "Minnesota Timberwolves",
+      "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+      "home": "Phoenix Suns",
+      "key": "timberwolves@suns",
+      "spread": 2.5,
+      "total": 216.5
+    },
+    "warriors@cavaliers": {
+      "away": "Golden State Warriors",
+      "event_id": "85fb474afed9c2bc86f25ee774cce375",
+      "home": "Cleveland Cavaliers",
+      "key": "warriors@cavaliers",
+      "spread": 2.5,
+      "total": 232.5
+    }
+  },
   "slate": "2026-12-12",
-  "slate_posted": false
+  "slate_posted": true
 }
