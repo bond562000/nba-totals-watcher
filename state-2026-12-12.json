@@ -258,7 +258,7 @@
       "evals": 1,
       "home": "Phoenix Suns",
       "home_nick": "Suns",
-      "last_clock": 105.0,
+      "last_clock": null,
       "last_eval_ts": 1797133739.028293,
       "last_period": 4,
       "posted": true,
@@ -286,9 +286,9 @@
       "evals": 1,
       "home": "Utah Jazz",
       "home_nick": "Jazz",
-      "last_clock": null,
+      "last_clock": 566.0,
       "last_eval_ts": 1797135878.8309736,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 258.5,
       "posted_price": -118,
@@ -296,11 +296,11 @@
       "posted_tier": "lean"
     },
     "21718257": {
-      "last_clock": 707.0,
+      "last_clock": 545.0,
       "last_period": 3
     }
   },
-  "grade_sig": "q3_2:00 n=5 MAE=9.1 cover=40% hit=80% pushes=0; q4_2:00 n=5 MAE=3.3 cover=80% hit=60% pushes=0; q4_5:00 n=5 MAE=4.7 cover=60% hit=60% pushes=0; q4_6:30 n=5 MAE=5.2 cover=80% hit=20% pushes=0; q4_8:00 n=5 MAE=4.0 cover=100% hit=80% pushes=0",
+  "grade_sig": "q3_2:00 n=6 MAE=8.5 cover=50% hit=83% pushes=0; q4_2:00 n=6 MAE=3.1 cover=83% hit=67% pushes=0; q4_5:00 n=6 MAE=4.3 cover=67% hit=67% pushes=0; q4_6:30 n=6 MAE=4.4 cover=83% hit=33% pushes=0; q4_8:00 n=6 MAE=3.9 cover=100% hit=83% pushes=0",
   "last_lines": {
     "bucks@grizzlies": {
       "away": "Milwaukee Bucks",
