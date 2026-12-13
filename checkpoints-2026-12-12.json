@@ -726,6 +726,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-12T22:11:19.260788-05:00",
+      "away": "Golden State Warriors",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 398.0,
+      "expected_ot_points": 0.51,
+      "final_total": null,
+      "game_id": "21718253",
+      "hi_80": 224.07,
+      "home": "Cleveland Cavaliers",
+      "home_score": 89,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-13T03:10:05Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 218.5,
+      "line_under": -114,
+      "lo_80": 207.77,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3425,
+      "p_push": 0.0,
+      "p_under": 0.6575,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 215.92,
+      "proj_regulation": 215.41,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-12"
