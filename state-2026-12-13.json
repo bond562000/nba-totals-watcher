@@ -36,7 +36,7 @@
       "evals": 1,
       "home": "Brooklyn Nets",
       "home_nick": "Nets",
-      "last_clock": 65.0,
+      "last_clock": null,
       "last_eval_ts": 1797198589.8006625,
       "last_period": 4,
       "posted": true,
@@ -47,7 +47,8 @@
     },
     "21718259": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_5:00"
       ],
       "decisions": [
         {
@@ -76,15 +77,16 @@
         }
       ],
       "evals": 2,
-      "last_clock": 694.0,
+      "last_clock": 254.0,
       "last_eval_ts": 1797200971.0382261,
       "last_period": 4
     },
     "21718260": {
-      "last_clock": 156.0,
-      "last_period": 1
+      "last_clock": 451.0,
+      "last_period": 2
     }
   },
+  "grade_sig": "q3_2:00 n=1 MAE=1.4 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=0.7 cover=100% hit=0% pushes=0; q4_5:00 n=1 MAE=2.5 cover=100% hit=100% pushes=0; q4_6:30 n=1 MAE=4.7 cover=100% hit=100% pushes=0; q4_8:00 n=1 MAE=0.8 cover=100% hit=100% pushes=0",
   "last_lines": {
     "celtics@nets": {
       "away": "Boston Celtics",
