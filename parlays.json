@@ -21003,7 +21003,7 @@
           "probability": 0.5837499839999999,
           "probability_label": "UNCALIBRATED",
           "projection": 220.2,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         },
         {
