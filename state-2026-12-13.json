@@ -36,7 +36,7 @@
       "evals": 1,
       "home": "Brooklyn Nets",
       "home_nick": "Nets",
-      "last_clock": 166.0,
+      "last_clock": 100.0,
       "last_eval_ts": 1797198589.8006625,
       "last_period": 4,
       "posted": true,
@@ -57,15 +57,23 @@
           "model": "possession_estimate",
           "proj": 227.8,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-13T17:28:29.929180-05:00",
+          "edge": 3.6,
+          "line": 227.5,
+          "model": "pace_fallback",
+          "proj": 231.1,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": 72.0,
+      "last_clock": 720.0,
       "last_eval_ts": 1797200543.9359846,
-      "last_period": 3
+      "last_period": 4
     },
     "21718260": {
-      "last_clock": 341.0,
+      "last_clock": 156.0,
       "last_period": 1
     }
   },
