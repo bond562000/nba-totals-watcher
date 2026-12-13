@@ -36,7 +36,7 @@
       "evals": 1,
       "home": "Brooklyn Nets",
       "home_nick": "Nets",
-      "last_clock": 100.0,
+      "last_clock": 65.0,
       "last_eval_ts": 1797198589.8006625,
       "last_period": 4,
       "posted": true,
@@ -76,7 +76,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 720.0,
+      "last_clock": 694.0,
       "last_eval_ts": 1797200971.0382261,
       "last_period": 4
     },
