@@ -553,6 +553,19 @@
       "slate": "2026-12-12",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "Denver Nuggets",
+      "away_nick": "Nuggets",
+      "game_id": "21718256",
+      "home": "Utah Jazz",
+      "home_nick": "Jazz",
+      "line": 258.5,
+      "posted_at": "2026-12-12T23:24:38.831364-05:00",
+      "side": "OVER",
+      "slate": "2026-12-12",
+      "source": "watcher",
+      "tier": "lean"
     }
   ],
   "confirmed": []
