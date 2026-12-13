@@ -433,6 +433,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-12T21:31:33.331540-05:00",
+      "away": "Orlando Magic",
+      "away_score": 87,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 185.0,
+      "expected_ot_points": 0.19,
+      "final_total": null,
+      "game_id": "21718252",
+      "hi_80": 242.51,
+      "home": "Philadelphia 76ers",
+      "home_score": 72,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-13T02:04:40Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 223.5,
+      "line_under": -130,
+      "lo_80": 218.31,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7678,
+      "p_push": 0.0,
+      "p_under": 0.2322,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 230.41,
+      "proj_regulation": 230.22,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-12"
