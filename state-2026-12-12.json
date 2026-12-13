@@ -137,6 +137,7 @@
       "away_nick": "Warriors",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -177,7 +178,7 @@
       "evals": 2,
       "home": "Cleveland Cavaliers",
       "home_nick": "Cavaliers",
-      "last_clock": 398.0,
+      "last_clock": 312.0,
       "last_eval_ts": 1797131417.3382869,
       "last_period": 4,
       "posted": true,
@@ -187,7 +188,7 @@
       "posted_tier": "lean"
     },
     "21718254": {
-      "last_clock": 425.0,
+      "last_clock": 311.0,
       "last_period": 3
     },
     "21718255": {
@@ -195,7 +196,11 @@
       "last_period": 2
     },
     "21718256": {
-      "last_clock": null,
+      "last_clock": 696.0,
+      "last_period": 2
+    },
+    "21718257": {
+      "last_clock": 559.0,
       "last_period": 1
     }
   },
