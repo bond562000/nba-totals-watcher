@@ -1667,6 +1667,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-13T00:17:36.710091-05:00",
+      "away": "Atlanta Hawks",
+      "away_score": 115,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 161.0,
+      "expected_ot_points": 0.34,
+      "final_total": null,
+      "game_id": "21718257",
+      "hi_80": 241.56,
+      "home": "Portland Trail Blazers",
+      "home_score": 108,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-13T04:51:58Z",
+      "line_over": 106,
+      "line_status": "reused",
+      "line_total": 241.5,
+      "line_under": -140,
+      "lo_80": 231.23,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1028,
+      "p_push": 0.0,
+      "p_under": 0.8972,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 236.4,
+      "proj_regulation": 236.06,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-12"
