@@ -94,6 +94,7 @@
     "21718252": {
       "away": "Orlando Magic",
       "away_nick": "Magic",
+      "buyout_posted": true,
       "checkpoints": [
         "q3_2:00",
         "q4_5:00",
@@ -121,7 +122,7 @@
       "evals": 1,
       "home": "Philadelphia 76ers",
       "home_nick": "76ers",
-      "last_clock": 313.0,
+      "last_clock": 250.0,
       "last_eval_ts": 1797129276.412283,
       "last_period": 4,
       "posted": true,
@@ -150,23 +151,31 @@
           "model": "pace_fallback",
           "proj": 220.3,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-12T22:00:02.124720-05:00",
+          "edge": -2.7,
+          "line": 221.5,
+          "model": "pace_fallback",
+          "proj": 218.8,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": 720.0,
+      "last_clock": 704.0,
       "last_eval_ts": 1797130374.3446891,
       "last_period": 4
     },
     "21718254": {
-      "last_clock": 720.0,
+      "last_clock": 693.0,
       "last_period": 3
     },
     "21718255": {
-      "last_clock": 197.0,
+      "last_clock": 139.0,
       "last_period": 2
     },
     "21718256": {
-      "last_clock": 269.0,
+      "last_clock": 209.0,
       "last_period": 1
     }
   },
