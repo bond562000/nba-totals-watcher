@@ -265,6 +265,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-12T20:59:55.948674-05:00",
+      "away": "Charlotte Hornets",
+      "away_score": 74,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 510.0,
+      "expected_ot_points": 0.45,
+      "final_total": null,
+      "game_id": "21718251",
+      "hi_80": 200.45,
+      "home": "Washington Wizards",
+      "home_score": 82,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-13T01:46:23Z",
+      "line_over": 110,
+      "line_status": "reused",
+      "line_total": 203.5,
+      "line_under": -146,
+      "lo_80": 182.68,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0426,
+      "p_push": 0.0,
+      "p_under": 0.9574,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 191.57,
+      "proj_regulation": 191.12,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-12"

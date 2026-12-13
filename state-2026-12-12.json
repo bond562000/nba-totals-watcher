@@ -54,7 +54,8 @@
     },
     "21718251": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -75,20 +76,20 @@
         }
       ],
       "evals": 1,
-      "last_clock": 720.0,
+      "last_clock": 510.0,
       "last_eval_ts": 1797126404.447834,
       "last_period": 4
     },
     "21718252": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 720.0,
+      "last_period": 3
     },
     "21718253": {
-      "last_clock": 644.0,
+      "last_clock": 428.0,
       "last_period": 2
     },
     "21718254": {
-      "last_clock": 390.0,
+      "last_clock": 252.0,
       "last_period": 1
     }
   },
