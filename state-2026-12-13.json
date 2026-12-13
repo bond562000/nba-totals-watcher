@@ -1,10 +1,11 @@
 {
   "credits_by_feature": {
+    "live": 1,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 292,
-  "credits_used_month": 208,
+  "credits_remaining": 291,
+  "credits_used_month": 209,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -13,11 +14,32 @@
   "final_board_posted": true,
   "games": {
     "21718258": {
+      "away": "Boston Celtics",
+      "away_nick": "Celtics",
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 172.0,
-      "last_period": 3
+      "decisions": [
+        {
+          "at": "2026-12-13T16:49:49.801012-05:00",
+          "edge": 4.7,
+          "line": 213.5,
+          "model": "possession_estimate",
+          "proj": 218.2,
+          "verdict": "OVER"
+        }
+      ],
+      "evals": 1,
+      "home": "Brooklyn Nets",
+      "home_nick": "Nets",
+      "last_clock": 135.0,
+      "last_eval_ts": 1797198589.8006625,
+      "last_period": 3,
+      "posted": true,
+      "posted_line": 213.5,
+      "posted_price": -112,
+      "posted_side": "OVER",
+      "posted_tier": "lean"
     },
     "21718259": {
       "last_clock": null,
@@ -30,69 +52,63 @@
       "commence": "2026-12-13T20:10:00Z",
       "event_id": "e7d2881a1bd0c61f732933569147c0e1",
       "home": "Brooklyn Nets",
-      "last_update": "2026-12-13T17:14:13Z",
-      "over": -108,
-      "spread": 8.5,
+      "last_update": "2026-12-13T21:49:48Z",
+      "over": -112,
       "total": 213.5,
-      "under": -112
+      "under": -118
     },
     "clippers@spurs": {
       "away": "Los Angeles Clippers",
       "commence": "2026-12-14T00:10:00Z",
       "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
       "home": "San Antonio Spurs",
-      "last_update": "2026-12-13T17:14:13Z",
-      "over": -104,
-      "spread": 7.5,
-      "total": 221.5,
-      "under": -118
+      "last_update": "2026-12-13T21:49:48Z",
+      "over": -110,
+      "total": 220.5,
+      "under": -110
     },
     "pelicans@kings": {
       "away": "New Orleans Pelicans",
       "commence": "2026-12-14T02:10:00Z",
       "event_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
       "home": "Sacramento Kings",
-      "last_update": "2026-12-13T17:14:13Z",
-      "over": -112,
-      "spread": 4.5,
-      "total": 230.5,
-      "under": -108
+      "last_update": "2026-12-13T21:49:48Z",
+      "over": -114,
+      "total": 229.5,
+      "under": -106
     },
     "pistons@pacers": {
       "away": "Detroit Pistons",
       "commence": "2026-12-13T22:10:00Z",
       "event_id": "da1f721bc9aa6db90dd73d1f7796417b",
       "home": "Indiana Pacers",
-      "last_update": "2026-12-13T17:14:13Z",
-      "over": -105,
-      "spread": 1.5,
-      "total": 218.5,
-      "under": -115
+      "last_update": "2026-12-13T21:49:48Z",
+      "over": -106,
+      "total": 216.5,
+      "under": -114
     },
     "raptors@thunder": {
       "away": "Toronto Raptors",
-      "commence": "2026-12-13T20:40:00Z",
+      "commence": "2026-12-13T20:42:00Z",
       "event_id": "61b7d7b7751ca34c201d398804342eea",
       "home": "Oklahoma City Thunder",
-      "last_update": "2026-12-13T17:14:13Z",
-      "over": -104,
-      "spread": 4.5,
-      "total": 221.5,
-      "under": -118
+      "last_update": "2026-12-13T21:49:48Z",
+      "over": -108,
+      "total": 226.5,
+      "under": -122
     },
     "rockets@bulls": {
       "away": "Houston Rockets",
       "commence": "2026-12-13T23:10:00Z",
       "event_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
       "home": "Chicago Bulls",
-      "last_update": "2026-12-13T17:14:13Z",
+      "last_update": "2026-12-13T21:49:48Z",
       "over": -115,
-      "spread": 10.5,
       "total": 226.5,
       "under": -105
     }
   },
-  "odds_calls": 3,
+  "odds_calls": 4,
   "pregame": {
     "celtics@nets": 213.5,
     "clippers@spurs": 221.5,
