@@ -123,6 +123,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-13T17:16:15.177205-05:00",
+      "away": "Boston Celtics",
+      "away_score": 101,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 335.0,
+      "expected_ot_points": 0.24,
+      "final_total": null,
+      "game_id": "21718258",
+      "hi_80": 224.81,
+      "home": "Brooklyn Nets",
+      "home_score": 91,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-13T21:49:48Z",
+      "line_over": -112,
+      "line_status": "reused",
+      "line_total": 213.5,
+      "line_under": -118,
+      "lo_80": 210.17,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7576,
+      "p_push": 0.0,
+      "p_under": 0.2424,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 217.49,
+      "proj_regulation": 217.25,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-13"
