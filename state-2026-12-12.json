@@ -95,7 +95,8 @@
       "away": "Orlando Magic",
       "away_nick": "Magic",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -118,9 +119,9 @@
       "evals": 1,
       "home": "Philadelphia 76ers",
       "home_nick": "76ers",
-      "last_clock": 115.0,
+      "last_clock": 537.0,
       "last_eval_ts": 1797129276.412283,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 227.5,
       "posted_price": -110,
@@ -128,15 +129,22 @@
       "posted_tier": "play"
     },
     "21718253": {
-      "last_clock": 556.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 190.0,
       "last_period": 3
     },
     "21718254": {
-      "last_clock": 222.0,
+      "last_clock": null,
       "last_period": 2
     },
     "21718255": {
-      "last_clock": null,
+      "last_clock": 438.0,
+      "last_period": 2
+    },
+    "21718256": {
+      "last_clock": 527.0,
       "last_period": 1
     }
   },
