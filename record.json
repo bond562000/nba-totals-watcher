@@ -570,6 +570,19 @@
       "slate": "2026-12-12",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "Atlanta Hawks",
+      "away_nick": "Hawks",
+      "game_id": "21718257",
+      "home": "Portland Trail Blazers",
+      "home_nick": "Trail Blazers",
+      "line": 241.5,
+      "posted_at": "2026-12-12T23:52:20.395353-05:00",
+      "side": "OVER",
+      "slate": "2026-12-12",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
