@@ -290,7 +290,7 @@
       "evals": 1,
       "home": "Utah Jazz",
       "home_nick": "Jazz",
-      "last_clock": 179.0,
+      "last_clock": null,
       "last_eval_ts": 1797135878.8309736,
       "last_period": 4,
       "posted": true,
@@ -318,9 +318,9 @@
       "evals": 1,
       "home": "Portland Trail Blazers",
       "home_nick": "Trail Blazers",
-      "last_clock": 88.0,
+      "last_clock": 623.0,
       "last_eval_ts": 1797137540.3951893,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 241.5,
       "posted_price": 106,
@@ -328,7 +328,7 @@
       "posted_tier": "play"
     }
   },
-  "grade_sig": "q3_2:00 n=6 MAE=8.5 cover=50% hit=83% pushes=0; q4_2:00 n=6 MAE=3.1 cover=83% hit=67% pushes=0; q4_5:00 n=6 MAE=4.3 cover=67% hit=67% pushes=0; q4_6:30 n=6 MAE=4.4 cover=83% hit=33% pushes=0; q4_8:00 n=6 MAE=3.9 cover=100% hit=83% pushes=0",
+  "grade_sig": "q3_2:00 n=7 MAE=8.2 cover=57% hit=86% pushes=0; q4_2:00 n=7 MAE=3.3 cover=86% hit=57% pushes=0; q4_5:00 n=7 MAE=3.8 cover=71% hit=71% pushes=0; q4_6:30 n=7 MAE=3.9 cover=86% hit=43% pushes=0; q4_8:00 n=7 MAE=3.7 cover=100% hit=86% pushes=0",
   "last_lines": {
     "bucks@grizzlies": {
       "away": "Milwaukee Bucks",
