@@ -1,10 +1,139 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 298,
+  "credits_used_month": 202,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "celtics@nets": {
+      "away": "Boston Celtics",
+      "commence": "2026-12-13T20:10:00Z",
+      "event_id": "e7d2881a1bd0c61f732933569147c0e1",
+      "home": "Brooklyn Nets",
+      "last_update": "2026-12-13T17:14:13Z",
+      "over": -108,
+      "spread": 8.5,
+      "total": 213.5,
+      "under": -112
+    },
+    "clippers@spurs": {
+      "away": "Los Angeles Clippers",
+      "commence": "2026-12-14T00:10:00Z",
+      "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+      "home": "San Antonio Spurs",
+      "last_update": "2026-12-13T17:14:13Z",
+      "over": -104,
+      "spread": 7.5,
+      "total": 221.5,
+      "under": -118
+    },
+    "pelicans@kings": {
+      "away": "New Orleans Pelicans",
+      "commence": "2026-12-14T02:10:00Z",
+      "event_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+      "home": "Sacramento Kings",
+      "last_update": "2026-12-13T17:14:13Z",
+      "over": -112,
+      "spread": 4.5,
+      "total": 230.5,
+      "under": -108
+    },
+    "pistons@pacers": {
+      "away": "Detroit Pistons",
+      "commence": "2026-12-13T22:10:00Z",
+      "event_id": "da1f721bc9aa6db90dd73d1f7796417b",
+      "home": "Indiana Pacers",
+      "last_update": "2026-12-13T17:14:13Z",
+      "over": -105,
+      "spread": 1.5,
+      "total": 218.5,
+      "under": -115
+    },
+    "raptors@thunder": {
+      "away": "Toronto Raptors",
+      "commence": "2026-12-13T20:40:00Z",
+      "event_id": "61b7d7b7751ca34c201d398804342eea",
+      "home": "Oklahoma City Thunder",
+      "last_update": "2026-12-13T17:14:13Z",
+      "over": -104,
+      "spread": 4.5,
+      "total": 221.5,
+      "under": -118
+    },
+    "rockets@bulls": {
+      "away": "Houston Rockets",
+      "commence": "2026-12-13T23:10:00Z",
+      "event_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+      "home": "Chicago Bulls",
+      "last_update": "2026-12-13T17:14:13Z",
+      "over": -115,
+      "spread": 10.5,
+      "total": 226.5,
+      "under": -105
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "celtics@nets": 213.5,
+    "clippers@spurs": 221.5,
+    "pelicans@kings": 230.5,
+    "pistons@pacers": 218.5,
+    "raptors@thunder": 221.5,
+    "rockets@bulls": 226.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "celtics@nets": {
+      "away": "Boston Celtics",
+      "event_id": "e7d2881a1bd0c61f732933569147c0e1",
+      "home": "Brooklyn Nets",
+      "key": "celtics@nets",
+      "spread": 8.5,
+      "total": 213.5
+    },
+    "clippers@spurs": {
+      "away": "Los Angeles Clippers",
+      "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+      "home": "San Antonio Spurs",
+      "key": "clippers@spurs",
+      "spread": 7.5,
+      "total": 221.5
+    },
+    "pelicans@kings": {
+      "away": "New Orleans Pelicans",
+      "event_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+      "home": "Sacramento Kings",
+      "key": "pelicans@kings",
+      "spread": 4.5,
+      "total": 230.5
+    },
+    "pistons@pacers": {
+      "away": "Detroit Pistons",
+      "event_id": "da1f721bc9aa6db90dd73d1f7796417b",
+      "home": "Indiana Pacers",
+      "key": "pistons@pacers",
+      "spread": 1.5,
+      "total": 218.5
+    },
+    "raptors@thunder": {
+      "away": "Toronto Raptors",
+      "event_id": "61b7d7b7751ca34c201d398804342eea",
+      "home": "Oklahoma City Thunder",
+      "key": "raptors@thunder",
+      "spread": 4.5,
+      "total": 221.5
+    },
+    "rockets@bulls": {
+      "away": "Houston Rockets",
+      "event_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+      "home": "Chicago Bulls",
+      "key": "rockets@bulls",
+      "spread": 10.5,
+      "total": 226.5
+    }
+  },
   "slate": "2026-12-13",
-  "slate_posted": false
+  "slate_posted": true
 }
