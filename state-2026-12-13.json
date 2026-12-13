@@ -1,15 +1,21 @@
 {
   "credits_by_feature": {
-    "pregame": 2
+    "pregame": 2,
+    "props": 6
   },
-  "credits_remaining": 298,
-  "credits_used_month": 202,
+  "credits_remaining": 292,
+  "credits_used_month": 208,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
     "fails": 0
   },
-  "games": {},
+  "games": {
+    "21718258": {
+      "last_clock": 606.0,
+      "last_period": 1
+    }
+  },
   "last_lines": {
     "celtics@nets": {
       "away": "Boston Celtics",
@@ -78,7 +84,7 @@
       "under": -105
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 3,
   "pregame": {
     "celtics@nets": 213.5,
     "clippers@spurs": 221.5,
@@ -138,6 +144,861 @@
       "total": 226.5
     }
   },
+  "prop_events_done": [
+    "06790e6c20f16ac2be8cda9f8a0f53a5",
+    "da1f721bc9aa6db90dd73d1f7796417b"
+  ],
+  "prop_quotes": {
+    "06790e6c20f16ac2be8cda9f8a0f53a5": {
+      "darius acuff": {
+        "assists": [
+          {
+            "point": 7.5,
+            "price": -120
+          }
+        ],
+        "points": [
+          {
+            "point": 24.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 106
+          }
+        ]
+      },
+      "deandre hunter": {
+        "points": [
+          {
+            "point": 15.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -104
+          }
+        ]
+      },
+      "derik queen": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -136
+          }
+        ]
+      },
+      "domantas sabonis": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -158
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": -140
+          }
+        ]
+      },
+      "herb jones": {
+        "points": [
+          {
+            "point": 5.5,
+            "price": -128
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -112
+          }
+        ]
+      },
+      "jalen green": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -154
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -104
+          }
+        ]
+      },
+      "jeremiah fears": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": 130
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -154
+          }
+        ]
+      },
+      "keegan murray": {
+        "points": [
+          {
+            "point": 13.5,
+            "price": 102
+          }
+        ]
+      },
+      "saddiq bey": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -154
+          }
+        ]
+      },
+      "yves missi": {
+        "points": [
+          {
+            "point": 4.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -114
+          }
+        ]
+      },
+      "zach lavine": {
+        "points": [
+          {
+            "point": 14.5,
+            "price": -128
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -130
+          }
+        ]
+      },
+      "zion williamson": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -106
+          }
+        ],
+        "points": [
+          {
+            "point": 23.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -138
+          }
+        ]
+      }
+    },
+    "da1f721bc9aa6db90dd73d1f7796417b": {
+      "aaron nesmith": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 140
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 128
+          }
+        ]
+      },
+      "andrew nembhard": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 118
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": 102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -128
+          }
+        ]
+      },
+      "ausar thompson": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -138
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": 106
+          }
+        ]
+      },
+      "daniss jenkins": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -138
+          }
+        ],
+        "points": [
+          {
+            "point": 15.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 118
+          }
+        ]
+      },
+      "duncan robinson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 140
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -102
+          }
+        ]
+      },
+      "isaiah joe": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -146
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -113
+          }
+        ]
+      },
+      "ivica zubac": {
+        "assists": [
+          {
+            "point": 1.5,
+            "price": -184
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": 110
+          }
+        ]
+      },
+      "john collins": {
+        "points": [
+          {
+            "point": 13.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -128
+          }
+        ]
+      },
+      "kevin huerter": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 108
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": 102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ]
+      },
+      "pascal siakam": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -166
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -118
+          }
+        ]
+      },
+      "tolu smith": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": 102
+          }
+        ]
+      },
+      "tyrese haliburton": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -115
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -174
+          }
+        ]
+      }
+    },
+    "pelicans@kings": {
+      "darius acuff": {
+        "assists": [
+          {
+            "point": 7.5,
+            "price": -120
+          }
+        ],
+        "points": [
+          {
+            "point": 24.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 106
+          }
+        ]
+      },
+      "deandre hunter": {
+        "points": [
+          {
+            "point": 15.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -104
+          }
+        ]
+      },
+      "derik queen": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -136
+          }
+        ]
+      },
+      "domantas sabonis": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -158
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": -140
+          }
+        ]
+      },
+      "herb jones": {
+        "points": [
+          {
+            "point": 5.5,
+            "price": -128
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -112
+          }
+        ]
+      },
+      "jalen green": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -154
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -104
+          }
+        ]
+      },
+      "jeremiah fears": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": 130
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -154
+          }
+        ]
+      },
+      "keegan murray": {
+        "points": [
+          {
+            "point": 13.5,
+            "price": 102
+          }
+        ]
+      },
+      "saddiq bey": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -154
+          }
+        ]
+      },
+      "yves missi": {
+        "points": [
+          {
+            "point": 4.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -114
+          }
+        ]
+      },
+      "zach lavine": {
+        "points": [
+          {
+            "point": 14.5,
+            "price": -128
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -130
+          }
+        ]
+      },
+      "zion williamson": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -106
+          }
+        ],
+        "points": [
+          {
+            "point": 23.5,
+            "price": -112
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -138
+          }
+        ]
+      }
+    },
+    "pistons@pacers": {
+      "aaron nesmith": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 140
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -118
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 128
+          }
+        ]
+      },
+      "andrew nembhard": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 118
+          }
+        ],
+        "points": [
+          {
+            "point": 12.5,
+            "price": 102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -128
+          }
+        ]
+      },
+      "ausar thompson": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -138
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": 106
+          }
+        ]
+      },
+      "daniss jenkins": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -138
+          }
+        ],
+        "points": [
+          {
+            "point": 15.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 118
+          }
+        ]
+      },
+      "duncan robinson": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 140
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -102
+          }
+        ]
+      },
+      "isaiah joe": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -146
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -113
+          }
+        ]
+      },
+      "ivica zubac": {
+        "assists": [
+          {
+            "point": 1.5,
+            "price": -184
+          }
+        ],
+        "points": [
+          {
+            "point": 11.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 11.5,
+            "price": 110
+          }
+        ]
+      },
+      "john collins": {
+        "points": [
+          {
+            "point": 13.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -128
+          }
+        ]
+      },
+      "kevin huerter": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 108
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": 102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -125
+          }
+        ]
+      },
+      "pascal siakam": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -166
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -118
+          }
+        ]
+      },
+      "tolu smith": {
+        "points": [
+          {
+            "point": 7.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": 102
+          }
+        ]
+      },
+      "tyrese haliburton": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -115
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -174
+          }
+        ]
+      }
+    }
+  },
+  "props_done": true,
   "slate": "2026-12-13",
   "slate_posted": true
 }
