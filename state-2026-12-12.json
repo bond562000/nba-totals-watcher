@@ -272,6 +272,7 @@
       "away_nick": "Nuggets",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -288,7 +289,7 @@
       "evals": 1,
       "home": "Utah Jazz",
       "home_nick": "Jazz",
-      "last_clock": 394.0,
+      "last_clock": 293.0,
       "last_eval_ts": 1797135878.8309736,
       "last_period": 4,
       "posted": true,
@@ -298,7 +299,7 @@
       "posted_tier": "lean"
     },
     "21718257": {
-      "last_clock": 372.0,
+      "last_clock": 207.0,
       "last_period": 3
     }
   },
