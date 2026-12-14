@@ -840,6 +840,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-13T20:59:38.124877-05:00",
+      "away": "LA Clippers",
+      "away_score": 87,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 417.0,
+      "expected_ot_points": 0.6,
+      "final_total": null,
+      "game_id": "21718262",
+      "hi_80": 206.54,
+      "home": "San Antonio Spurs",
+      "home_score": 81,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-14T01:48:29Z",
+      "line_over": 104,
+      "line_status": "reused",
+      "line_total": 207.5,
+      "line_under": -138,
+      "lo_80": 190.04,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0763,
+      "p_push": 0.0,
+      "p_under": 0.9237,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 198.29,
+      "proj_regulation": 197.69,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-13"
