@@ -164,7 +164,8 @@
       "away": "LA Clippers",
       "away_nick": "Clippers",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -179,9 +180,9 @@
       "evals": 1,
       "home": "San Antonio Spurs",
       "home_nick": "Spurs",
-      "last_clock": 126.0,
+      "last_clock": 541.0,
       "last_eval_ts": 1797212910.0964549,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 207.5,
       "posted_price": -138,
