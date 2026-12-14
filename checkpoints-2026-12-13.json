@@ -465,6 +465,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-13T19:13:51.898880-05:00",
+      "away": "Detroit Pistons",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 287.0,
+      "expected_ot_points": 0.1,
+      "final_total": null,
+      "game_id": "21718260",
+      "hi_80": 233.17,
+      "home": "Indiana Pacers",
+      "home_score": 108,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-14T00:00:35Z",
+      "line_over": -112,
+      "line_status": "reused",
+      "line_total": 228.5,
+      "line_under": -118,
+      "lo_80": 219.68,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3469,
+      "p_push": 0.0,
+      "p_under": 0.6531,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 226.43,
+      "proj_regulation": 226.33,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-13"
