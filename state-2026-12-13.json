@@ -228,7 +228,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 174.0,
+      "last_clock": null,
       "last_eval_ts": 1797220472.4862707,
       "last_period": 4
     }
