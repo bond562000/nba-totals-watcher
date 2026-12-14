@@ -712,6 +712,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-13T20:06:48.243074-05:00",
+      "away": "Houston Rockets",
+      "away_score": 99,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 190.0,
+      "expected_ot_points": 0.06,
+      "final_total": null,
+      "game_id": "21718261",
+      "hi_80": 229.48,
+      "home": "Chicago Bulls",
+      "home_score": 110,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-14T00:49:22Z",
+      "line_over": -128,
+      "line_status": "reused",
+      "line_total": 235.5,
+      "line_under": -104,
+      "lo_80": 218.29,
+      "missing_inputs": [
+        "quarter_splits",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0039,
+      "p_push": 0.0,
+      "p_under": 0.9961,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 223.89,
+      "proj_regulation": 223.82,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-13"
