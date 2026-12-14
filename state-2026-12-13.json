@@ -205,12 +205,20 @@
           "model": "possession_estimate",
           "proj": 232.5,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-13T22:53:31.295624-05:00",
+          "edge": -2.5,
+          "line": 229.5,
+          "model": "pace_fallback",
+          "proj": 227.0,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": 135.0,
+      "last_clock": 720.0,
       "last_eval_ts": 1797220047.001447,
-      "last_period": 3
+      "last_period": 4
     }
   },
   "grade_sig": "q3_2:00 n=5 MAE=6.3 cover=80% hit=40% pushes=0; q4_2:00 n=5 MAE=6.2 cover=60% hit=60% pushes=0; q4_5:00 n=5 MAE=6.5 cover=80% hit=60% pushes=0; q4_6:30 n=4 MAE=8.1 cover=75% hit=50% pushes=0; q4_8:00 n=4 MAE=7.5 cover=75% hit=75% pushes=0",
