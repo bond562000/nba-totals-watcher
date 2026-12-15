@@ -324,6 +324,7 @@
       "away_nick": "Hawks",
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -341,7 +342,7 @@
       "evals": 1,
       "home": "Phoenix Suns",
       "home_nick": "Suns",
-      "last_clock": 219.0,
+      "last_clock": 173.0,
       "last_eval_ts": 1797306527.0884688,
       "last_period": 4,
       "posted": true,
@@ -377,7 +378,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 156.0,
+      "last_clock": 110.0,
       "last_eval_ts": 1797306831.366366,
       "last_period": 4
     },
