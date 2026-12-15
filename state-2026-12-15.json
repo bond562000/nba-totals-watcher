@@ -1,10 +1,59 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 254,
+  "credits_used_month": 246,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "nuggets@blazers": {
+      "away": "Denver Nuggets",
+      "commence": "2026-12-16T04:10:00Z",
+      "event_id": "bade1318616ed803656414ff90a37fb5",
+      "home": "Portland Trail Blazers",
+      "last_update": "2026-12-15T17:08:26Z",
+      "over": -108,
+      "spread": 1.5,
+      "total": 234.5,
+      "under": -112
+    },
+    "spurs@cavaliers": {
+      "away": "San Antonio Spurs",
+      "commence": "2026-12-16T01:11:00Z",
+      "event_id": "e57194a2289b9f9bbc6466242a468a0b",
+      "home": "Cleveland Cavaliers",
+      "last_update": "2026-12-15T17:08:26Z",
+      "over": -114,
+      "spread": 4.5,
+      "total": 224.5,
+      "under": -106
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "nuggets@blazers": 234.5,
+    "spurs@cavaliers": 224.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "nuggets@blazers": {
+      "away": "Denver Nuggets",
+      "event_id": "bade1318616ed803656414ff90a37fb5",
+      "home": "Portland Trail Blazers",
+      "key": "nuggets@blazers",
+      "spread": 1.5,
+      "total": 234.5
+    },
+    "spurs@cavaliers": {
+      "away": "San Antonio Spurs",
+      "event_id": "e57194a2289b9f9bbc6466242a468a0b",
+      "home": "Cleveland Cavaliers",
+      "key": "spurs@cavaliers",
+      "spread": 4.5,
+      "total": 224.5
+    }
+  },
   "slate": "2026-12-15",
-  "slate_posted": false
+  "slate_posted": true
 }
