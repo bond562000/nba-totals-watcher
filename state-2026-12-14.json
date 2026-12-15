@@ -189,7 +189,8 @@
       "away": "Miami Heat",
       "away_nick": "Heat",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -204,7 +205,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 587.0,
+      "last_clock": 522.0,
       "last_eval_ts": 1797303228.4095106,
       "last_period": 4,
       "posted": true,
@@ -270,7 +271,7 @@
       "evals": 1,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": 669.0,
+      "last_clock": 659.0,
       "last_eval_ts": 1797303289.9468286,
       "last_period": 4,
       "posted": true,
@@ -280,7 +281,7 @@
       "posted_tier": "play"
     },
     "21718271": {
-      "last_clock": 535.0,
+      "last_clock": 497.0,
       "last_period": 3
     },
     "21718272": {
@@ -288,7 +289,7 @@
       "last_period": 2
     },
     "21718273": {
-      "last_clock": 73.0,
+      "last_clock": null,
       "last_period": 2
     }
   },
