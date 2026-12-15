@@ -1000,6 +1000,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-14T22:01:57.779816-05:00",
+      "away": "Milwaukee Bucks",
+      "away_score": 83,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 418.0,
+      "expected_ot_points": 0.07,
+      "final_total": null,
+      "game_id": "21718269",
+      "hi_80": 220.76,
+      "home": "Dallas Mavericks",
+      "home_score": 98,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-15T02:54:25Z",
+      "line_over": -125,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -106,
+      "lo_80": 204.37,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.22,
+      "p_push": 0.0,
+      "p_under": 0.78,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 212.56,
+      "proj_regulation": 212.5,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-14"

@@ -216,6 +216,7 @@
     "21718269": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -245,7 +246,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 484.0,
+      "last_clock": 418.0,
       "last_eval_ts": 1797303045.414557,
       "last_period": 4
     },
@@ -268,7 +269,7 @@
       "evals": 1,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": 67.0,
+      "last_clock": null,
       "last_eval_ts": 1797303289.9468286,
       "last_period": 3,
       "posted": true,
@@ -278,15 +279,15 @@
       "posted_tier": "play"
     },
     "21718271": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 720.0,
+      "last_period": 3
     },
     "21718272": {
-      "last_clock": 288.0,
+      "last_clock": 217.0,
       "last_period": 2
     },
     "21718273": {
-      "last_clock": 257.0,
+      "last_clock": 214.0,
       "last_period": 2
     }
   },
