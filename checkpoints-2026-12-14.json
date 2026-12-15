@@ -1760,6 +1760,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-14T22:58:54.747749-05:00",
+      "away": "Minnesota Timberwolves",
+      "away_score": 89,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 540.0,
+      "expected_ot_points": 0.74,
+      "final_total": null,
+      "game_id": "21718273",
+      "hi_80": 226.68,
+      "home": "Utah Jazz",
+      "home_score": 86,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-15T03:53:42Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 224.5,
+      "line_under": -125,
+      "lo_80": 207.4,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1605,
+      "p_push": 0.0,
+      "p_under": 0.8395,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 217.04,
+      "proj_regulation": 216.3,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-14"
