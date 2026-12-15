@@ -710,6 +710,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-14T21:39:33.287144-05:00",
+      "away": "Washington Wizards",
+      "away_score": 87,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 509.0,
+      "expected_ot_points": 0.0,
+      "final_total": null,
+      "game_id": "21718267",
+      "hi_80": 249.17,
+      "home": "Boston Celtics",
+      "home_score": 112,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-15T02:34:26Z",
+      "line_over": -130,
+      "line_status": "reused",
+      "line_total": 231.5,
+      "line_under": -102,
+      "lo_80": 231.16,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8912,
+      "p_push": 0.0,
+      "p_under": 0.1088,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 240.16,
+      "proj_regulation": 240.16,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-14"
