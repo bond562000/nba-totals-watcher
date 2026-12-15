@@ -279,7 +279,7 @@
       "evals": 1,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": 185.0,
+      "last_clock": 152.0,
       "last_eval_ts": 1797303289.9468286,
       "last_period": 4,
       "posted": true,
@@ -303,24 +303,24 @@
         }
       ],
       "evals": 1,
-      "last_clock": 92.0,
+      "last_clock": null,
       "last_eval_ts": 1797305128.5671787,
       "last_period": 3
     },
     "21718272": {
-      "last_clock": 682.0,
+      "last_clock": 530.0,
       "last_period": 3
     },
     "21718273": {
-      "last_clock": 659.0,
+      "last_clock": 443.0,
       "last_period": 3
     },
     "21718274": {
-      "last_clock": 328.0,
+      "last_clock": 99.0,
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=5 MAE=4.5 cover=100% hit=80% pushes=0; q4_2:00 n=5 MAE=3.0 cover=80% hit=80% pushes=0; q4_5:00 n=5 MAE=4.1 cover=80% hit=80% pushes=0; q4_6:30 n=5 MAE=5.7 cover=60% hit=60% pushes=0; q4_8:00 n=5 MAE=5.7 cover=80% hit=60% pushes=0",
+  "grade_sig": "q3_2:00 n=6 MAE=5.5 cover=100% hit=67% pushes=0; q4_2:00 n=6 MAE=3.1 cover=83% hit=67% pushes=0; q4_5:00 n=6 MAE=4.8 cover=67% hit=67% pushes=0; q4_6:30 n=6 MAE=6.4 cover=50% hit=50% pushes=0; q4_8:00 n=6 MAE=6.3 cover=67% hit=50% pushes=0",
   "last_lines": {
     "76ers@magic": {
       "away": "Philadelphia 76ers",
