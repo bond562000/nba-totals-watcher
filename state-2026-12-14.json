@@ -190,6 +190,7 @@
       "away_nick": "Heat",
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -207,7 +208,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 219.0,
+      "last_clock": 160.0,
       "last_eval_ts": 1797303228.4095106,
       "last_period": 4,
       "posted": true,
@@ -251,7 +252,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 75.0,
+      "last_clock": null,
       "last_eval_ts": 1797303045.414557,
       "last_period": 4
     },
@@ -277,7 +278,7 @@
       "evals": 1,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": 335.0,
+      "last_clock": 267.0,
       "last_eval_ts": 1797303289.9468286,
       "last_period": 4,
       "posted": true,
@@ -290,23 +291,23 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 168.0,
+      "last_clock": 132.0,
       "last_period": 3
     },
     "21718272": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 720.0,
+      "last_period": 3
     },
     "21718273": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 670.0,
+      "last_period": 3
     },
     "21718274": {
-      "last_clock": 436.0,
+      "last_clock": 328.0,
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=4 MAE=2.7 cover=100% hit=100% pushes=0; q4_2:00 n=4 MAE=2.9 cover=75% hit=75% pushes=0; q4_5:00 n=4 MAE=4.4 cover=75% hit=75% pushes=0; q4_6:30 n=4 MAE=4.6 cover=75% hit=75% pushes=0; q4_8:00 n=4 MAE=4.7 cover=100% hit=75% pushes=0",
+  "grade_sig": "q3_2:00 n=5 MAE=4.5 cover=100% hit=80% pushes=0; q4_2:00 n=5 MAE=3.0 cover=80% hit=80% pushes=0; q4_5:00 n=5 MAE=4.1 cover=80% hit=80% pushes=0; q4_6:30 n=5 MAE=5.7 cover=60% hit=60% pushes=0; q4_8:00 n=5 MAE=5.7 cover=80% hit=60% pushes=0",
   "last_lines": {
     "76ers@magic": {
       "away": "Philadelphia 76ers",
