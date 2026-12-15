@@ -290,7 +290,8 @@
     },
     "21718271": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -311,7 +312,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 560.0,
+      "last_clock": 538.0,
       "last_eval_ts": 1797305615.4681108,
       "last_period": 4
     },
@@ -323,15 +324,15 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 166.0,
+      "last_clock": 162.0,
       "last_period": 3
     },
     "21718274": {
-      "last_clock": 581.0,
+      "last_clock": 537.0,
       "last_period": 2
     }
   },
-  "grade_sig": "q3_2:00 n=6 MAE=5.5 cover=100% hit=67% pushes=0; q4_2:00 n=6 MAE=3.1 cover=83% hit=67% pushes=0; q4_5:00 n=6 MAE=4.8 cover=67% hit=67% pushes=0; q4_6:30 n=6 MAE=6.4 cover=50% hit=50% pushes=0; q4_8:00 n=6 MAE=6.3 cover=67% hit=50% pushes=0",
+  "grade_sig": "q3_2:00 n=7 MAE=4.9 cover=100% hit=71% pushes=0; q4_2:00 n=7 MAE=2.9 cover=86% hit=71% pushes=0; q4_5:00 n=7 MAE=4.8 cover=71% hit=71% pushes=0; q4_6:30 n=7 MAE=6.5 cover=57% hit=57% pushes=0; q4_8:00 n=7 MAE=6.5 cover=71% hit=43% pushes=0",
   "last_lines": {
     "76ers@magic": {
       "away": "Philadelphia 76ers",
