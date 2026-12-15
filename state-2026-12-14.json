@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 16,
+    "live": 17,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 258,
-  "credits_used_month": 242,
+  "credits_remaining": 257,
+  "credits_used_month": 243,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -387,7 +387,19 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 185.0,
+      "decisions": [
+        {
+          "at": "2026-12-14T23:45:46.155426-05:00",
+          "edge": -0.8,
+          "line": 221.5,
+          "model": "possession_estimate",
+          "proj": 220.7,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
+      "last_clock": 138.0,
+      "last_eval_ts": 1797309946.1550727,
       "last_period": 3
     }
   },
@@ -453,15 +465,25 @@
       "total": 212.5,
       "under": -128
     },
+    "nuggets@blazers": {
+      "away": "Denver Nuggets",
+      "commence": "2026-12-16T04:10:00Z",
+      "event_id": "bade1318616ed803656414ff90a37fb5",
+      "home": "Portland Trail Blazers",
+      "last_update": "2026-12-15T04:45:35Z",
+      "over": -115,
+      "total": 229.5,
+      "under": -105
+    },
     "pelicans@lakers": {
       "away": "New Orleans Pelicans",
       "commence": "2026-12-15T03:11:00Z",
       "event_id": "d14b3874b13c4a8222d11b881936eb0f",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-15T03:53:42Z",
-      "over": -138,
-      "total": 216.5,
-      "under": 104
+      "last_update": "2026-12-15T04:45:35Z",
+      "over": 102,
+      "total": 221.5,
+      "under": -136
     },
     "raptors@hornets": {
       "away": "Toronto Raptors",
@@ -478,7 +500,7 @@
       "commence": "2026-12-16T01:11:00Z",
       "event_id": "e57194a2289b9f9bbc6466242a468a0b",
       "home": "Cleveland Cavaliers",
-      "last_update": "2026-12-15T03:53:42Z",
+      "last_update": "2026-12-15T04:45:35Z",
       "over": -110,
       "total": 226.5,
       "under": -110
@@ -514,7 +536,7 @@
       "under": -130
     }
   },
-  "odds_calls": 19,
+  "odds_calls": 20,
   "pregame": {
     "76ers@magic": 210.5,
     "bucks@mavericks": 231.5,
