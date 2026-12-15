@@ -291,6 +291,7 @@
     "21718271": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -313,7 +314,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 431.0,
+      "last_clock": 298.0,
       "last_eval_ts": 1797305615.4681108,
       "last_period": 4
     },
@@ -336,7 +337,7 @@
       "evals": 1,
       "home": "Phoenix Suns",
       "home_nick": "Suns",
-      "last_clock": 132.0,
+      "last_clock": 87.0,
       "last_eval_ts": 1797306527.0884688,
       "last_period": 3,
       "posted": true,
@@ -360,12 +361,12 @@
         }
       ],
       "evals": 1,
-      "last_clock": 95.0,
+      "last_clock": null,
       "last_eval_ts": 1797306405.903947,
       "last_period": 3
     },
     "21718274": {
-      "last_clock": 416.0,
+      "last_clock": 398.0,
       "last_period": 2
     }
   },
