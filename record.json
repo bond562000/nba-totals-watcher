@@ -659,6 +659,19 @@
       "slate": "2026-12-14",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Atlanta Hawks",
+      "away_nick": "Hawks",
+      "game_id": "21718272",
+      "home": "Phoenix Suns",
+      "home_nick": "Suns",
+      "line": 236.5,
+      "posted_at": "2026-12-14T22:48:47.088783-05:00",
+      "side": "OVER",
+      "slate": "2026-12-14",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
