@@ -204,9 +204,9 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": null,
+      "last_clock": 587.0,
       "last_eval_ts": 1797303228.4095106,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 247.5,
       "posted_price": -125,
@@ -216,6 +216,7 @@
     "21718269": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -246,7 +247,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 418.0,
+      "last_clock": 291.0,
       "last_eval_ts": 1797303045.414557,
       "last_period": 4
     },
@@ -269,9 +270,9 @@
       "evals": 1,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": null,
+      "last_clock": 669.0,
       "last_eval_ts": 1797303289.9468286,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 256.5,
       "posted_price": -118,
@@ -279,15 +280,15 @@
       "posted_tier": "play"
     },
     "21718271": {
-      "last_clock": 720.0,
+      "last_clock": 535.0,
       "last_period": 3
     },
     "21718272": {
-      "last_clock": 217.0,
+      "last_clock": null,
       "last_period": 2
     },
     "21718273": {
-      "last_clock": 214.0,
+      "last_clock": 73.0,
       "last_period": 2
     }
   },
