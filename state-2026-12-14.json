@@ -410,12 +410,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 148.0,
+      "last_clock": null,
       "last_eval_ts": 1797310308.7469933,
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=10 MAE=7.1 cover=80% hit=60% pushes=0; q4_2:00 n=10 MAE=2.8 cover=90% hit=70% pushes=0; q4_5:00 n=10 MAE=5.7 cover=60% hit=50% pushes=0; q4_6:30 n=10 MAE=7.2 cover=50% hit=50% pushes=0; q4_8:00 n=10 MAE=7.9 cover=60% hit=30% pushes=0",
+  "grade_sig": "q3_2:00 n=11 MAE=7.2 cover=82% hit=55% pushes=0; q4_2:00 n=11 MAE=2.6 cover=91% hit=73% pushes=0; q4_5:00 n=11 MAE=5.5 cover=64% hit=45% pushes=0; q4_6:30 n=11 MAE=7.0 cover=55% hit=45% pushes=0; q4_8:00 n=11 MAE=7.2 cover=64% hit=36% pushes=0",
   "last_lines": {
     "76ers@magic": {
       "away": "Philadelphia 76ers",
