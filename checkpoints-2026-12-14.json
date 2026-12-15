@@ -1461,6 +1461,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-14T22:27:30.527747-05:00",
+      "away": "Golden State Warriors",
+      "away_score": 120,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 185.0,
+      "expected_ot_points": 0.17,
+      "final_total": null,
+      "game_id": "21718270",
+      "hi_80": 270.87,
+      "home": "Memphis Grizzlies",
+      "home_score": 129,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-15T03:25:06Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 259.5,
+      "line_under": -125,
+      "lo_80": 259.97,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.9179,
+      "p_push": 0.0,
+      "p_under": 0.0821,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 265.42,
+      "proj_regulation": 265.25,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-14"
