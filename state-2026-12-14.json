@@ -158,6 +158,14 @@
           "model": "pace_fallback",
           "proj": 238.8,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-14T21:33:27.662153-05:00",
+          "edge": 11.3,
+          "line": 227.5,
+          "model": "pace_fallback",
+          "proj": 238.8,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
@@ -170,27 +178,27 @@
       "last_period": 3
     },
     "21718269": {
-      "last_clock": 363.0,
+      "last_clock": 328.0,
       "last_period": 3
     },
     "21718270": {
-      "last_clock": 464.0,
+      "last_clock": 399.0,
       "last_period": 3
     },
     "21718271": {
-      "last_clock": 263.0,
+      "last_clock": 162.0,
       "last_period": 2
     },
     "21718272": {
-      "last_clock": 142.0,
+      "last_clock": 88.0,
       "last_period": 1
     },
     "21718273": {
-      "last_clock": 221.0,
+      "last_clock": 163.0,
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=1 MAE=2.5 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=7.3 cover=0% hit=0% pushes=0; q4_5:00 n=1 MAE=10.8 cover=0% hit=0% pushes=0; q4_6:30 n=1 MAE=9.9 cover=0% hit=0% pushes=0; q4_8:00 n=1 MAE=6.8 cover=100% hit=100% pushes=0",
+  "grade_sig": "q3_2:00 n=2 MAE=1.9 cover=100% hit=100% pushes=0; q4_2:00 n=2 MAE=4.4 cover=50% hit=50% pushes=0; q4_5:00 n=2 MAE=7.6 cover=50% hit=50% pushes=0; q4_6:30 n=2 MAE=6.7 cover=50% hit=50% pushes=0; q4_8:00 n=2 MAE=7.6 cover=100% hit=50% pushes=0",
   "last_lines": {
     "76ers@magic": {
       "away": "Philadelphia 76ers",
