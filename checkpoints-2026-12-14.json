@@ -129,6 +129,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-14T21:04:36.818816-05:00",
+      "away": "Toronto Raptors",
+      "away_score": 85,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 521.0,
+      "expected_ot_points": 0.45,
+      "final_total": null,
+      "game_id": "21718264",
+      "hi_80": 226.43,
+      "home": "Charlotte Hornets",
+      "home_score": 93,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-15T02:00:07Z",
+      "line_over": -138,
+      "line_status": "reused",
+      "line_total": 215.5,
+      "line_under": 104,
+      "lo_80": 208.46,
+      "missing_inputs": [
+        "current_lineup",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6093,
+      "p_push": 0.0,
+      "p_under": 0.3907,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 217.44,
+      "proj_regulation": 216.99,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-14"
