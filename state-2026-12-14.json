@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 11,
+    "live": 12,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 263,
-  "credits_used_month": 237,
+  "credits_remaining": 262,
+  "credits_used_month": 238,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -291,7 +291,19 @@
       "checkpoints": [
         "q3_2:00"
       ],
+      "decisions": [
+        {
+          "at": "2026-12-14T22:25:28.567555-05:00",
+          "edge": 2.2,
+          "line": 219.5,
+          "model": "possession_estimate",
+          "proj": 221.7,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
       "last_clock": 132.0,
+      "last_eval_ts": 1797305128.5671787,
       "last_period": 3
     },
     "21718272": {
@@ -324,39 +336,39 @@
       "commence": "2026-12-15T01:11:00Z",
       "event_id": "c1a10c3775ac149135effcb2e95d48e8",
       "home": "Dallas Mavericks",
-      "last_update": "2026-12-15T02:54:25Z",
-      "over": -125,
-      "total": 217.5,
-      "under": -106
+      "last_update": "2026-12-15T03:23:13Z",
+      "over": -104,
+      "total": 218.5,
+      "under": -128
     },
     "hawks@suns": {
       "away": "Atlanta Hawks",
       "commence": "2026-12-15T02:11:00Z",
       "event_id": "18b48d840f42cf5c005542fcfa5aa5d3",
       "home": "Phoenix Suns",
-      "last_update": "2026-12-15T02:54:25Z",
-      "over": -106,
-      "total": 227.5,
-      "under": -125
+      "last_update": "2026-12-15T03:25:06Z",
+      "over": -120,
+      "total": 230.5,
+      "under": -110
     },
     "heat@bulls": {
       "away": "Miami Heat",
       "commence": "2026-12-15T01:11:00Z",
       "event_id": "c4840ea749393e514e5c22fa27b3ee75",
       "home": "Chicago Bulls",
-      "last_update": "2026-12-15T02:54:25Z",
-      "over": -120,
-      "total": 247.5,
-      "under": -110
+      "last_update": "2026-12-15T03:25:06Z",
+      "over": -122,
+      "total": 249.5,
+      "under": -108
     },
     "knicks@rockets": {
       "away": "New York Knicks",
       "commence": "2026-12-15T01:41:00Z",
       "event_id": "ed41f375a2f17a48806f9238016f5ff9",
       "home": "Houston Rockets",
-      "last_update": "2026-12-15T02:54:25Z",
+      "last_update": "2026-12-15T03:25:06Z",
       "over": -114,
-      "total": 216.5,
+      "total": 219.5,
       "under": -114
     },
     "nets@pistons": {
@@ -371,13 +383,13 @@
     },
     "pelicans@lakers": {
       "away": "New Orleans Pelicans",
-      "commence": "2026-12-15T03:10:00Z",
+      "commence": "2026-12-15T03:11:00Z",
       "event_id": "d14b3874b13c4a8222d11b881936eb0f",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-15T02:54:25Z",
-      "over": -114,
-      "total": 225.5,
-      "under": -106
+      "last_update": "2026-12-15T03:25:06Z",
+      "over": -130,
+      "total": 230.5,
+      "under": -102
     },
     "raptors@hornets": {
       "away": "Toronto Raptors",
@@ -394,7 +406,7 @@
       "commence": "2026-12-16T01:11:00Z",
       "event_id": "e57194a2289b9f9bbc6466242a468a0b",
       "home": "Cleveland Cavaliers",
-      "last_update": "2026-12-15T02:54:25Z",
+      "last_update": "2026-12-15T03:25:06Z",
       "over": -110,
       "total": 226.5,
       "under": -110
@@ -404,20 +416,20 @@
       "commence": "2026-12-15T02:11:16Z",
       "event_id": "522e09623b9c203304b3d3d82d727fd4",
       "home": "Utah Jazz",
-      "last_update": "2026-12-15T02:54:25Z",
-      "over": -132,
-      "total": 223.5,
-      "under": 100
+      "last_update": "2026-12-15T03:25:06Z",
+      "over": 100,
+      "total": 222.5,
+      "under": -132
     },
     "warriors@grizzlies": {
       "away": "Golden State Warriors",
       "commence": "2026-12-15T01:11:00Z",
       "event_id": "288428111619a0d62ffbfe45224bf9f9",
       "home": "Memphis Grizzlies",
-      "last_update": "2026-12-15T02:54:25Z",
-      "over": -118,
-      "total": 256.5,
-      "under": -112
+      "last_update": "2026-12-15T03:25:06Z",
+      "over": -106,
+      "total": 259.5,
+      "under": -125
     },
     "wizards@celtics": {
       "away": "Washington Wizards",
@@ -430,7 +442,7 @@
       "under": -130
     }
   },
-  "odds_calls": 14,
+  "odds_calls": 15,
   "pregame": {
     "76ers@magic": 210.5,
     "bucks@mavericks": 231.5,
