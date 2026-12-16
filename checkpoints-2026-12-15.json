@@ -41,6 +41,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-15T22:16:14.550464-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 546.0,
+      "expected_ot_points": 0.77,
+      "final_total": null,
+      "game_id": "21718275",
+      "hi_80": 244.26,
+      "home": "Cleveland Cavaliers",
+      "home_score": 94,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-16T03:09:57Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 230.5,
+      "line_under": -120,
+      "lo_80": 225.19,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.715,
+      "p_push": 0.0,
+      "p_under": 0.285,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 234.72,
+      "proj_regulation": 233.96,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-15"
