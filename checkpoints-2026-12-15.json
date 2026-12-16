@@ -331,6 +331,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-16T01:29:38.660858-05:00",
+      "away": "Denver Nuggets",
+      "away_score": 106,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 340.0,
+      "expected_ot_points": 0.06,
+      "final_total": null,
+      "game_id": "21718276",
+      "hi_80": 232.3,
+      "home": "Portland Trail Blazers",
+      "home_score": 92,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-16T06:08:12Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 220.5,
+      "line_under": -118,
+      "lo_80": 217.35,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7708,
+      "p_push": 0.0,
+      "p_under": 0.2292,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 224.83,
+      "proj_regulation": 224.76,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-15"
