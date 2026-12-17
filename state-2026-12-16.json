@@ -32,7 +32,7 @@
       "evals": 1,
       "home": "Boston Celtics",
       "home_nick": "Celtics",
-      "last_clock": 720.0,
+      "last_clock": 717.0,
       "last_eval_ts": 1797473459.156055,
       "last_period": 4,
       "posted": true,
@@ -79,6 +79,7 @@
       "away_nick": "Suns",
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -128,7 +129,7 @@
       "evals": 2,
       "home": "Detroit Pistons",
       "home_nick": "Pistons",
-      "last_clock": 218.0,
+      "last_clock": 181.0,
       "last_eval_ts": 1797473274.8920023,
       "last_period": 4,
       "posted": true,
@@ -237,7 +238,7 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 143.0,
+      "last_clock": 130.0,
       "last_period": 3
     },
     "21718284": {
@@ -257,7 +258,7 @@
       "last_period": 3
     },
     "21718289": {
-      "last_clock": 554.0,
+      "last_clock": 524.0,
       "last_period": 2
     }
   },
