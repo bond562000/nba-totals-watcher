@@ -1,0 +1,78 @@
+{
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 213,
+  "credits_used_month": 287,
+  "games": {},
+  "last_lines": {
+    "blazers@pacers": {
+      "away": "Portland Trail Blazers",
+      "commence": "2026-12-18T00:10:00Z",
+      "event_id": "e70266663a38061d0040939fdb73dfbf",
+      "home": "Indiana Pacers",
+      "last_update": "2026-12-17T17:11:42Z",
+      "over": -105,
+      "spread": 2.5,
+      "total": 227.5,
+      "under": -115
+    },
+    "hawks@nuggets": {
+      "away": "Atlanta Hawks",
+      "commence": "2026-12-18T02:10:00Z",
+      "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "home": "Denver Nuggets",
+      "last_update": "2026-12-17T17:11:42Z",
+      "over": -105,
+      "spread": 4.5,
+      "total": 233.5,
+      "under": -115
+    },
+    "mavericks@76ers": {
+      "away": "Dallas Mavericks",
+      "commence": "2026-12-18T00:10:00Z",
+      "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "home": "Philadelphia 76ers",
+      "last_update": "2026-12-17T17:11:42Z",
+      "over": -112,
+      "spread": 8.5,
+      "total": 225.5,
+      "under": -108
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "blazers@pacers": 227.5,
+    "hawks@nuggets": 233.5,
+    "mavericks@76ers": 225.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "blazers@pacers": {
+      "away": "Portland Trail Blazers",
+      "event_id": "e70266663a38061d0040939fdb73dfbf",
+      "home": "Indiana Pacers",
+      "key": "blazers@pacers",
+      "spread": 2.5,
+      "total": 227.5
+    },
+    "hawks@nuggets": {
+      "away": "Atlanta Hawks",
+      "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "home": "Denver Nuggets",
+      "key": "hawks@nuggets",
+      "spread": 4.5,
+      "total": 233.5
+    },
+    "mavericks@76ers": {
+      "away": "Dallas Mavericks",
+      "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "home": "Philadelphia 76ers",
+      "key": "mavericks@76ers",
+      "spread": 8.5,
+      "total": 225.5
+    }
+  },
+  "slate": "2026-12-17",
+  "slate_posted": true
+}
