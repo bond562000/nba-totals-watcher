@@ -65,7 +65,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 106.0,
+      "last_clock": 81.0,
       "last_eval_ts": 1797471732.8765018,
       "last_period": 4,
       "posted": true,
@@ -127,7 +127,7 @@
       "evals": 2,
       "home": "Detroit Pistons",
       "home_nick": "Pistons",
-      "last_clock": 417.0,
+      "last_clock": 399.0,
       "last_eval_ts": 1797473274.8920023,
       "last_period": 4,
       "posted": true,
@@ -170,13 +170,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 306.0,
+      "last_clock": 245.0,
       "last_eval_ts": 1797472906.9795063,
       "last_period": 4
     },
     "21718281": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -206,7 +207,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 504.0,
+      "last_clock": 412.0,
       "last_eval_ts": 1797472968.097984,
       "last_period": 4
     },
@@ -215,7 +216,7 @@
       "last_period": 3
     },
     "21718283": {
-      "last_clock": 365.0,
+      "last_clock": 335.0,
       "last_period": 3
     },
     "21718284": {
