@@ -14,7 +14,10 @@
   "final_board_posted": true,
   "games": {
     "21718277": {
-      "last_clock": 238.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 185.0,
       "last_period": 3
     },
     "21718278": {
@@ -51,7 +54,8 @@
     },
     "21718279": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -88,13 +92,14 @@
         }
       ],
       "evals": 1,
-      "last_clock": 614.0,
+      "last_clock": 539.0,
       "last_eval_ts": 1797472778.1436517,
       "last_period": 4
     },
     "21718280": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -125,7 +130,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 430.0,
+      "last_clock": 336.0,
       "last_eval_ts": 1797472906.9795063,
       "last_period": 4
     },
@@ -165,15 +170,15 @@
       "last_period": 4
     },
     "21718282": {
-      "last_clock": 436.0,
+      "last_clock": 403.0,
       "last_period": 3
     },
     "21718283": {
-      "last_clock": 524.0,
+      "last_clock": 456.0,
       "last_period": 3
     },
     "21718284": {
-      "last_clock": 237.0,
+      "last_clock": 196.0,
       "last_period": 2
     },
     "21718285": {
@@ -181,11 +186,11 @@
       "last_period": 2
     },
     "21718286": {
-      "last_clock": 129.0,
+      "last_clock": 60.0,
       "last_period": 2
     },
     "21718288": {
-      "last_clock": 117.0,
+      "last_clock": 75.0,
       "last_period": 2
     },
     "21718289": {
