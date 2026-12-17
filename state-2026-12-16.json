@@ -33,7 +33,7 @@
       "evals": 1,
       "home": "Boston Celtics",
       "home_nick": "Celtics",
-      "last_clock": 549.0,
+      "last_clock": 499.0,
       "last_eval_ts": 1797473459.156055,
       "last_period": 4,
       "posted": true,
@@ -213,7 +213,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 129.0,
+      "last_clock": 71.0,
       "last_eval_ts": 1797472968.097984,
       "last_period": 4
     },
@@ -248,7 +248,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 720.0,
+      "last_clock": 717.0,
       "last_eval_ts": 1797474389.906401,
       "last_period": 4
     },
@@ -264,6 +264,14 @@
           "model": "possession_estimate",
           "proj": 212.6,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-16T21:27:30.440183-05:00",
+          "edge": 3.5,
+          "line": 211.5,
+          "model": "pace_fallback",
+          "proj": 215.0,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
@@ -276,19 +284,19 @@
       "last_period": 2
     },
     "21718285": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 720.0,
+      "last_period": 3
     },
     "21718286": {
       "last_clock": 636.0,
       "last_period": 3
     },
     "21718288": {
-      "last_clock": 720.0,
+      "last_clock": 678.0,
       "last_period": 3
     },
     "21718289": {
-      "last_clock": 393.0,
+      "last_clock": 372.0,
       "last_period": 2
     }
   },
