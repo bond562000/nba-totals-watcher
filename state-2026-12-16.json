@@ -34,7 +34,7 @@
       "evals": 1,
       "home": "Boston Celtics",
       "home_nick": "Celtics",
-      "last_clock": 430.0,
+      "last_clock": 404.0,
       "last_eval_ts": 1797473459.156055,
       "last_period": 4,
       "posted": true,
@@ -249,7 +249,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 679.0,
+      "last_clock": 627.0,
       "last_eval_ts": 1797474389.906401,
       "last_period": 4
     },
@@ -284,24 +284,24 @@
         }
       ],
       "evals": 2,
-      "last_clock": 720.0,
+      "last_clock": 661.0,
       "last_eval_ts": 1797474511.5494137,
       "last_period": 4
     },
     "21718284": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 720.0,
+      "last_period": 3
     },
     "21718285": {
-      "last_clock": 702.0,
+      "last_clock": 632.0,
       "last_period": 3
     },
     "21718286": {
-      "last_clock": 635.0,
+      "last_clock": 543.0,
       "last_period": 3
     },
     "21718288": {
-      "last_clock": 638.0,
+      "last_clock": 587.0,
       "last_period": 3
     },
     "21718289": {
@@ -309,7 +309,7 @@
       "last_period": 2
     }
   },
-  "grade_sig": "q3_2:00 n=3 MAE=4.6 cover=100% hit=100% pushes=0; q4_2:00 n=3 MAE=3.9 cover=67% hit=33% pushes=0; q4_5:00 n=3 MAE=3.6 cover=100% hit=67% pushes=0; q4_6:30 n=3 MAE=2.8 cover=100% hit=0% pushes=0; q4_8:00 n=3 MAE=3.2 cover=100% hit=67% pushes=0",
+  "grade_sig": "q3_2:00 n=4 MAE=7.4 cover=75% hit=100% pushes=0; q4_2:00 n=4 MAE=3.6 cover=75% hit=25% pushes=0; q4_5:00 n=4 MAE=3.3 cover=100% hit=75% pushes=0; q4_6:30 n=4 MAE=3.3 cover=100% hit=25% pushes=0; q4_8:00 n=4 MAE=4.6 cover=100% hit=75% pushes=0",
   "last_lines": {
     "bucks@rockets": {
       "away": "Milwaukee Bucks",
