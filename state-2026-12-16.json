@@ -361,7 +361,7 @@
       "evals": 2,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 326.0,
+      "last_clock": 302.0,
       "last_eval_ts": 1797476894.8481114,
       "last_period": 4,
       "posted": true,
@@ -373,6 +373,7 @@
     "21718285": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -396,7 +397,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 232.0,
+      "last_clock": 151.0,
       "last_eval_ts": 1797476099.557707,
       "last_period": 4
     },
@@ -433,7 +434,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 413.0,
+      "last_clock": 361.0,
       "last_eval_ts": 1797476406.0751774,
       "last_period": 4
     },
@@ -486,12 +487,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 425.0,
+      "last_clock": 394.0,
       "last_eval_ts": 1797476527.7785888,
       "last_period": 4
     },
     "21718289": {
-      "last_clock": 326.0,
+      "last_clock": 304.0,
       "last_period": 3
     },
     "21718290": {

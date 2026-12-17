@@ -2080,6 +2080,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-16T22:14:25.476554-05:00",
+      "away": "Miami Heat",
+      "away_score": 102,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 151.0,
+      "expected_ot_points": 1.13,
+      "final_total": null,
+      "game_id": "21718285",
+      "hi_80": 224.8,
+      "home": "Memphis Grizzlies",
+      "home_score": 105,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-17T03:07:58Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 215.5,
+      "line_under": -125,
+      "lo_80": 214.7,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8597,
+      "p_push": 0.0,
+      "p_under": 0.1403,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 219.75,
+      "proj_regulation": 218.62,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-16"
