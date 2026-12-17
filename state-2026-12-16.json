@@ -14,7 +14,7 @@
   "final_board_posted": true,
   "games": {
     "21718277": {
-      "last_clock": 440.0,
+      "last_clock": 426.0,
       "last_period": 3
     },
     "21718278": {
@@ -37,7 +37,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 523.0,
+      "last_clock": 452.0,
       "last_eval_ts": 1797471732.8765018,
       "last_period": 4,
       "posted": true,
@@ -66,14 +66,23 @@
           "model": "pace_fallback",
           "proj": 231.7,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-16T20:58:37.166806-05:00",
+          "edge": 3.8,
+          "line": 226.5,
+          "model": "pace_fallback",
+          "proj": 230.3,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": null,
-      "last_period": 3
+      "last_clock": 706.0,
+      "last_period": 4
     },
     "21718280": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -94,7 +103,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 628.0,
+      "last_clock": 535.0,
       "last_eval_ts": 1797472039.0864036,
       "last_period": 4
     },
@@ -121,32 +130,32 @@
         }
       ],
       "evals": 1,
-      "last_clock": 81.0,
+      "last_clock": null,
       "last_eval_ts": 1797472594.9939551,
       "last_period": 3
     },
     "21718282": {
-      "last_clock": 578.0,
+      "last_clock": 526.0,
       "last_period": 3
     },
     "21718283": {
-      "last_clock": 671.0,
+      "last_clock": 625.0,
       "last_period": 3
     },
     "21718284": {
-      "last_clock": 361.0,
+      "last_clock": 299.0,
       "last_period": 2
     },
     "21718285": {
-      "last_clock": 411.0,
+      "last_clock": 362.0,
       "last_period": 2
     },
     "21718286": {
-      "last_clock": 251.0,
+      "last_clock": 213.0,
       "last_period": 2
     },
     "21718288": {
-      "last_clock": 263.0,
+      "last_clock": 203.0,
       "last_period": 2
     },
     "21718289": {
