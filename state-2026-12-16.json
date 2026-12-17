@@ -17,7 +17,8 @@
       "away": "Washington Wizards",
       "away_nick": "Wizards",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -32,7 +33,7 @@
       "evals": 1,
       "home": "Boston Celtics",
       "home_nick": "Celtics",
-      "last_clock": 613.0,
+      "last_clock": 549.0,
       "last_eval_ts": 1797473459.156055,
       "last_period": 4,
       "posted": true,
@@ -212,7 +213,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 174.0,
+      "last_clock": 129.0,
       "last_eval_ts": 1797472968.097984,
       "last_period": 4
     },
@@ -228,12 +229,20 @@
           "model": "possession_estimate",
           "proj": 232.4,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-16T21:25:28.521562-05:00",
+          "edge": 4.6,
+          "line": 226.5,
+          "model": "pace_fallback",
+          "proj": 231.1,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1797473832.111635,
-      "last_period": 3
+      "last_period": 4
     },
     "21718283": {
       "checkpoints": [
@@ -263,19 +272,19 @@
       "last_period": 2
     },
     "21718286": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 636.0,
+      "last_period": 3
     },
     "21718288": {
       "last_clock": 720.0,
       "last_period": 3
     },
     "21718289": {
-      "last_clock": 483.0,
+      "last_clock": 393.0,
       "last_period": 2
     }
   },
-  "grade_sig": "q3_2:00 n=1 MAE=7.7 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=5.5 cover=0% hit=0% pushes=0; q4_5:00 n=1 MAE=5.3 cover=100% hit=100% pushes=0; q4_6:30 n=1 MAE=1.9 cover=100% hit=0% pushes=0; q4_8:00 n=1 MAE=4.1 cover=100% hit=0% pushes=0",
+  "grade_sig": "q3_2:00 n=3 MAE=4.6 cover=100% hit=100% pushes=0; q4_2:00 n=3 MAE=3.9 cover=67% hit=33% pushes=0; q4_5:00 n=3 MAE=3.6 cover=100% hit=67% pushes=0; q4_6:30 n=3 MAE=2.8 cover=100% hit=0% pushes=0; q4_8:00 n=3 MAE=3.2 cover=100% hit=67% pushes=0",
   "last_lines": {
     "bucks@rockets": {
       "away": "Milwaukee Bucks",
