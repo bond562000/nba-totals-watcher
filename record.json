@@ -676,6 +676,19 @@
       "slate": "2026-12-14",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "LA Clippers",
+      "away_nick": "Clippers",
+      "game_id": "21718278",
+      "home": "Charlotte Hornets",
+      "home_nick": "Hornets",
+      "line": 193.5,
+      "posted_at": "2026-12-16T20:42:12.876749-05:00",
+      "side": "UNDER",
+      "slate": "2026-12-16",
+      "source": "watcher",
+      "tier": "lean"
     }
   ],
   "confirmed": []
