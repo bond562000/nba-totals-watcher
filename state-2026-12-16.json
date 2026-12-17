@@ -58,6 +58,14 @@
           "model": "pace_fallback",
           "proj": 227.2,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-16T20:57:35.921829-05:00",
+          "edge": 5.2,
+          "line": 226.5,
+          "model": "pace_fallback",
+          "proj": 231.7,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "last_clock": null,
@@ -86,7 +94,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 654.0,
+      "last_clock": 628.0,
       "last_eval_ts": 1797472039.0864036,
       "last_period": 4
     },
@@ -113,20 +121,20 @@
         }
       ],
       "evals": 1,
-      "last_clock": 84.0,
+      "last_clock": 81.0,
       "last_eval_ts": 1797472594.9939551,
       "last_period": 3
     },
     "21718282": {
-      "last_clock": 589.0,
+      "last_clock": 578.0,
       "last_period": 3
     },
     "21718283": {
-      "last_clock": 700.0,
+      "last_clock": 671.0,
       "last_period": 3
     },
     "21718284": {
-      "last_clock": 391.0,
+      "last_clock": 361.0,
       "last_period": 2
     },
     "21718285": {
@@ -134,15 +142,15 @@
       "last_period": 2
     },
     "21718286": {
-      "last_clock": 263.0,
+      "last_clock": 251.0,
       "last_period": 2
     },
     "21718288": {
-      "last_clock": 272.0,
+      "last_clock": 263.0,
       "last_period": 2
     },
     "21718289": {
-      "last_clock": 280.0,
+      "last_clock": 268.0,
       "last_period": 1
     }
   },
