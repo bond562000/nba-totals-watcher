@@ -1534,6 +1534,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-16T21:48:54.812119-05:00",
+      "away": "Sacramento Kings",
+      "away_score": 64,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 175.0,
+      "expected_ot_points": 0.22,
+      "final_total": null,
+      "game_id": "21718288",
+      "hi_80": 221.02,
+      "home": "Oklahoma City Thunder",
+      "home_score": 78,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-17T02:43:45Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 205.5,
+      "line_under": -122,
+      "lo_80": 196.42,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6313,
+      "p_push": 0.0,
+      "p_under": 0.3687,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 208.72,
+      "proj_regulation": 208.5,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-16"
