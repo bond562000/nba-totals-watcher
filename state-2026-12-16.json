@@ -262,6 +262,7 @@
     "21718283": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -293,7 +294,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 220.0,
+      "last_clock": 189.0,
       "last_eval_ts": 1797474511.5494137,
       "last_period": 4
     },
@@ -340,6 +341,10 @@
     "21718289": {
       "last_clock": null,
       "last_period": 2
+    },
+    "21718290": {
+      "last_clock": 671.0,
+      "last_period": 1
     }
   },
   "grade_sig": "q3_2:00 n=5 MAE=7.9 cover=80% hit=80% pushes=0; q4_2:00 n=5 MAE=3.1 cover=80% hit=40% pushes=0; q4_5:00 n=5 MAE=2.9 cover=100% hit=80% pushes=0; q4_6:30 n=5 MAE=2.7 cover=100% hit=40% pushes=0; q4_8:00 n=5 MAE=4.5 cover=100% hit=60% pushes=0",
