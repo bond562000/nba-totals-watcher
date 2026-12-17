@@ -14,7 +14,7 @@
   "final_board_posted": true,
   "games": {
     "21718277": {
-      "last_clock": 538.0,
+      "last_clock": 491.0,
       "last_period": 3
     },
     "21718278": {
@@ -36,7 +36,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 616.0,
+      "last_clock": 561.0,
       "last_eval_ts": 1797471732.8765018,
       "last_period": 4,
       "posted": true,
@@ -59,7 +59,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 135.0,
+      "last_clock": null,
       "last_period": 3
     },
     "21718280": {
@@ -74,6 +74,14 @@
           "model": "possession_estimate",
           "proj": 230.0,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-16T20:54:32.630086-05:00",
+          "edge": -8.6,
+          "line": 231.5,
+          "model": "pace_fallback",
+          "proj": 222.9,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
@@ -89,31 +97,31 @@
       "last_period": 3
     },
     "21718282": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 662.0,
+      "last_period": 3
     },
     "21718283": {
       "last_clock": null,
       "last_period": 2
     },
     "21718284": {
-      "last_clock": 439.0,
+      "last_clock": 391.0,
       "last_period": 2
     },
     "21718285": {
-      "last_clock": 451.0,
+      "last_clock": 411.0,
       "last_period": 2
     },
     "21718286": {
-      "last_clock": 331.0,
+      "last_clock": 280.0,
       "last_period": 2
     },
     "21718288": {
-      "last_clock": 330.0,
+      "last_clock": 272.0,
       "last_period": 2
     },
     "21718289": {
-      "last_clock": 396.0,
+      "last_clock": 395.0,
       "last_period": 1
     }
   },
