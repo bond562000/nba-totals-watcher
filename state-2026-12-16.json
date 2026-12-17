@@ -18,6 +18,7 @@
       "away_nick": "Wizards",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -34,7 +35,7 @@
       "evals": 1,
       "home": "Boston Celtics",
       "home_nick": "Celtics",
-      "last_clock": 404.0,
+      "last_clock": 326.0,
       "last_eval_ts": 1797473459.156055,
       "last_period": 4,
       "posted": true,
