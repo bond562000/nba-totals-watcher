@@ -1614,6 +1614,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-16T21:50:56.109966-05:00",
+      "away": "Dallas Mavericks",
+      "away_score": 110,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 182.0,
+      "expected_ot_points": 0.1,
+      "final_total": null,
+      "game_id": "21718282",
+      "hi_80": 229.43,
+      "home": "Brooklyn Nets",
+      "home_score": 100,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-17T02:43:45Z",
+      "line_over": -136,
+      "line_status": "reused",
+      "line_total": 226.5,
+      "line_under": 102,
+      "lo_80": 218.92,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2853,
+      "p_push": 0.0,
+      "p_under": 0.7147,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 224.17,
+      "proj_regulation": 224.08,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-16"
