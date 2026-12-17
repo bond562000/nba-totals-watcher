@@ -14,8 +14,8 @@
   "final_board_posted": true,
   "games": {
     "21718277": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 667.0,
+      "last_period": 3
     },
     "21718278": {
       "away": "LA Clippers",
@@ -36,7 +36,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 128.0,
+      "last_clock": null,
       "last_eval_ts": 1797471732.8765018,
       "last_period": 3,
       "posted": true,
@@ -46,15 +46,18 @@
       "posted_tier": "lean"
     },
     "21718279": {
-      "last_clock": 422.0,
+      "last_clock": 275.0,
       "last_period": 3
     },
     "21718280": {
-      "last_clock": 265.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 148.0,
       "last_period": 3
     },
     "21718281": {
-      "last_clock": 396.0,
+      "last_clock": 291.0,
       "last_period": 3
     },
     "21718282": {
@@ -66,20 +69,24 @@
       "last_period": 2
     },
     "21718284": {
-      "last_clock": null,
-      "last_period": 1
+      "last_clock": 695.0,
+      "last_period": 2
     },
     "21718285": {
-      "last_clock": null,
-      "last_period": 1
+      "last_clock": 707.0,
+      "last_period": 2
     },
     "21718286": {
-      "last_clock": 537.0,
+      "last_clock": 455.0,
       "last_period": 2
     },
     "21718288": {
-      "last_clock": 589.0,
+      "last_clock": 497.0,
       "last_period": 2
+    },
+    "21718289": {
+      "last_clock": 578.0,
+      "last_period": 1
     }
   },
   "last_lines": {
