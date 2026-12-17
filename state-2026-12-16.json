@@ -304,6 +304,7 @@
       "away_nick": "Jazz",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -359,7 +360,7 @@
       "evals": 2,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 464.0,
+      "last_clock": 434.0,
       "last_eval_ts": 1797476894.8481114,
       "last_period": 4,
       "posted": true,
