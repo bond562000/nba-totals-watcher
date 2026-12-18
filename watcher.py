@@ -595,7 +595,7 @@ def reuben_pregame(st, odds_key, games=None):
     save_state(st)
 
 
-def reuben_props(st, odds_key, chosen):
+def reuben_props(st, odds_key, chosen, day=None):
     """One FanDuel prop request per chosen game. 3 markets × 1 region = 3 credits each."""
     if st.get("props_done"):
         log_once("props-reuse", "[Reuben Tishkoff] reusing saved prop quotes; no Odds API call")
@@ -603,9 +603,16 @@ def reuben_props(st, odds_key, chosen):
     if DRY_RUN or not odds_key:
         log("[Reuben Tishkoff] prop prices not purchased on a dry run")
         return st.get("prop_quotes") or {}
+    day = day or slate_date()
+    if parlays.props_paused(day):
+        log(f"[Reuben Tishkoff] prop check paused through {parlays.PROP_PAUSE_THROUGH.isoformat()} "
+            f"(slate {day.isoformat()}); 0 Odds API credits")
+        st["props_done"] = True
+        save_state(st)
+        return {}
     bag = st.get("credits_by_feature") or {}
     if not parlays.props_allowed(
-            st.get("credits_remaining"), st.get("credits_used_month"), now_et().date(),
+            st.get("credits_remaining"), st.get("credits_used_month"), day,
             live_spent_today=int(bag.get("live") or 0),
             pregame_spent_today=int(bag.get("pregame") or 0)):
         log(f"[Reuben Tishkoff] prop check skipped -- credits left {st.get('credits_remaining')} "
@@ -893,7 +900,7 @@ def post_parlay_board(board, st, sd, tg_token, channel, odds_key, skip_keys=None
         names = ", ".join(
             f"{row.get('away')} @ {row.get('home')} (spread {row.get('spread')})" for row in chosen)
         log(f"[Reuben Tishkoff] prop games by {how}: {names or 'none'}")
-        quotes = reuben_props(st, odds_key, chosen) or {}
+        quotes = reuben_props(st, odds_key, chosen, day=sd) or {}
     try:
         built = parlays.build_for_slate(
             sd, st.get("pregame") or {}, board=board, prop_quotes=quotes or None,
