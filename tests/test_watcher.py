@@ -328,6 +328,177 @@ class WatcherTestCase(unittest.TestCase):
         self.assertEqual(parlays.PLAN_CREDITS, 500)
         self.assertEqual(parlays.PROP_MIN_REMAINING, 60)
         self.assertEqual(parlays.LIVE_RESERVE_PER_NIGHT, 9)
+        self.assertEqual(parlays.PROP_PAUSE_THROUGH, date(2026, 12, 31))
+
+    def test_prop_fetch_paused_through_december_spends_nothing(self):
+        def boom(*_a, **_k):
+            raise AssertionError("Odds API was called for props")
+
+        orig = watcher.http_get
+        watcher.http_get = boom
+        watcher.DRY_RUN = False
+        chosen = [
+            {"event_id": "evt-a", "key": "knicks@celtics", "away": "Knicks", "home": "Celtics"},
+            {"event_id": "evt-b", "key": "heat@nets", "away": "Heat", "home": "Nets"},
+        ]
+        try:
+            for day in (date(2026, 12, 18), date(2026, 12, 31)):
+                watcher._LOGGED_ONCE.clear()
+                st = {
+                    "slate": day.isoformat(), "odds_calls": 2, "credits_remaining": 194,
+                    "credits_used_month": 306, "pregame_done": True, "games": {},
+                    "credits_by_feature": {"pregame": 2},
+                }
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    quotes = watcher.reuben_props(st, "SECRET", chosen, day=day)
+                text = buf.getvalue()
+                self.assertEqual(quotes, {})
+                self.assertEqual(st["odds_calls"], 2)
+                self.assertEqual(int((st.get("credits_by_feature") or {}).get("props") or 0), 0)
+                self.assertEqual(st.get("credits_remaining"), 194)
+                self.assertTrue(st.get("props_done"))
+                self.assertIn("prop check paused through 2026-12-31", text)
+                self.assertIn("0 Odds API credits", text)
+                self.assertNotIn("SECRET", text)
+        finally:
+            watcher.http_get = orig
+            watcher.DRY_RUN = False
+
+    def test_prop_fetch_resumes_on_january_first_under_budget_rules(self):
+        calls = []
+
+        def fake_http(url, headers=None, timeout=20):
+            calls.append(url)
+            return {"bookmakers": [{"key": "fanduel", "markets": []}]}, {
+                "x-requests-remaining": "188", "x-requests-used": "312", "x-requests-last": "3",
+            }
+
+        orig = watcher.http_get
+        watcher.http_get = fake_http
+        watcher.DRY_RUN = False
+        chosen = [
+            {"event_id": "evt-a", "key": "knicks@celtics"},
+            {"event_id": "evt-b", "key": "heat@nets"},
+        ]
+        st = {
+            "slate": "2027-01-01", "odds_calls": 1, "credits_remaining": 400,
+            "credits_used_month": 10, "pregame_done": True, "games": {},
+            "credits_by_feature": {"pregame": 2},
+        }
+        try:
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                quotes = watcher.reuben_props(st, "SECRET", chosen, day=date(2027, 1, 1))
+            text = buf.getvalue()
+        finally:
+            watcher.http_get = orig
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(st["odds_calls"], 3)
+        self.assertEqual(st["credits_by_feature"]["props"], 6)
+        self.assertTrue(st.get("props_done"))
+        self.assertEqual(set(quotes), {"evt-a", "knicks@celtics", "evt-b", "heat@nets"})
+        self.assertNotIn("paused", text)
+        self.assertNotIn("SECRET", text)
+        for url in calls:
+            self.assertIn("/events/", url)
+            self.assertIn("player_points", url)
+
+        poor = {
+            "slate": "2027-01-01", "odds_calls": 1, "credits_remaining": 59,
+            "credits_used_month": 441, "pregame_done": True, "games": {},
+        }
+
+        def boom(*_a, **_k):
+            raise AssertionError("Odds API was called under the prop floor")
+
+        watcher.http_get = boom
+        try:
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                skipped = watcher.reuben_props(poor, "SECRET", chosen, day=date(2027, 1, 1))
+        finally:
+            watcher.http_get = orig
+        self.assertEqual(skipped, {})
+        self.assertEqual(poor["odds_calls"], 1)
+        self.assertIn("prop check skipped", buf.getvalue())
+        self.assertNotIn("SECRET", buf.getvalue())
+
+    def test_slate_date_keeps_the_pause_until_the_january_slate(self):
+        late = datetime(2027, 1, 1, 2, 0, tzinfo=watcher.ET)
+        self.assertEqual(watcher.slate_date(late), date(2026, 12, 31))
+        self.assertTrue(parlays.props_paused(watcher.slate_date(late)))
+        resume = datetime(2027, 1, 1, 15, 30, tzinfo=watcher.ET)
+        self.assertEqual(watcher.slate_date(resume), date(2027, 1, 1))
+        self.assertFalse(parlays.props_paused(watcher.slate_date(resume)))
+
+    def test_december_boards_post_without_prop_quotes_or_back_office_text(self):
+        os.environ.pop("NBA_SKIP_PARLAYS", None)
+        os.environ["NBA_SKIP_RECORD_FETCH"] = "1"
+        posts = []
+
+        def spy(text, _token, _channel):
+            posts.append(text)
+            return True
+
+        built = [{
+            "legs": [{
+                "kind": "player", "label": "Jalen Brunson 20+ points",
+                "probability": 0.9, "recent": "9/10", "season": "18/20", "price": None,
+            }],
+            "combined_probability": 0.9, "same_game": False, "combined_price": None,
+        }]
+
+        def fake_build(sd, pregame, board="early", prop_quotes=None, fetch=None, skip_keys=None):
+            self.assertFalse(prop_quotes)
+            return [dict(row, board=board, slate=sd.isoformat()) for row in built]
+
+        def boom(*_a, **_k):
+            raise AssertionError("Odds API was called")
+
+        origs = (watcher.dell_post, parlays.build_for_slate, watcher.http_get, watcher.reuben_pregame)
+        watcher.dell_post = spy
+        parlays.build_for_slate = fake_build
+        watcher.http_get = boom
+        watcher.reuben_pregame = lambda *_a, **_k: None
+        watcher.DRY_RUN = False
+        st = {
+            "slate": "2026-12-18", "pregame": {"knicks@celtics": 220.5}, "pregame_done": True,
+            "pregame_meta": {
+                "knicks@celtics": {
+                    "key": "knicks@celtics", "spread": 3, "total": 220.5,
+                    "event_id": "evt-a", "away": "New York Knicks", "home": "Boston Celtics",
+                },
+            },
+            "odds_calls": 1, "credits_remaining": 194, "credits_used_month": 306, "games": {},
+        }
+        try:
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                watcher.post_parlay_board("early", st, date(2026, 12, 18), "token", "@c", "")
+                watcher.post_parlay_board("final", st, date(2026, 12, 18), "token", "@c", "SECRET")
+            log_text = buf.getvalue()
+        finally:
+            (watcher.dell_post, parlays.build_for_slate, watcher.http_get,
+             watcher.reuben_pregame) = origs
+        self.assertEqual(len(posts), 2)
+        self.assertIn("EARLY BOARD", posts[0])
+        self.assertIn("FINAL BOARD", posts[1])
+        self.assertIn("Jalen Brunson 20+ points", posts[0])
+        self.assertIn("Jalen Brunson 20+ points", posts[1])
+        banned = (
+            "paused", "pause", "credit", "odds api", "back-office", "back office",
+            "prop check", "0 odds", "uncalibrated",
+        )
+        for text in posts:
+            lowered = text.lower()
+            for phrase in banned:
+                self.assertNotIn(phrase, lowered, phrase)
+        self.assertIn("prop check paused through 2026-12-31", log_text)
+        self.assertIn("posted early board", log_text)
+        self.assertIn("posted final board", log_text)
+        self.assertNotIn("SECRET", log_text)
+        self.assertEqual(st["odds_calls"], 1)
 
     def test_odds_http_error_does_not_log_url(self):
         def fake_urlopen(req, timeout=20):

@@ -13,6 +13,7 @@ markets only. Alternate prop markets are not requested.
 """
 import calendar
 import os
+from datetime import date, datetime
 
 import espn_box
 import recordbook
@@ -47,6 +48,9 @@ LIVE_RESERVE_PER_NIGHT = 9
 PREGAME_CREDITS = 2
 PROP_CREDITS = 6
 PROP_MIN_REMAINING = 60
+# Paid FanDuel prop quotes stay off through this ET/slate date, then the
+# existing credit floor and monthly reserve apply again on the next day.
+PROP_PAUSE_THROUGH = date(2026, 12, 31)
 SPREAD_BLOWOUT = 10
 PROP_GAME_COUNT = 2
 OUT_STATUSES = {"out", "doubtful", "suspension", "suspended", "injured reserve"}
@@ -513,8 +517,19 @@ def pick_prop_games(meta):
     return eligible[:PROP_GAME_COUNT], "closest spread"
 
 
+def props_paused(day):
+    """True on ET/slate dates through 2026-12-31. False from 2027-01-01."""
+    if day is None:
+        return False
+    if isinstance(day, datetime):
+        day = day.date()
+    return day <= PROP_PAUSE_THROUGH
+
+
 def props_allowed(credits_remaining, credits_used, day, live_spent_today=0, pregame_spent_today=0):
     """True when today's 6 prop credits still leave 9 live and 2 pregame for the month."""
+    if props_paused(day):
+        return False
     if credits_remaining is None or credits_remaining < PROP_MIN_REMAINING:
         return False
     if credits_used is None:

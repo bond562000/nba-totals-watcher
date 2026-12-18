@@ -172,10 +172,46 @@ class ParlayTest(unittest.TestCase):
         self.assertEqual(parlays.combined_american([leg, {"price": -200}]), -120)
 
     def test_prop_budget_keeps_the_month_under_500(self):
-        day = date(2026, 11, 19)
+        day = date(2027, 1, 2)
         self.assertTrue(parlays.props_allowed(412, 88, day))
         self.assertFalse(parlays.props_allowed(59, 441, day))
         self.assertFalse(parlays.props_allowed(60, 440, day))
+
+    def test_prop_check_paused_through_december_and_resumes_january(self):
+        for day in (date(2026, 11, 19), date(2026, 12, 18), date(2026, 12, 31)):
+            self.assertTrue(parlays.props_paused(day), day)
+            self.assertFalse(parlays.props_allowed(412, 88, day), day)
+            self.assertFalse(parlays.props_allowed(194, 306, day), day)
+        for day in (date(2027, 1, 1), date(2027, 1, 2)):
+            self.assertFalse(parlays.props_paused(day), day)
+            self.assertTrue(parlays.props_allowed(412, 88, day), day)
+        self.assertFalse(parlays.props_allowed(59, 441, date(2027, 1, 1)))
+        self.assertFalse(parlays.props_allowed(60, 440, date(2027, 1, 1)))
+
+    def test_boards_without_prop_quotes_stay_picks_only(self):
+        player = parlays.qualify_player("Jalen Brunson", "1", "Knicks", "Celtics", "g1", _games(22, 8, 6), False)
+        player += parlays.qualify_player("Jayson Tatum", "2", "Celtics", "Knicks", "g1", _games(24, 7, 5), False)
+        player += parlays.qualify_player("Bam Adebayo", "3", "Heat", "Nets", "g2", _games(16, 9, 3), False)
+        player += parlays.qualify_player("Mikal Bridges", "4", "Nets", "Heat", "g2", _games(18, 5, 4), False)
+        totals = [{
+            "kind": "total", "event_id": "g2", "away_nick": "Heat", "home_nick": "Nets",
+            "side": "OVER", "line": 220.5, "projection": 226.0, "edge": 5.5,
+            "label": "Heat/Nets OVER 220.5", "probability": 0.60, "price": None,
+        }]
+        for board in ("early", "final"):
+            built = parlays.build_parlays(player, totals, "2026-12-18", board)
+            self.assertTrue(built, board)
+            self.assertTrue(all(leg.get("price") is None for parlay in built for leg in parlay["legs"]))
+            text = "\n".join(parlays.render_parlays(built, board))
+            self.assertIn("BOARD", text)
+            self.assertIn("Jalen Brunson", text)
+            lowered = text.lower()
+            for phrase in (
+                "paused", "pause", "credit", "odds api", "back-office", "back office",
+                "prop check", "0 odds",
+            ):
+                self.assertNotIn(phrase, lowered, phrase)
+            _assert_public_card(self, text)
 
     def test_final_board_names_the_legs_that_changed(self):
         early = [{"legs": [{"label": "A 10+ points"}, {"label": "B 3+ rebounds"}]}]
