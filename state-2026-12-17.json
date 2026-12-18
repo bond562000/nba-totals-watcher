@@ -15,6 +15,7 @@
     "21718291": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -38,7 +39,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 337.0,
+      "last_clock": 176.0,
       "last_eval_ts": 1797559249.5624566,
       "last_period": 4
     },
@@ -66,7 +67,7 @@
       "evals": 1,
       "home": "Philadelphia 76ers",
       "home_nick": "76ers",
-      "last_clock": 90.0,
+      "last_clock": null,
       "last_eval_ts": 1797558333.0228877,
       "last_period": 4,
       "posted": true,
@@ -76,7 +77,7 @@
       "posted_tier": "lean"
     },
     "21718293": {
-      "last_clock": 442.0,
+      "last_clock": 331.0,
       "last_period": 1
     }
   },
