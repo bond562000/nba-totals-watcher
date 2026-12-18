@@ -81,6 +81,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-17T20:58:45.593123-05:00",
+      "away": "Dallas Mavericks",
+      "away_score": 92,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 501.0,
+      "expected_ot_points": 0.82,
+      "final_total": null,
+      "game_id": "21718292",
+      "hi_80": 231.25,
+      "home": "Philadelphia 76ers",
+      "home_score": 91,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-18T01:50:26Z",
+      "line_over": -118,
+      "line_status": "reused",
+      "line_total": 227.5,
+      "line_under": -112,
+      "lo_80": 213.53,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2298,
+      "p_push": 0.0,
+      "p_under": 0.7702,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 222.39,
+      "proj_regulation": 221.57,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-17"
