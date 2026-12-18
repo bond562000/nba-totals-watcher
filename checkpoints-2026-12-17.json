@@ -551,6 +551,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-17T23:13:07.848142-05:00",
+      "away": "Atlanta Hawks",
+      "away_score": 108,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 341.0,
+      "expected_ot_points": 0.8,
+      "final_total": null,
+      "game_id": "21718293",
+      "hi_80": 248.91,
+      "home": "Denver Nuggets",
+      "home_score": 104,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-18T03:56:49Z",
+      "line_over": 106,
+      "line_status": "reused",
+      "line_total": 240.5,
+      "line_under": -140,
+      "lo_80": 233.4,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5433,
+      "p_push": 0.0,
+      "p_under": 0.4567,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 241.16,
+      "proj_regulation": 240.36,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-17"
