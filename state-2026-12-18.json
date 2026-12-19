@@ -137,6 +137,7 @@
     "21718299": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -176,7 +177,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 236.0,
+      "last_clock": 138.0,
       "last_eval_ts": 1797647199.2417994,
       "last_period": 4
     },
@@ -214,7 +215,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 268.0,
+      "last_clock": 191.0,
       "last_eval_ts": 1797647513.675599,
       "last_period": 4
     },
@@ -280,13 +281,14 @@
         }
       ],
       "evals": 1,
-      "last_clock": 96.0,
+      "last_clock": null,
       "last_eval_ts": 1797648778.7160356,
       "last_period": 3
     },
     "21718303": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -315,7 +317,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 612.0,
+      "last_clock": 517.0,
       "last_eval_ts": 1797648463.6994302,
       "last_period": 4
     },
@@ -338,7 +340,7 @@
       "evals": 1,
       "home": "Minnesota Timberwolves",
       "home_nick": "Timberwolves",
-      "last_clock": 122.0,
+      "last_clock": null,
       "last_eval_ts": 1797648841.7580936,
       "last_period": 3,
       "posted": true,
@@ -394,7 +396,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 720.0,
+      "last_clock": 675.0,
       "last_eval_ts": 1797648842.4251761,
       "last_period": 4
     },
@@ -418,7 +420,7 @@
       "last_period": 3
     }
   },
-  "grade_sig": "q3_2:00 n=3 MAE=11.8 cover=67% hit=67% pushes=0; q4_2:00 n=3 MAE=3.8 cover=33% hit=67% pushes=0; q4_5:00 n=3 MAE=4.0 cover=100% hit=67% pushes=0; q4_6:30 n=3 MAE=4.9 cover=67% hit=33% pushes=0; q4_8:00 n=3 MAE=4.8 cover=100% hit=33% pushes=0",
+  "grade_sig": "q3_2:00 n=4 MAE=9.2 cover=75% hit=75% pushes=0; q4_2:00 n=4 MAE=2.9 cover=50% hit=75% pushes=0; q4_5:00 n=4 MAE=3.8 cover=100% hit=75% pushes=0; q4_6:30 n=4 MAE=5.0 cover=75% hit=50% pushes=0; q4_8:00 n=4 MAE=4.1 cover=100% hit=25% pushes=0",
   "last_lines": {
     "bulls@mavericks": {
       "away": "Chicago Bulls",
