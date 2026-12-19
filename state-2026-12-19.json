@@ -1,10 +1,99 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 172,
+  "credits_used_month": 328,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "blazers@hornets": {
+      "away": "Portland Trail Blazers",
+      "commence": "2026-12-19T23:10:00Z",
+      "event_id": "6fd275fee7cbf5509870e05b57267375",
+      "home": "Charlotte Hornets",
+      "last_update": "2026-12-19T17:10:35Z",
+      "over": -110,
+      "spread": 5.5,
+      "total": 212.5,
+      "under": -110
+    },
+    "bulls@mavericks": {
+      "away": "Chicago Bulls",
+      "commence": "2026-12-20T01:10:00Z",
+      "event_id": "eda6e3b9d9b1bbf5672382761b9196bf",
+      "home": "Dallas Mavericks",
+      "last_update": "2026-12-19T17:10:35Z",
+      "over": -106,
+      "spread": 5.5,
+      "total": 227.5,
+      "under": -114
+    },
+    "lakers@nuggets": {
+      "away": "Los Angeles Lakers",
+      "commence": "2026-12-20T02:10:00Z",
+      "event_id": "8da3d43eeaf0f9bfd42607bad6dd5899",
+      "home": "Denver Nuggets",
+      "last_update": "2026-12-19T17:10:35Z",
+      "over": -110,
+      "spread": 5.5,
+      "total": 233.5,
+      "under": -110
+    },
+    "magic@hawks": {
+      "away": "Orlando Magic",
+      "commence": "2026-12-20T00:10:00Z",
+      "event_id": "eb144fd68b70fe42e639abfb73c195cd",
+      "home": "Atlanta Hawks",
+      "last_update": "2026-12-19T17:10:35Z",
+      "over": -108,
+      "spread": 4.5,
+      "total": 216.5,
+      "under": -112
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "blazers@hornets": 212.5,
+    "bulls@mavericks": 227.5,
+    "lakers@nuggets": 233.5,
+    "magic@hawks": 216.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "blazers@hornets": {
+      "away": "Portland Trail Blazers",
+      "event_id": "6fd275fee7cbf5509870e05b57267375",
+      "home": "Charlotte Hornets",
+      "key": "blazers@hornets",
+      "spread": 5.5,
+      "total": 212.5
+    },
+    "bulls@mavericks": {
+      "away": "Chicago Bulls",
+      "event_id": "eda6e3b9d9b1bbf5672382761b9196bf",
+      "home": "Dallas Mavericks",
+      "key": "bulls@mavericks",
+      "spread": 5.5,
+      "total": 227.5
+    },
+    "lakers@nuggets": {
+      "away": "Los Angeles Lakers",
+      "event_id": "8da3d43eeaf0f9bfd42607bad6dd5899",
+      "home": "Denver Nuggets",
+      "key": "lakers@nuggets",
+      "spread": 5.5,
+      "total": 233.5
+    },
+    "magic@hawks": {
+      "away": "Orlando Magic",
+      "event_id": "eb144fd68b70fe42e639abfb73c195cd",
+      "home": "Atlanta Hawks",
+      "key": "magic@hawks",
+      "spread": 4.5,
+      "total": 216.5
+    }
+  },
   "slate": "2026-12-19",
-  "slate_posted": false
+  "slate_posted": true
 }
