@@ -49,6 +49,7 @@
       "away_nick": "Clippers",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -64,7 +65,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 500.0,
+      "last_clock": 432.0,
       "last_eval_ts": 1797648652.2711632,
       "last_period": 4,
       "posted": true,
@@ -331,7 +332,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 282.0,
+      "last_clock": 263.0,
       "last_eval_ts": 1797648463.6994302,
       "last_period": 4
     },
@@ -366,6 +367,7 @@
     "21718305": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -411,7 +413,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 451.0,
+      "last_clock": 433.0,
       "last_eval_ts": 1797648842.4251761,
       "last_period": 4
     },
