@@ -320,11 +320,32 @@
       "last_period": 4
     },
     "21718304": {
+      "away": "Los Angeles Lakers",
+      "away_nick": "Lakers",
       "checkpoints": [
         "q3_2:00"
       ],
+      "decisions": [
+        {
+          "at": "2026-12-18T21:54:01.758336-05:00",
+          "edge": 7.8,
+          "line": 250.5,
+          "model": "possession_estimate",
+          "proj": 258.3,
+          "verdict": "OVER"
+        }
+      ],
+      "evals": 1,
+      "home": "Minnesota Timberwolves",
+      "home_nick": "Timberwolves",
       "last_clock": 122.0,
-      "last_period": 3
+      "last_eval_ts": 1797648841.7580936,
+      "last_period": 3,
+      "posted": true,
+      "posted_line": 250.5,
+      "posted_price": -102,
+      "posted_side": "OVER",
+      "posted_tier": "play"
     },
     "21718305": {
       "checkpoints": [
@@ -362,11 +383,19 @@
           "model": "pace_fallback",
           "proj": 229.7,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-18T21:54:02.425427-05:00",
+          "edge": -1.6,
+          "line": 230.5,
+          "model": "possession_estimate",
+          "proj": 228.9,
+          "verdict": "PASS / NO PLAY"
         }
       ],
-      "evals": 1,
+      "evals": 2,
       "last_clock": 720.0,
-      "last_eval_ts": 1797648400.7738893,
+      "last_eval_ts": 1797648842.4251761,
       "last_period": 4
     },
     "21718306": {
