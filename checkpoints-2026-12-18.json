@@ -378,6 +378,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-18T21:10:43.727534-05:00",
+      "away": "Oklahoma City Thunder",
+      "away_score": 107,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 161.0,
+      "expected_ot_points": 0.13,
+      "final_total": null,
+      "game_id": "21718294",
+      "hi_80": 240.85,
+      "home": "Charlotte Hornets",
+      "home_score": 116,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-19T02:07:10Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 233.5,
+      "line_under": -120,
+      "lo_80": 230.96,
+      "missing_inputs": [
+        "recent_window_efficiency",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7334,
+      "p_push": 0.0,
+      "p_under": 0.2666,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 235.91,
+      "proj_regulation": 235.77,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-18"
