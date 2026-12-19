@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 11,
+    "live": 12,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 183,
-  "credits_used_month": 317,
+  "credits_remaining": 182,
+  "credits_used_month": 318,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -45,7 +45,7 @@
       "posted_tier": "play"
     },
     "21718295": {
-      "last_clock": 386.0,
+      "last_clock": 351.0,
       "last_period": 3
     },
     "21718296": {
@@ -148,7 +148,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 525.0,
+      "last_clock": 446.0,
       "last_eval_ts": 1797647199.2417994,
       "last_period": 4
     },
@@ -183,7 +183,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 637.0,
+      "last_clock": 592.0,
       "last_eval_ts": 1797647513.675599,
       "last_period": 4
     },
@@ -230,31 +230,43 @@
         }
       ],
       "evals": 2,
-      "last_clock": 166.0,
+      "last_clock": 91.0,
       "last_eval_ts": 1797646051.8835702,
       "last_period": 4
     },
     "21718302": {
-      "last_clock": 517.0,
+      "last_clock": 464.0,
       "last_period": 3
     },
     "21718303": {
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 190.0,
+      "decisions": [
+        {
+          "at": "2026-12-18T21:40:22.410840-05:00",
+          "edge": 0.9,
+          "line": 216.5,
+          "model": "possession_estimate",
+          "proj": 217.4,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
+      "last_clock": 161.0,
+      "last_eval_ts": 1797648022.4105146,
       "last_period": 3
     },
     "21718304": {
-      "last_clock": 478.0,
+      "last_clock": 388.0,
       "last_period": 3
     },
     "21718305": {
-      "last_clock": 418.0,
+      "last_clock": 310.0,
       "last_period": 3
     },
     "21718306": {
-      "last_clock": 463.0,
+      "last_clock": 372.0,
       "last_period": 3
     }
   },
@@ -265,7 +277,7 @@
       "commence": "2026-12-20T01:10:00Z",
       "event_id": "eda6e3b9d9b1bbf5672382761b9196bf",
       "home": "Dallas Mavericks",
-      "last_update": "2026-12-19T02:35:41Z",
+      "last_update": "2026-12-19T02:40:20Z",
       "over": -114,
       "total": 227.5,
       "under": -106
@@ -275,50 +287,50 @@
       "commence": "2026-12-19T01:12:00Z",
       "event_id": "29e4766ce10a58ce47c86c23243d6916",
       "home": "San Antonio Spurs",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -118,
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -136,
       "total": 206.5,
-      "under": -112
+      "under": 102
     },
     "cavaliers@pistons": {
       "away": "Cleveland Cavaliers",
       "commence": "2026-12-19T00:40:00Z",
       "event_id": "99a611bb567a29c81d1817f281674209",
       "home": "Detroit Pistons",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -104,
-      "total": 223.5,
-      "under": -128
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -110,
+      "total": 221.5,
+      "under": -120
     },
     "clippers@heat": {
       "away": "Los Angeles Clippers",
       "commence": "2026-12-19T01:12:00Z",
       "event_id": "337a082604acb078e9485c194fca3c0f",
       "home": "Miami Heat",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -136,
-      "total": 226.5,
-      "under": 102
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": 104,
+      "total": 229.5,
+      "under": -138
     },
     "jazz@celtics": {
       "away": "Utah Jazz",
       "commence": "2026-12-19T00:40:00Z",
       "event_id": "f8d1f260b9ff6b176b16106428da0105",
       "home": "Boston Celtics",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -120,
-      "total": 272.5,
-      "under": -110
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -106,
+      "total": 270.5,
+      "under": -125
     },
     "kings@pelicans": {
       "away": "Sacramento Kings",
       "commence": "2026-12-19T01:11:00Z",
       "event_id": "ec59d150632cfc9bad431464a3499e16",
       "home": "New Orleans Pelicans",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -106,
-      "total": 231.5,
-      "under": -125
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -112,
+      "total": 228.5,
+      "under": -118
     },
     "knicks@wizards": {
       "away": "New York Knicks",
@@ -335,17 +347,17 @@
       "commence": "2026-12-19T01:11:00Z",
       "event_id": "23950bc108c9b904ab75e600724a82b9",
       "home": "Minnesota Timberwolves",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": 108,
-      "total": 247.5,
-      "under": -144
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -118,
+      "total": 250.5,
+      "under": -112
     },
     "magic@hawks": {
       "away": "Orlando Magic",
       "commence": "2026-12-20T00:10:00Z",
       "event_id": "eb144fd68b70fe42e639abfb73c195cd",
       "home": "Atlanta Hawks",
-      "last_update": "2026-12-19T02:35:41Z",
+      "last_update": "2026-12-19T02:40:20Z",
       "over": -112,
       "total": 218.5,
       "under": -108
@@ -355,30 +367,30 @@
       "commence": "2026-12-19T00:41:00Z",
       "event_id": "43cc55052c7a57745a18e19876ab6a5c",
       "home": "Brooklyn Nets",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -104,
-      "total": 195.5,
-      "under": -128
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -114,
+      "total": 190.5,
+      "under": -118
     },
     "rockets@grizzlies": {
       "away": "Houston Rockets",
       "commence": "2026-12-19T01:11:00Z",
       "event_id": "289f751f39fdc169b7f561f73c13c116",
       "home": "Memphis Grizzlies",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -144,
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -112,
       "total": 229.5,
-      "under": 108
+      "under": -118
     },
     "suns@bucks": {
       "away": "Phoenix Suns",
       "commence": "2026-12-19T01:10:00Z",
       "event_id": "d635602acc416b9ef25bd0c0fa032440",
       "home": "Milwaukee Bucks",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -106,
-      "total": 218.5,
-      "under": -125
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -102,
+      "total": 216.5,
+      "under": -130
     },
     "thunder@hornets": {
       "away": "Oklahoma City Thunder",
@@ -395,13 +407,13 @@
       "commence": "2026-12-19T00:13:00Z",
       "event_id": "3cecb31c2f804bcfeccaa6922b5fee91",
       "home": "Toronto Raptors",
-      "last_update": "2026-12-19T02:35:41Z",
-      "over": -102,
+      "last_update": "2026-12-19T02:40:20Z",
+      "over": -112,
       "total": 228.5,
-      "under": -130
+      "under": -118
     }
   },
-  "odds_calls": 14,
+  "odds_calls": 15,
   "pregame": {
     "bulls@spurs": 223.5,
     "cavaliers@pistons": 222.5,
