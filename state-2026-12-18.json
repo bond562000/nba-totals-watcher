@@ -64,7 +64,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 526.0,
+      "last_clock": 500.0,
       "last_eval_ts": 1797648652.2711632,
       "last_period": 4,
       "posted": true,
@@ -293,7 +293,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 411.0,
+      "last_clock": 402.0,
       "last_eval_ts": 1797649469.1346128,
       "last_period": 4
     },
@@ -331,7 +331,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 336.0,
+      "last_clock": 282.0,
       "last_eval_ts": 1797648463.6994302,
       "last_period": 4
     },
@@ -354,7 +354,7 @@
       "evals": 1,
       "home": "Minnesota Timberwolves",
       "home_nick": "Timberwolves",
-      "last_clock": 679.0,
+      "last_clock": 671.0,
       "last_eval_ts": 1797648841.7580936,
       "last_period": 4,
       "posted": true,
@@ -411,7 +411,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 492.0,
+      "last_clock": 451.0,
       "last_eval_ts": 1797648842.4251761,
       "last_period": 4
     },
@@ -445,7 +445,7 @@
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=5 MAE=8.0 cover=80% hit=80% pushes=0; q4_2:00 n=5 MAE=2.9 cover=60% hit=60% pushes=0; q4_5:00 n=5 MAE=4.1 cover=100% hit=60% pushes=0; q4_6:30 n=5 MAE=4.6 cover=80% hit=60% pushes=0; q4_8:00 n=5 MAE=5.1 cover=80% hit=20% pushes=0",
+  "grade_sig": "q3_2:00 n=6 MAE=8.4 cover=83% hit=67% pushes=0; q4_2:00 n=6 MAE=2.6 cover=67% hit=67% pushes=0; q4_5:00 n=6 MAE=5.4 cover=83% hit=50% pushes=0; q4_6:30 n=6 MAE=6.1 cover=67% hit=50% pushes=0; q4_8:00 n=6 MAE=5.8 cover=67% hit=17% pushes=0",
   "last_lines": {
     "bulls@mavericks": {
       "away": "Chicago Bulls",
