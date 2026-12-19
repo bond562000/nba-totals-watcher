@@ -63,7 +63,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 601.0,
+      "last_clock": 565.0,
       "last_eval_ts": 1797648652.2711632,
       "last_period": 4,
       "posted": true,
@@ -269,7 +269,8 @@
     },
     "21718302": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -282,7 +283,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 582.0,
+      "last_clock": 527.0,
       "last_eval_ts": 1797648778.7160356,
       "last_period": 4
     },
