@@ -419,6 +419,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-18T21:12:49.618188-05:00",
+      "away": "Orlando Magic",
+      "away_score": 73,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 170.0,
+      "expected_ot_points": 0.59,
+      "final_total": null,
+      "game_id": "21718299",
+      "hi_80": 220.48,
+      "home": "Brooklyn Nets",
+      "home_score": 70,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-19T02:07:10Z",
+      "line_over": 110,
+      "line_status": "reused",
+      "line_total": 208.5,
+      "line_under": -146,
+      "lo_80": 196.71,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5041,
+      "p_push": 0.0,
+      "p_under": 0.4959,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 208.59,
+      "proj_regulation": 208.0,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-18"
