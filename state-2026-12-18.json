@@ -35,7 +35,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 133.0,
+      "last_clock": 73.0,
       "last_eval_ts": 1797644597.209478,
       "last_period": 4,
       "posted": true,
@@ -51,6 +51,7 @@
     "21718296": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -74,23 +75,23 @@
         }
       ],
       "evals": 2,
-      "last_clock": 261.0,
+      "last_clock": 153.0,
       "last_eval_ts": 1797645735.7355068,
       "last_period": 4
     },
     "21718297": {
-      "last_clock": 351.0,
+      "last_clock": 284.0,
       "last_period": 3
     },
     "21718299": {
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 170.0,
+      "last_clock": 164.0,
       "last_period": 3
     },
     "21718300": {
-      "last_clock": 349.0,
+      "last_clock": 271.0,
       "last_period": 3
     },
     "21718301": {
@@ -132,7 +133,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 590.0,
+      "last_clock": 554.0,
       "last_eval_ts": 1797646051.8835702,
       "last_period": 4
     },
@@ -153,7 +154,7 @@
       "last_period": 2
     },
     "21718306": {
-      "last_clock": 66.0,
+      "last_clock": null,
       "last_period": 2
     }
   },
