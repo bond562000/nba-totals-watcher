@@ -1125,6 +1125,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-18T21:45:37.630631-05:00",
+      "away": "Utah Jazz",
+      "away_score": 118,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 178.0,
+      "expected_ot_points": 0.0,
+      "final_total": null,
+      "game_id": "21718297",
+      "hi_80": 278.66,
+      "home": "Boston Celtics",
+      "home_score": 139,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-19T02:40:20Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 270.5,
+      "line_under": -125,
+      "lo_80": 267.58,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7279,
+      "p_push": 0.0,
+      "p_under": 0.2721,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 273.12,
+      "proj_regulation": 273.12,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-18"
