@@ -35,7 +35,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 66.0,
+      "last_clock": null,
       "last_eval_ts": 1797644597.209478,
       "last_period": 4,
       "posted": true,
@@ -75,7 +75,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 84.0,
+      "last_clock": null,
       "last_eval_ts": 1797645735.7355068,
       "last_period": 4
     },
@@ -83,7 +83,7 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 183.0,
+      "last_clock": 128.0,
       "last_period": 3
     },
     "21718299": {
@@ -101,7 +101,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 75.0,
+      "last_clock": null,
       "last_eval_ts": 1797646688.0630987,
       "last_period": 3
     },
@@ -152,7 +152,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 500.0,
+      "last_clock": 469.0,
       "last_eval_ts": 1797646051.8835702,
       "last_period": 4
     },
@@ -161,7 +161,7 @@
       "last_period": 2
     },
     "21718303": {
-      "last_clock": 717.0,
+      "last_clock": 562.0,
       "last_period": 3
     },
     "21718304": {
@@ -177,6 +177,7 @@
       "last_period": 2
     }
   },
+  "grade_sig": "q3_2:00 n=1 MAE=5.3 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=5.9 cover=0% hit=0% pushes=0; q4_5:00 n=1 MAE=6.6 cover=100% hit=0% pushes=0; q4_6:30 n=1 MAE=8.5 cover=0% hit=0% pushes=0; q4_8:00 n=1 MAE=7.0 cover=100% hit=0% pushes=0",
   "last_lines": {
     "bulls@mavericks": {
       "away": "Chicago Bulls",
