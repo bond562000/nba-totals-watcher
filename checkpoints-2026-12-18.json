@@ -765,6 +765,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-18T21:35:02.519068-05:00",
+      "away": "Golden State Warriors",
+      "away_score": 104,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 166.0,
+      "expected_ot_points": 0.7,
+      "final_total": null,
+      "game_id": "21718301",
+      "hi_80": 231.86,
+      "home": "Toronto Raptors",
+      "home_score": 109,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-19T02:31:31Z",
+      "line_over": 102,
+      "line_status": "reused",
+      "line_total": 231.5,
+      "line_under": -136,
+      "lo_80": 221.52,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1167,
+      "p_push": 0.0,
+      "p_under": 0.8833,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 226.69,
+      "proj_regulation": 225.99,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-18"

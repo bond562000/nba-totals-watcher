@@ -45,7 +45,7 @@
       "posted_tier": "play"
     },
     "21718295": {
-      "last_clock": 451.0,
+      "last_clock": 402.0,
       "last_period": 3
     },
     "21718296": {
@@ -95,7 +95,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 522.0,
+      "last_clock": 484.0,
       "last_eval_ts": 1797647002.0448594,
       "last_period": 4
     },
@@ -173,13 +173,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 678.0,
+      "last_clock": 658.0,
       "last_eval_ts": 1797647513.675599,
       "last_period": 4
     },
     "21718301": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -219,7 +220,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 221.0,
+      "last_clock": 166.0,
       "last_eval_ts": 1797646051.8835702,
       "last_period": 4
     },
@@ -232,7 +233,7 @@
       "last_period": 3
     },
     "21718304": {
-      "last_clock": 618.0,
+      "last_clock": 572.0,
       "last_period": 3
     },
     "21718305": {
@@ -240,7 +241,7 @@
       "last_period": 3
     },
     "21718306": {
-      "last_clock": 570.0,
+      "last_clock": 506.0,
       "last_period": 3
     }
   },
