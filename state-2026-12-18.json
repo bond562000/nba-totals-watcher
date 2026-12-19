@@ -67,7 +67,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 175.0,
+      "last_clock": 151.0,
       "last_eval_ts": 1797648652.2711632,
       "last_period": 4,
       "posted": true,
@@ -298,7 +298,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 160.0,
+      "last_clock": null,
       "last_eval_ts": 1797649469.1346128,
       "last_period": 4
     },
@@ -346,6 +346,7 @@
       "away_nick": "Lakers",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -362,7 +363,7 @@
       "evals": 1,
       "home": "Minnesota Timberwolves",
       "home_nick": "Timberwolves",
-      "last_clock": 395.0,
+      "last_clock": 284.0,
       "last_eval_ts": 1797648841.7580936,
       "last_period": 4,
       "posted": true,
@@ -374,6 +375,7 @@
     "21718305": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -421,7 +423,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 198.0,
+      "last_clock": 179.0,
       "last_eval_ts": 1797648842.4251761,
       "last_period": 4
     },
@@ -452,7 +454,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 79.0,
+      "last_clock": null,
       "last_eval_ts": 1797649093.3957188,
       "last_period": 4
     }
