@@ -1829,6 +1829,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-18T22:06:33.386430-05:00",
+      "away": "Houston Rockets",
+      "away_score": 116,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 411.0,
+      "expected_ot_points": 0.0,
+      "final_total": null,
+      "game_id": "21718302",
+      "hi_80": 246.68,
+      "home": "Memphis Grizzlies",
+      "home_score": 89,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-19T03:04:22Z",
+      "line_over": -130,
+      "line_status": "reused",
+      "line_total": 237.5,
+      "line_under": -102,
+      "lo_80": 230.22,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5588,
+      "p_push": 0.0,
+      "p_under": 0.4412,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 238.45,
+      "proj_regulation": 238.45,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-18"
