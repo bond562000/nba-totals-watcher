@@ -16,7 +16,8 @@
       "away": "Oklahoma City Thunder",
       "away_nick": "Thunder",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -31,7 +32,7 @@
       "evals": 1,
       "home": "Charlotte Hornets",
       "home_nick": "Hornets",
-      "last_clock": 720.0,
+      "last_clock": 522.0,
       "last_eval_ts": 1797644597.209478,
       "last_period": 4,
       "posted": true,
@@ -41,7 +42,7 @@
       "posted_tier": "play"
     },
     "21718295": {
-      "last_clock": 532.0,
+      "last_clock": 395.0,
       "last_period": 2
     },
     "21718296": {
@@ -59,44 +60,44 @@
         }
       ],
       "evals": 1,
-      "last_clock": 160.0,
+      "last_clock": 720.0,
       "last_eval_ts": 1797644976.7845306,
-      "last_period": 3
+      "last_period": 4
     },
     "21718297": {
       "last_clock": null,
       "last_period": 2
     },
     "21718299": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 667.0,
+      "last_period": 3
     },
     "21718300": {
       "last_clock": null,
       "last_period": 2
     },
     "21718301": {
-      "last_clock": 364.0,
+      "last_clock": 232.0,
       "last_period": 3
     },
     "21718302": {
-      "last_clock": 630.0,
+      "last_clock": 566.0,
       "last_period": 2
     },
     "21718303": {
-      "last_clock": 396.0,
+      "last_clock": 246.0,
       "last_period": 2
     },
     "21718304": {
-      "last_clock": 627.0,
+      "last_clock": 435.0,
       "last_period": 2
     },
     "21718305": {
-      "last_clock": 516.0,
+      "last_clock": 351.0,
       "last_period": 2
     },
     "21718306": {
-      "last_clock": 595.0,
+      "last_clock": 510.0,
       "last_period": 2
     }
   },
