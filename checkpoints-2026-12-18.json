@@ -1085,6 +1085,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-18T21:44:35.614041-05:00",
+      "away": "Cleveland Cavaliers",
+      "away_score": 89,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 422.0,
+      "expected_ot_points": 0.13,
+      "final_total": null,
+      "game_id": "21718300",
+      "hi_80": 231.96,
+      "home": "Detroit Pistons",
+      "home_score": 102,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-19T02:40:20Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 221.5,
+      "line_under": -120,
+      "lo_80": 215.61,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6397,
+      "p_push": 0.0,
+      "p_under": 0.3603,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 223.78,
+      "proj_regulation": 223.65,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-18"
