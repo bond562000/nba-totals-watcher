@@ -10,7 +10,59 @@
     "backoff_until": 0,
     "fails": 0
   },
-  "games": {},
+  "games": {
+    "21718294": {
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 147.0,
+      "last_period": 3
+    },
+    "21718295": {
+      "last_clock": 704.0,
+      "last_period": 2
+    },
+    "21718296": {
+      "last_clock": 321.0,
+      "last_period": 3
+    },
+    "21718297": {
+      "last_clock": null,
+      "last_period": 2
+    },
+    "21718299": {
+      "last_clock": null,
+      "last_period": 2
+    },
+    "21718300": {
+      "last_clock": 66.0,
+      "last_period": 2
+    },
+    "21718301": {
+      "last_clock": 580.0,
+      "last_period": 3
+    },
+    "21718302": {
+      "last_clock": null,
+      "last_period": 1
+    },
+    "21718303": {
+      "last_clock": 557.0,
+      "last_period": 2
+    },
+    "21718304": {
+      "last_clock": null,
+      "last_period": 1
+    },
+    "21718305": {
+      "last_clock": 706.0,
+      "last_period": 2
+    },
+    "21718306": {
+      "last_clock": null,
+      "last_period": 1
+    }
+  },
   "last_lines": {
     "bulls@spurs": {
       "away": "Chicago Bulls",
