@@ -63,9 +63,9 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1797648652.2711632,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 227.5,
       "posted_price": -104,
@@ -177,13 +177,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 138.0,
+      "last_clock": 89.0,
       "last_eval_ts": 1797647199.2417994,
       "last_period": 4
     },
     "21718300": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -215,7 +216,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 191.0,
+      "last_clock": 119.0,
       "last_eval_ts": 1797647513.675599,
       "last_period": 4
     },
