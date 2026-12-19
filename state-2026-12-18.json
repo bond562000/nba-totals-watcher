@@ -364,7 +364,7 @@
       "evals": 1,
       "home": "Minnesota Timberwolves",
       "home_nick": "Timberwolves",
-      "last_clock": 125.0,
+      "last_clock": null,
       "last_eval_ts": 1797648841.7580936,
       "last_period": 4,
       "posted": true,
@@ -460,7 +460,7 @@
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=8 MAE=7.9 cover=88% hit=75% pushes=0; q4_2:00 n=8 MAE=4.4 cover=62% hit=50% pushes=0; q4_5:00 n=8 MAE=5.6 cover=75% hit=62% pushes=0; q4_6:30 n=8 MAE=6.5 cover=62% hit=38% pushes=0; q4_8:00 n=8 MAE=6.4 cover=62% hit=38% pushes=0",
+  "grade_sig": "q3_2:00 n=10 MAE=7.8 cover=90% hit=70% pushes=0; q4_2:00 n=10 MAE=4.2 cover=60% hit=50% pushes=0; q4_5:00 n=10 MAE=4.8 cover=80% hit=60% pushes=0; q4_6:30 n=10 MAE=5.9 cover=70% hit=30% pushes=0; q4_8:00 n=10 MAE=6.4 cover=70% hit=30% pushes=0",
   "last_lines": {
     "bulls@mavericks": {
       "away": "Chicago Bulls",
