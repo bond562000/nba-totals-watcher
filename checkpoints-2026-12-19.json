@@ -798,6 +798,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-19T23:25:43.982200-05:00",
+      "away": "Los Angeles Lakers",
+      "away_score": 103,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 186.0,
+      "expected_ot_points": 1.36,
+      "final_total": null,
+      "game_id": "21718310",
+      "hi_80": 227.31,
+      "home": "Denver Nuggets",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-20T04:09:20Z",
+      "line_over": -120,
+      "line_status": "reused",
+      "line_total": 224.5,
+      "line_under": -110,
+      "lo_80": 216.27,
+      "missing_inputs": [
+        "recent_window_efficiency",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2645,
+      "p_push": 0.0,
+      "p_under": 0.7355,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 221.79,
+      "proj_regulation": 220.43,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-19"
