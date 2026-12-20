@@ -24,15 +24,23 @@
           "model": "possession_estimate",
           "proj": 218.6,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-19T19:52:41.167182-05:00",
+          "edge": 1.8,
+          "line": 218.5,
+          "model": "pace_fallback",
+          "proj": 220.3,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
-      "last_clock": 131.0,
+      "last_clock": null,
       "last_eval_ts": 1797727595.67476,
       "last_period": 3
     },
     "21718308": {
-      "last_clock": 554.0,
+      "last_clock": 454.0,
       "last_period": 2
     }
   },
