@@ -203,6 +203,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-20T17:21:15.039239-05:00",
+      "away": "Washington Wizards",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 146.0,
+      "expected_ot_points": 1.14,
+      "final_total": null,
+      "game_id": "21718311",
+      "hi_80": 211.67,
+      "home": "Brooklyn Nets",
+      "home_score": 99,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-20T22:19:51Z",
+      "line_over": 100,
+      "line_status": "reused",
+      "line_total": 207.5,
+      "line_under": -132,
+      "lo_80": 201.98,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4289,
+      "p_push": 0.0,
+      "p_under": 0.5711,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 206.82,
+      "proj_regulation": 205.68,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"
