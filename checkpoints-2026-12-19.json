@@ -41,6 +41,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-19T19:57:45.915693-05:00",
+      "away": "Portland Trail Blazers",
+      "away_score": 85,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 534.0,
+      "expected_ot_points": 0.74,
+      "final_total": null,
+      "game_id": "21718307",
+      "hi_80": 222.52,
+      "home": "Charlotte Hornets",
+      "home_score": 88,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-20T00:53:22Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 216.5,
+      "line_under": -122,
+      "lo_80": 204.1,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3286,
+      "p_push": 0.0,
+      "p_under": 0.6714,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 213.31,
+      "proj_regulation": 212.57,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-19"
