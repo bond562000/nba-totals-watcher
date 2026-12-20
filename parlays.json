@@ -29678,7 +29678,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "27/27",
           "stat": "rebounds",
           "team": "Phoenix Suns",
@@ -30234,7 +30234,7 @@
           "probability": 0.9,
           "probability_label": "UNCALIBRATED",
           "recent": "9/10",
-          "result": null,
+          "result": "win",
           "season": "25/27",
           "stat": "points",
           "team": "Phoenix Suns",
@@ -30284,7 +30284,7 @@
           "probability": 0.6370007400000004,
           "probability_label": "UNCALIBRATED",
           "projection": 228.9,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         },
         {
