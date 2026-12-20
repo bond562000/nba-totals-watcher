@@ -5,6 +5,10 @@
   "credits_remaining": 156,
   "credits_used_month": 344,
   "early_board_posted": true,
+  "espn": {
+    "backoff_until": 0,
+    "fails": 0
+  },
   "games": {},
   "last_lines": {
     "jazz@cavaliers": {
