@@ -97,6 +97,16 @@
       "last_period": 4
     },
     "21718313": {
+      "decisions": [
+        {
+          "at": "2026-12-20T17:52:40.821503-05:00",
+          "edge": 1.0,
+          "line": 209.5,
+          "model": "pace_fallback",
+          "proj": 210.5,
+          "verdict": "PASS / FALLBACK MODEL"
+        }
+      ],
       "last_clock": null,
       "last_period": 3
     }
