@@ -10,7 +10,19 @@
     "backoff_until": 0,
     "fails": 0
   },
-  "games": {},
+  "games": {
+    "21718307": {
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 187.0,
+      "last_period": 3
+    },
+    "21718308": {
+      "last_clock": 655.0,
+      "last_period": 2
+    }
+  },
   "last_lines": {
     "blazers@hornets": {
       "away": "Portland Trail Blazers",
