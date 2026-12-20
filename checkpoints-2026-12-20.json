@@ -329,6 +329,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-20T18:03:52.502859-05:00",
+      "away": "Phoenix Suns",
+      "away_score": 93,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 408.0,
+      "expected_ot_points": 0.35,
+      "final_total": null,
+      "game_id": "21718313",
+      "hi_80": 215.44,
+      "home": "Memphis Grizzlies",
+      "home_score": 84,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-20T22:59:03Z",
+      "line_over": 112,
+      "line_status": "reused",
+      "line_total": 208.5,
+      "line_under": -148,
+      "lo_80": 199.19,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4259,
+      "p_push": 0.0,
+      "p_under": 0.5741,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 207.32,
+      "proj_regulation": 206.96,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"

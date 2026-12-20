@@ -100,6 +100,7 @@
       "away": "Phoenix Suns",
       "away_nick": "Suns",
       "checkpoints": [
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -131,7 +132,7 @@
       "evals": 2,
       "home": "Memphis Grizzlies",
       "home_nick": "Grizzlies",
-      "last_clock": 503.0,
+      "last_clock": 408.0,
       "last_eval_ts": 1797807587.4555273,
       "last_period": 4,
       "posted": true,
