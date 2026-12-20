@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 1,
+    "live": 2,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 165,
-  "credits_used_month": 335,
+  "credits_remaining": 164,
+  "credits_used_month": 336,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -32,12 +32,20 @@
           "model": "pace_fallback",
           "proj": 220.3,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-19T19:53:42.234905-05:00",
+          "edge": 2.0,
+          "line": 216.5,
+          "model": "possession_estimate",
+          "proj": 218.5,
+          "verdict": "PASS / NO PLAY"
         }
       ],
-      "evals": 1,
-      "last_clock": null,
-      "last_eval_ts": 1797727595.67476,
-      "last_period": 3
+      "evals": 2,
+      "last_clock": 720.0,
+      "last_eval_ts": 1797728022.2345586,
+      "last_period": 4
     },
     "21718308": {
       "last_clock": 454.0,
@@ -50,27 +58,27 @@
       "commence": "2026-12-19T23:10:00Z",
       "event_id": "6fd275fee7cbf5509870e05b57267375",
       "home": "Charlotte Hornets",
-      "last_update": "2026-12-20T00:46:22Z",
-      "over": -122,
-      "total": 218.5,
-      "under": -108
+      "last_update": "2026-12-20T00:53:22Z",
+      "over": -108,
+      "total": 216.5,
+      "under": -122
     },
     "bulls@mavericks": {
       "away": "Chicago Bulls",
       "commence": "2026-12-20T01:10:00Z",
       "event_id": "eda6e3b9d9b1bbf5672382761b9196bf",
       "home": "Dallas Mavericks",
-      "last_update": "2026-12-20T00:46:22Z",
-      "over": -105,
+      "last_update": "2026-12-20T00:53:22Z",
+      "over": -110,
       "total": 227.5,
-      "under": -115
+      "under": -110
     },
     "lakers@nuggets": {
       "away": "Los Angeles Lakers",
       "commence": "2026-12-20T02:10:00Z",
       "event_id": "8da3d43eeaf0f9bfd42607bad6dd5899",
       "home": "Denver Nuggets",
-      "last_update": "2026-12-20T00:46:22Z",
+      "last_update": "2026-12-20T00:53:22Z",
       "over": -110,
       "total": 232.5,
       "under": -110
@@ -80,13 +88,13 @@
       "commence": "2026-12-20T00:11:00Z",
       "event_id": "eb144fd68b70fe42e639abfb73c195cd",
       "home": "Atlanta Hawks",
-      "last_update": "2026-12-20T00:46:22Z",
-      "over": -112,
-      "total": 201.5,
-      "under": -118
+      "last_update": "2026-12-20T00:53:22Z",
+      "over": -108,
+      "total": 207.5,
+      "under": -122
     }
   },
-  "odds_calls": 4,
+  "odds_calls": 5,
   "pregame": {
     "blazers@hornets": 212.5,
     "bulls@mavericks": 227.5,
