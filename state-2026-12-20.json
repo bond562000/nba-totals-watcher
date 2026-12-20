@@ -10,6 +10,7 @@
     "backoff_until": 0,
     "fails": 0
   },
+  "final_board_posted": true,
   "games": {
     "21718311": {
       "last_clock": 599.0,
