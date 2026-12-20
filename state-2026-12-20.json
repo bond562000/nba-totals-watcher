@@ -92,11 +92,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 105.0,
+      "last_clock": null,
       "last_eval_ts": 1797805702.1815555,
       "last_period": 4
     },
     "21718313": {
+      "checkpoints": [
+        "q4_8:00"
+      ],
       "decisions": [
         {
           "at": "2026-12-20T17:52:40.821503-05:00",
@@ -116,7 +119,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 720.0,
+      "last_clock": 503.0,
       "last_eval_ts": 1797807222.0213013,
       "last_period": 4
     }
