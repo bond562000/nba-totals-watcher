@@ -846,6 +846,19 @@
       "slate": "2026-12-20",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Detroit Pistons",
+      "away_nick": "Pistons",
+      "game_id": "21718318",
+      "home": "Boston Celtics",
+      "home_nick": "Celtics",
+      "line": 238.5,
+      "posted_at": "2026-12-20T21:49:07.297628-05:00",
+      "side": "OVER",
+      "slate": "2026-12-20",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
