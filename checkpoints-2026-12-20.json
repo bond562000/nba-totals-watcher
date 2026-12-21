@@ -539,6 +539,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-20T20:01:27.497867-05:00",
+      "away": "Sacramento Kings",
+      "away_score": 88,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 528.0,
+      "expected_ot_points": 0.08,
+      "final_total": null,
+      "game_id": "21718315",
+      "hi_80": 244.52,
+      "home": "Miami Heat",
+      "home_score": 104,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-21T00:54:06Z",
+      "line_over": -120,
+      "line_status": "reused",
+      "line_total": 233.5,
+      "line_under": -110,
+      "lo_80": 225.63,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5846,
+      "p_push": 0.0,
+      "p_under": 0.4154,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 235.08,
+      "proj_regulation": 235.0,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"
