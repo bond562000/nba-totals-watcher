@@ -1035,6 +1035,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-20T21:08:14.283482-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 88,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 523.0,
+      "expected_ot_points": 0.13,
+      "final_total": null,
+      "game_id": "21718317",
+      "hi_80": 209.25,
+      "home": "New Orleans Pelicans",
+      "home_score": 74,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-21T01:55:48Z",
+      "line_over": -132,
+      "line_status": "reused",
+      "line_total": 207.5,
+      "line_under": 100,
+      "lo_80": 190.52,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1486,
+      "p_push": 0.0,
+      "p_under": 0.8514,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 199.88,
+      "proj_regulation": 199.75,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"
