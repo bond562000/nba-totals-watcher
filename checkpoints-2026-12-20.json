@@ -995,6 +995,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-20T21:07:12.971280-05:00",
+      "away": "Oklahoma City Thunder",
+      "away_score": 101,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 422.0,
+      "expected_ot_points": 0.44,
+      "final_total": null,
+      "game_id": "21718316",
+      "hi_80": 235.87,
+      "home": "Atlanta Hawks",
+      "home_score": 93,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-21T01:55:48Z",
+      "line_over": 102,
+      "line_status": "reused",
+      "line_total": 231.5,
+      "line_under": -136,
+      "lo_80": 219.42,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2739,
+      "p_push": 0.0,
+      "p_under": 0.7261,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 227.64,
+      "proj_regulation": 227.21,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"
