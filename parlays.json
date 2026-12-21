@@ -30300,7 +30300,7 @@
           "probability": 0.6194478800000002,
           "probability_label": "UNCALIBRATED",
           "projection": 227.0,
-          "result": null,
+          "result": "win",
           "side": "UNDER"
         },
         {
