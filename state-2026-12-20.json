@@ -232,7 +232,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 118.0,
+      "last_clock": null,
       "last_eval_ts": 1797818092.6908908,
       "last_period": 4
     },
@@ -275,7 +275,7 @@
       "evals": 2,
       "home": "New Orleans Pelicans",
       "home_nick": "Pelicans",
-      "last_clock": 164.0,
+      "last_clock": null,
       "last_eval_ts": 1797819079.0964942,
       "last_period": 4,
       "posted": true,
@@ -285,15 +285,15 @@
       "posted_tier": "play"
     },
     "21718318": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 638.0,
+      "last_period": 3
     },
     "21718319": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 530.0,
+      "last_period": 3
     }
   },
-  "grade_sig": "q3_2:00 n=4 MAE=6.4 cover=100% hit=50% pushes=0; q4_2:00 n=5 MAE=3.7 cover=60% hit=100% pushes=0; q4_5:00 n=4 MAE=6.4 cover=75% hit=75% pushes=0; q4_6:30 n=4 MAE=5.7 cover=75% hit=75% pushes=0; q4_8:00 n=4 MAE=4.5 cover=100% hit=75% pushes=0",
+  "grade_sig": "q3_2:00 n=5 MAE=5.7 cover=100% hit=60% pushes=0; q4_2:00 n=6 MAE=3.4 cover=67% hit=83% pushes=0; q4_5:00 n=5 MAE=5.7 cover=80% hit=80% pushes=0; q4_6:30 n=5 MAE=5.0 cover=80% hit=80% pushes=0; q4_8:00 n=5 MAE=4.2 cover=100% hit=80% pushes=0",
   "last_lines": {
     "76ers@hornets": {
       "away": "Philadelphia 76ers",
