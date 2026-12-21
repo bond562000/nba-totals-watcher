@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 7,
+    "live": 8,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 143,
-  "credits_used_month": 357,
+  "credits_remaining": 142,
+  "credits_used_month": 358,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -147,7 +147,19 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 167.0,
+      "decisions": [
+        {
+          "at": "2026-12-20T19:48:08.732629-05:00",
+          "edge": -0.7,
+          "line": 238.5,
+          "model": "possession_estimate",
+          "proj": 237.8,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
+      "last_clock": 121.0,
+      "last_eval_ts": 1797814088.7322733,
       "last_period": 3
     },
     "21718315": {
@@ -165,16 +177,16 @@
         }
       ],
       "evals": 1,
-      "last_clock": 126.0,
+      "last_clock": 81.0,
       "last_eval_ts": 1797814026.7196622,
       "last_period": 3
     },
     "21718316": {
-      "last_clock": 491.0,
+      "last_clock": 449.0,
       "last_period": 2
     },
     "21718317": {
-      "last_clock": 542.0,
+      "last_clock": 525.0,
       "last_period": 2
     }
   },
@@ -185,7 +197,7 @@
       "commence": "2026-12-22T00:10:00Z",
       "event_id": "dd9fa39a6ba8816678764ec93ef67b8b",
       "home": "Charlotte Hornets",
-      "last_update": "2026-12-21T00:47:05Z",
+      "last_update": "2026-12-21T00:47:57Z",
       "over": -108,
       "total": 211.5,
       "under": -112
@@ -195,27 +207,27 @@
       "commence": "2026-12-20T23:11:00Z",
       "event_id": "63710a92da97008a76f8505525594146",
       "home": "Cleveland Cavaliers",
-      "last_update": "2026-12-21T00:47:05Z",
-      "over": -125,
-      "total": 241.5,
-      "under": -106
+      "last_update": "2026-12-21T00:47:57Z",
+      "over": -112,
+      "total": 238.5,
+      "under": -118
     },
     "kings@heat": {
       "away": "Sacramento Kings",
       "commence": "2026-12-20T23:12:00Z",
       "event_id": "4d243c3c96b31d13fc381239e6cec042",
       "home": "Miami Heat",
-      "last_update": "2026-12-21T00:47:05Z",
-      "over": -106,
-      "total": 233.5,
-      "under": -125
+      "last_update": "2026-12-21T00:47:57Z",
+      "over": -136,
+      "total": 232.5,
+      "under": 102
     },
     "pacers@clippers": {
       "away": "Indiana Pacers",
       "commence": "2026-12-21T03:10:00Z",
       "event_id": "0f149fbe9cee55717a879f879613bbc2",
       "home": "Los Angeles Clippers",
-      "last_update": "2026-12-21T00:47:05Z",
+      "last_update": "2026-12-21T00:47:57Z",
       "over": -106,
       "total": 225.5,
       "under": -114
@@ -225,7 +237,7 @@
       "commence": "2026-12-21T01:10:00Z",
       "event_id": "e58faf763286daa4529f08c169a0f70a",
       "home": "Boston Celtics",
-      "last_update": "2026-12-21T00:47:05Z",
+      "last_update": "2026-12-21T00:47:57Z",
       "over": -112,
       "total": 214.5,
       "under": -108
@@ -245,10 +257,10 @@
       "commence": "2026-12-21T00:11:00Z",
       "event_id": "7368856be3f6d4491e4926d982f05ff8",
       "home": "New Orleans Pelicans",
-      "last_update": "2026-12-21T00:47:05Z",
-      "over": -106,
-      "total": 225.5,
-      "under": -125
+      "last_update": "2026-12-21T00:47:57Z",
+      "over": -114,
+      "total": 222.5,
+      "under": -118
     },
     "suns@grizzlies": {
       "away": "Phoenix Suns",
@@ -265,17 +277,17 @@
       "commence": "2026-12-21T00:10:00Z",
       "event_id": "f619028bc3348673fa24593a827e1b4f",
       "home": "Atlanta Hawks",
-      "last_update": "2026-12-21T00:47:05Z",
-      "over": 102,
-      "total": 224.5,
-      "under": -136
+      "last_update": "2026-12-21T00:47:57Z",
+      "over": -130,
+      "total": 219.5,
+      "under": -102
     },
     "warriors@bucks": {
       "away": "Golden State Warriors",
       "commence": "2026-12-21T01:10:00Z",
       "event_id": "b1721a91fff98ad0e9ea93c9efdff72e",
       "home": "Milwaukee Bucks",
-      "last_update": "2026-12-21T00:47:05Z",
+      "last_update": "2026-12-21T00:47:57Z",
       "over": -106,
       "total": 234.5,
       "under": -114
@@ -291,7 +303,7 @@
       "under": 114
     }
   },
-  "odds_calls": 10,
+  "odds_calls": 11,
   "pregame": {
     "jazz@cavaliers": 238.5,
     "kings@heat": 233.5,
