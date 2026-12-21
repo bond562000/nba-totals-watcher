@@ -380,7 +380,7 @@
       "evals": 1,
       "home": "LA Clippers",
       "home_nick": "Clippers",
-      "last_clock": 171.0,
+      "last_clock": null,
       "last_eval_ts": 1797828361.1847463,
       "last_period": 4,
       "posted": true,
@@ -390,7 +390,7 @@
       "posted_tier": "play"
     }
   },
-  "grade_sig": "q3_2:00 n=8 MAE=6.4 cover=88% hit=62% pushes=0; q4_2:00 n=9 MAE=3.4 cover=67% hit=78% pushes=0; q4_5:00 n=8 MAE=5.1 cover=75% hit=62% pushes=0; q4_6:30 n=8 MAE=4.6 cover=88% hit=62% pushes=0; q4_8:00 n=8 MAE=4.1 cover=100% hit=62% pushes=0",
+  "grade_sig": "q3_2:00 n=9 MAE=6.7 cover=89% hit=67% pushes=0; q4_2:00 n=10 MAE=3.5 cover=60% hit=80% pushes=0; q4_5:00 n=9 MAE=4.7 cover=78% hit=56% pushes=0; q4_6:30 n=9 MAE=4.5 cover=89% hit=56% pushes=0; q4_8:00 n=9 MAE=4.7 cover=89% hit=56% pushes=0",
   "last_lines": {
     "76ers@hornets": {
       "away": "Philadelphia 76ers",
