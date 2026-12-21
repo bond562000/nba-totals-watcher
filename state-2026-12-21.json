@@ -1,9 +1,10 @@
 {
   "credits_by_feature": {
-    "pregame": 2
+    "pregame": 2,
+    "props": 6
   },
-  "credits_remaining": 130,
-  "credits_used_month": 370,
+  "credits_remaining": 124,
+  "credits_used_month": 376,
   "early_board_posted": true,
   "games": {},
   "last_lines": {
@@ -118,7 +119,7 @@
       "under": -112
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 3,
   "pregame": {
     "76ers@hornets": 214.5,
     "blazers@nets": 219.5,
@@ -214,6 +215,889 @@
       "total": 222.5
     }
   },
+  "prop_events_done": [
+    "dd9fa39a6ba8816678764ec93ef67b8b",
+    "f8ea204f50d5bb3fef7bea4eed6acd37"
+  ],
+  "prop_quotes": {
+    "76ers@hornets": {
+      "brandon miller": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 108
+          }
+        ],
+        "points": [
+          {
+            "point": 19.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -120
+          }
+        ]
+      },
+      "coby white": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -128
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 112
+          }
+        ]
+      },
+      "dean wade": {
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -150
+          }
+        ]
+      },
+      "dominick barlow": {
+        "points": [
+          {
+            "point": 6.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 126
+          }
+        ]
+      },
+      "grant williams": {
+        "points": [
+          {
+            "point": 6.5,
+            "price": -106
+          }
+        ]
+      },
+      "grayson allen": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -170
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 110
+          }
+        ]
+      },
+      "jaylen brown": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -136
+          }
+        ],
+        "points": [
+          {
+            "point": 18.5,
+            "price": -120
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -156
+          }
+        ]
+      },
+      "lebron james": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 112
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": 128
+          }
+        ]
+      },
+      "moussa diabate": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 138
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 10.5,
+            "price": 106
+          }
+        ]
+      },
+      "naz reid": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 112
+          }
+        ],
+        "points": [
+          {
+            "point": 16.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": -104
+          }
+        ]
+      },
+      "tyrese maxey": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -113
+          }
+        ],
+        "points": [
+          {
+            "point": 25.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 116
+          }
+        ]
+      },
+      "vj edgecombe": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -128
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": 104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": 120
+          }
+        ]
+      }
+    },
+    "dd9fa39a6ba8816678764ec93ef67b8b": {
+      "brandon miller": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 108
+          }
+        ],
+        "points": [
+          {
+            "point": 19.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -120
+          }
+        ]
+      },
+      "coby white": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -128
+          }
+        ],
+        "points": [
+          {
+            "point": 20.5,
+            "price": -113
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 112
+          }
+        ]
+      },
+      "dean wade": {
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -150
+          }
+        ]
+      },
+      "dominick barlow": {
+        "points": [
+          {
+            "point": 6.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 126
+          }
+        ]
+      },
+      "grant williams": {
+        "points": [
+          {
+            "point": 6.5,
+            "price": -106
+          }
+        ]
+      },
+      "grayson allen": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -170
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 110
+          }
+        ]
+      },
+      "jaylen brown": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -136
+          }
+        ],
+        "points": [
+          {
+            "point": 18.5,
+            "price": -120
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": -156
+          }
+        ]
+      },
+      "lebron james": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": 112
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -108
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 6.5,
+            "price": 128
+          }
+        ]
+      },
+      "moussa diabate": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 138
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 10.5,
+            "price": 106
+          }
+        ]
+      },
+      "naz reid": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 112
+          }
+        ],
+        "points": [
+          {
+            "point": 16.5,
+            "price": -102
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 8.5,
+            "price": -104
+          }
+        ]
+      },
+      "tyrese maxey": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -113
+          }
+        ],
+        "points": [
+          {
+            "point": 25.5,
+            "price": 100
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 116
+          }
+        ]
+      },
+      "vj edgecombe": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -128
+          }
+        ],
+        "points": [
+          {
+            "point": 13.5,
+            "price": 104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": 120
+          }
+        ]
+      }
+    },
+    "f8ea204f50d5bb3fef7bea4eed6acd37": {
+      "donovan mitchell": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -106
+          }
+        ],
+        "points": [
+          {
+            "point": 24.5,
+            "price": -128
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 118
+          }
+        ]
+      },
+      "evan mobley": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -160
+          }
+        ],
+        "points": [
+          {
+            "point": 15.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -132
+          }
+        ]
+      },
+      "james harden": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -113
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 104
+          }
+        ]
+      },
+      "jarrett allen": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -111
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -130
+          }
+        ]
+      },
+      "jose alvarado": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -108
+          }
+        ]
+      },
+      "josh hart": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -122
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -115
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": 112
+          }
+        ]
+      },
+      "karl-anthony towns": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -136
+          }
+        ],
+        "points": [
+          {
+            "point": 23.5,
+            "price": -111
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ]
+      },
+      "meleek thomas": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -102
+          }
+        ]
+      },
+      "mikal bridges": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 110
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -111
+          }
+        ]
+      },
+      "og anunoby": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 112
+          }
+        ],
+        "points": [
+          {
+            "point": 19.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -108
+          }
+        ]
+      },
+      "peyton watson": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -111
+          }
+        ]
+      },
+      "sam merrill": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 150
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -142
+          }
+        ]
+      },
+      "tyler kolek": {
+        "assists": [
+          {
+            "point": 7.5,
+            "price": 102
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 132
+          }
+        ]
+      }
+    },
+    "knicks@cavaliers": {
+      "donovan mitchell": {
+        "assists": [
+          {
+            "point": 4.5,
+            "price": -106
+          }
+        ],
+        "points": [
+          {
+            "point": 24.5,
+            "price": -128
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 118
+          }
+        ]
+      },
+      "evan mobley": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": -160
+          }
+        ],
+        "points": [
+          {
+            "point": 15.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -132
+          }
+        ]
+      },
+      "james harden": {
+        "assists": [
+          {
+            "point": 6.5,
+            "price": -113
+          }
+        ],
+        "points": [
+          {
+            "point": 17.5,
+            "price": -125
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 4.5,
+            "price": 104
+          }
+        ]
+      },
+      "jarrett allen": {
+        "points": [
+          {
+            "point": 12.5,
+            "price": -111
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": -130
+          }
+        ]
+      },
+      "jose alvarado": {
+        "points": [
+          {
+            "point": 8.5,
+            "price": -108
+          }
+        ]
+      },
+      "josh hart": {
+        "assists": [
+          {
+            "point": 5.5,
+            "price": -122
+          }
+        ],
+        "points": [
+          {
+            "point": 10.5,
+            "price": -115
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 7.5,
+            "price": 112
+          }
+        ]
+      },
+      "karl-anthony towns": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": -136
+          }
+        ],
+        "points": [
+          {
+            "point": 23.5,
+            "price": -111
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 12.5,
+            "price": -125
+          }
+        ]
+      },
+      "meleek thomas": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -102
+          }
+        ]
+      },
+      "mikal bridges": {
+        "assists": [
+          {
+            "point": 3.5,
+            "price": 110
+          }
+        ],
+        "points": [
+          {
+            "point": 14.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -111
+          }
+        ]
+      },
+      "og anunoby": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 112
+          }
+        ],
+        "points": [
+          {
+            "point": 19.5,
+            "price": -130
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 5.5,
+            "price": -108
+          }
+        ]
+      },
+      "peyton watson": {
+        "points": [
+          {
+            "point": 9.5,
+            "price": -122
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": -111
+          }
+        ]
+      },
+      "sam merrill": {
+        "assists": [
+          {
+            "point": 2.5,
+            "price": 150
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -104
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 2.5,
+            "price": -142
+          }
+        ]
+      },
+      "tyler kolek": {
+        "assists": [
+          {
+            "point": 7.5,
+            "price": 102
+          }
+        ],
+        "points": [
+          {
+            "point": 9.5,
+            "price": -106
+          }
+        ],
+        "rebounds": [
+          {
+            "point": 3.5,
+            "price": 132
+          }
+        ]
+      }
+    }
+  },
+  "props_done": true,
   "slate": "2026-12-21",
   "slate_posted": true
 }
