@@ -208,6 +208,7 @@
     "21718316": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -231,7 +232,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 289.0,
+      "last_clock": 118.0,
       "last_eval_ts": 1797818092.6908908,
       "last_period": 4
     },
@@ -240,6 +241,7 @@
       "away_nick": "Spurs",
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -273,7 +275,7 @@
       "evals": 2,
       "home": "New Orleans Pelicans",
       "home_nick": "Pelicans",
-      "last_clock": 324.0,
+      "last_clock": 164.0,
       "last_eval_ts": 1797819079.0964942,
       "last_period": 4,
       "posted": true,
