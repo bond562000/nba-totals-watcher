@@ -1799,6 +1799,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-21T00:08:15.940169-05:00",
+      "away": "Indiana Pacers",
+      "away_score": 117,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 388.0,
+      "expected_ot_points": 0.43,
+      "final_total": null,
+      "game_id": "21718320",
+      "hi_80": 268.11,
+      "home": "LA Clippers",
+      "home_score": 109,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-21T04:46:00Z",
+      "line_over": -128,
+      "line_status": "reused",
+      "line_total": 256.5,
+      "line_under": -104,
+      "lo_80": 252.11,
+      "missing_inputs": [
+        "quarter_splits",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7183,
+      "p_push": 0.0,
+      "p_under": 0.2817,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 260.11,
+      "proj_regulation": 259.68,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"
