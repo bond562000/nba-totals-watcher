@@ -579,6 +579,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-20T20:04:31.668217-05:00",
+      "away": "Utah Jazz",
+      "away_score": 97,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 506.0,
+      "expected_ot_points": 0.76,
+      "final_total": null,
+      "game_id": "21718314",
+      "hi_80": 242.05,
+      "home": "Cleveland Cavaliers",
+      "home_score": 94,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-21T00:54:06Z",
+      "line_over": 104,
+      "line_status": "reused",
+      "line_total": 238.5,
+      "line_under": -138,
+      "lo_80": 223.5,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2144,
+      "p_push": 0.0,
+      "p_under": 0.7856,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 232.78,
+      "proj_regulation": 232.02,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-20"
