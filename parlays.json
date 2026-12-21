@@ -30316,7 +30316,7 @@
           "probability": 0.6079952000000003,
           "probability_label": "UNCALIBRATED",
           "projection": 220.4,
-          "result": null,
+          "result": "win",
           "side": "OVER"
         },
         {
@@ -30337,7 +30337,7 @@
         }
       ],
       "probability_label": "UNCALIBRATED",
-      "result": null,
+      "result": "loss",
       "same_game": false,
       "slate": "2026-12-20"
     }
