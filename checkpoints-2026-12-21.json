@@ -794,6 +794,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-21T21:38:53.518661-05:00",
+      "away": "Portland Trail Blazers",
+      "away_score": 79,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 520.0,
+      "expected_ot_points": 0.02,
+      "final_total": null,
+      "game_id": "21718325",
+      "hi_80": 227.08,
+      "home": "Brooklyn Nets",
+      "home_score": 99,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-22T02:33:25Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 223.5,
+      "line_under": -122,
+      "lo_80": 208.32,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2141,
+      "p_push": 0.0,
+      "p_under": 0.7859,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 217.7,
+      "proj_regulation": 217.68,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-21"
