@@ -578,6 +578,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-21T21:21:18.811395-05:00",
+      "away": "Philadelphia 76ers",
+      "away_score": 89,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 182.0,
+      "expected_ot_points": 0.25,
+      "final_total": null,
+      "game_id": "21718321",
+      "hi_80": 204.39,
+      "home": "Charlotte Hornets",
+      "home_score": 97,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-22T02:05:24Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 209.5,
+      "line_under": -122,
+      "lo_80": 193.81,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0059,
+      "p_push": 0.0,
+      "p_under": 0.9941,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 199.1,
+      "proj_regulation": 198.84,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-21"
