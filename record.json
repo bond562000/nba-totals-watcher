@@ -914,6 +914,19 @@
       "slate": "2026-12-21",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "Indiana Pacers",
+      "away_nick": "Pacers",
+      "game_id": "21718330",
+      "home": "Los Angeles Lakers",
+      "home_nick": "Lakers",
+      "line": 226.5,
+      "posted_at": "2026-12-21T23:47:49.130488-05:00",
+      "side": "UNDER",
+      "slate": "2026-12-21",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
