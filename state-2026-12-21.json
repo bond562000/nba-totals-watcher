@@ -153,9 +153,9 @@
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1797906389.8715672,
-      "last_period": 3
+      "last_period": 4
     },
     "21718326": {
       "checkpoints": [
@@ -188,24 +188,24 @@
         }
       ],
       "evals": 2,
-      "last_clock": 682.0,
+      "last_clock": 623.0,
       "last_eval_ts": 1797906576.987579,
       "last_period": 4
     },
     "21718327": {
-      "last_clock": 503.0,
+      "last_clock": 463.0,
       "last_period": 3
     },
     "21718328": {
-      "last_clock": 419.0,
+      "last_clock": 394.0,
       "last_period": 3
     },
     "21718329": {
-      "last_clock": 360.0,
+      "last_clock": 331.0,
       "last_period": 3
     }
   },
-  "grade_sig": "q3_2:00 n=2 MAE=8.8 cover=50% hit=100% pushes=0; q4_2:00 n=2 MAE=4.1 cover=50% hit=100% pushes=0; q4_5:00 n=2 MAE=8.3 cover=0% hit=50% pushes=0; q4_6:30 n=2 MAE=7.6 cover=50% hit=50% pushes=0; q4_8:00 n=2 MAE=10.6 cover=50% hit=50% pushes=0",
+  "grade_sig": "q3_2:00 n=3 MAE=11.2 cover=33% hit=67% pushes=0; q4_2:00 n=3 MAE=4.0 cover=67% hit=100% pushes=0; q4_5:00 n=3 MAE=5.6 cover=33% hit=67% pushes=0; q4_6:30 n=3 MAE=6.0 cover=67% hit=67% pushes=0; q4_8:00 n=3 MAE=7.9 cover=67% hit=67% pushes=0",
   "last_lines": {
     "76ers@hornets": {
       "away": "Philadelphia 76ers",
