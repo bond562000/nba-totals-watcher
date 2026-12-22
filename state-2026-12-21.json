@@ -239,7 +239,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 612.0,
+      "last_clock": 588.0,
       "last_eval_ts": 1797908252.762618,
       "last_period": 4
     },
@@ -279,7 +279,7 @@
       "evals": 2,
       "home": "New Orleans Pelicans",
       "home_nick": "Pelicans",
-      "last_clock": 476.0,
+      "last_clock": 459.0,
       "last_eval_ts": 1797908561.5363204,
       "last_period": 4,
       "posted": true,
@@ -294,6 +294,7 @@
       "buyout_posted": true,
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -309,7 +310,7 @@
       "evals": 1,
       "home": "San Antonio Spurs",
       "home_nick": "Spurs",
-      "last_clock": 444.0,
+      "last_clock": 397.0,
       "last_eval_ts": 1797907319.053063,
       "last_period": 4,
       "posted": true,
