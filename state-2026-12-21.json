@@ -332,7 +332,8 @@
       "away": "Indiana Pacers",
       "away_nick": "Pacers",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -347,9 +348,9 @@
       "evals": 1,
       "home": "Los Angeles Lakers",
       "home_nick": "Lakers",
-      "last_clock": 134.0,
+      "last_clock": 544.0,
       "last_eval_ts": 1797914869.1301644,
-      "last_period": 3,
+      "last_period": 4,
       "posted": true,
       "posted_line": 226.5,
       "posted_price": -132,
@@ -357,8 +358,8 @@
       "posted_tier": "play"
     },
     "21718331": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 382.0,
+      "last_period": 3
     }
   },
   "grade_sig": "q3_2:00 n=8 MAE=11.6 cover=62% hit=50% pushes=0; q4_2:00 n=8 MAE=4.0 cover=50% hit=75% pushes=0; q4_5:00 n=8 MAE=5.8 cover=62% hit=50% pushes=0; q4_6:30 n=8 MAE=6.2 cover=62% hit=62% pushes=0; q4_8:00 n=8 MAE=7.8 cover=50% hit=75% pushes=0",
