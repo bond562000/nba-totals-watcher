@@ -956,6 +956,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-21T21:48:16.180033-05:00",
+      "away": "Phoenix Suns",
+      "away_score": 83,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 143.0,
+      "expected_ot_points": 0.62,
+      "final_total": null,
+      "game_id": "21718327",
+      "hi_80": 245.26,
+      "home": "Minnesota Timberwolves",
+      "home_score": 81,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-22T02:43:59Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 234.5,
+      "line_under": -125,
+      "lo_80": 221.72,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4562,
+      "p_push": 0.0,
+      "p_under": 0.5438,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 233.49,
+      "proj_regulation": 232.87,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-21"
