@@ -141,6 +141,7 @@
     "21718325": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -171,7 +172,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 350.0,
+      "last_clock": 312.0,
       "last_eval_ts": 1797906824.7645395,
       "last_period": 4
     },
@@ -209,7 +210,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 328.0,
+      "last_clock": 288.0,
       "last_eval_ts": 1797906576.987579,
       "last_period": 4
     },
@@ -228,7 +229,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 116.0,
+      "last_clock": 63.0,
       "last_eval_ts": 1797907757.9066603,
       "last_period": 3
     },
@@ -255,9 +256,9 @@
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 657.0,
       "last_eval_ts": 1797907445.471008,
-      "last_period": 3
+      "last_period": 4
     },
     "21718329": {
       "away": "Milwaukee Bucks",
@@ -278,7 +279,7 @@
       "evals": 1,
       "home": "San Antonio Spurs",
       "home_nick": "Spurs",
-      "last_clock": 651.0,
+      "last_clock": 579.0,
       "last_eval_ts": 1797907319.053063,
       "last_period": 4,
       "posted": true,
