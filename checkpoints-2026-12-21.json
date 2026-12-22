@@ -497,6 +497,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-21T21:17:07.824021-05:00",
+      "away": "Chicago Bulls",
+      "away_score": 80,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 160.0,
+      "expected_ot_points": 0.48,
+      "final_total": null,
+      "game_id": "21718326",
+      "hi_80": 252.81,
+      "home": "Miami Heat",
+      "home_score": 87,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-22T02:05:24Z",
+      "line_over": -125,
+      "line_status": "reused",
+      "line_total": 244.5,
+      "line_under": -106,
+      "lo_80": 228.08,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3372,
+      "p_push": 0.0,
+      "p_under": 0.6628,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 240.45,
+      "proj_regulation": 239.97,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-21"
