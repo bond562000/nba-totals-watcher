@@ -13,12 +13,22 @@
   "final_board_posted": true,
   "games": {
     "21718321": {
-      "last_clock": 272.0,
+      "last_clock": 237.0,
       "last_period": 3
     },
     "21718322": {
       "checkpoints": [
         "q3_2:00"
+      ],
+      "decisions": [
+        {
+          "at": "2026-12-21T20:46:47.771741-05:00",
+          "edge": -27.1,
+          "line": 219.5,
+          "model": "pace_fallback",
+          "proj": 192.4,
+          "verdict": "PASS / FALLBACK MODEL"
+        }
       ],
       "last_clock": 154.0,
       "last_period": 3
@@ -28,7 +38,7 @@
       "last_period": 3
     },
     "21718325": {
-      "last_clock": 81.0,
+      "last_clock": null,
       "last_period": 2
     },
     "21718326": {
@@ -36,15 +46,15 @@
       "last_period": 2
     },
     "21718327": {
-      "last_clock": 644.0,
+      "last_clock": 604.0,
       "last_period": 2
     },
     "21718328": {
-      "last_clock": 572.0,
+      "last_clock": 528.0,
       "last_period": 2
     },
     "21718329": {
-      "last_clock": 610.0,
+      "last_clock": 523.0,
       "last_period": 2
     }
   },
