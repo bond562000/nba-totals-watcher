@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 9,
+    "live": 10,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 115,
-  "credits_used_month": 385,
+  "credits_remaining": 114,
+  "credits_used_month": 386,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -158,11 +158,19 @@
           "model": "pace_fallback",
           "proj": 228.0,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-21T21:33:44.764919-05:00",
+          "edge": 1.7,
+          "line": 223.5,
+          "model": "possession_estimate",
+          "proj": 225.2,
+          "verdict": "PASS / NO PLAY"
         }
       ],
-      "evals": 1,
+      "evals": 2,
       "last_clock": 720.0,
-      "last_eval_ts": 1797906389.8715672,
+      "last_eval_ts": 1797906824.7645395,
       "last_period": 4
     },
     "21718326": {
@@ -196,7 +204,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 623.0,
+      "last_clock": 592.0,
       "last_eval_ts": 1797906576.987579,
       "last_period": 4
     },
@@ -209,7 +217,7 @@
       "last_period": 3
     },
     "21718329": {
-      "last_clock": 331.0,
+      "last_clock": 328.0,
       "last_period": 3
     }
   },
@@ -220,29 +228,29 @@
       "commence": "2026-12-22T00:11:00Z",
       "event_id": "dd9fa39a6ba8816678764ec93ef67b8b",
       "home": "Charlotte Hornets",
-      "last_update": "2026-12-22T02:29:13Z",
-      "over": -114,
+      "last_update": "2026-12-22T02:30:36Z",
+      "over": -146,
       "total": 205.5,
-      "under": -114
+      "under": 110
     },
     "blazers@nets": {
       "away": "Portland Trail Blazers",
       "commence": "2026-12-22T00:40:00Z",
       "event_id": "5cfb7d965de425be6f221c01d4fd4d36",
       "home": "Brooklyn Nets",
-      "last_update": "2026-12-22T02:29:13Z",
-      "over": -114,
+      "last_update": "2026-12-22T02:33:25Z",
+      "over": -108,
       "total": 223.5,
-      "under": -114
+      "under": -122
     },
     "bucks@spurs": {
       "away": "Milwaukee Bucks",
       "commence": "2026-12-22T01:11:00Z",
       "event_id": "ed4c5282f50add2243a234ceedcd6f90",
       "home": "San Antonio Spurs",
-      "last_update": "2026-12-22T02:29:13Z",
+      "last_update": "2026-12-22T02:33:25Z",
       "over": -114,
-      "total": 215.5,
+      "total": 213.5,
       "under": -114
     },
     "bulls@heat": {
@@ -250,20 +258,20 @@
       "commence": "2026-12-22T00:42:00Z",
       "event_id": "1e66036661055475504803371bc82ec3",
       "home": "Miami Heat",
-      "last_update": "2026-12-22T02:29:13Z",
-      "over": -106,
-      "total": 236.5,
-      "under": -125
+      "last_update": "2026-12-22T02:33:25Z",
+      "over": -102,
+      "total": 238.5,
+      "under": -130
     },
     "grizzlies@pelicans": {
       "away": "Memphis Grizzlies",
       "commence": "2026-12-22T01:11:00Z",
       "event_id": "5a32e711737a0a8e2e2e1882a3d375b9",
       "home": "New Orleans Pelicans",
-      "last_update": "2026-12-22T02:29:13Z",
-      "over": -104,
-      "total": 193.5,
-      "under": -128
+      "last_update": "2026-12-22T02:33:25Z",
+      "over": -108,
+      "total": 198.5,
+      "under": -122
     },
     "kings@magic": {
       "away": "Sacramento Kings",
@@ -290,17 +298,17 @@
       "commence": "2026-12-22T03:40:00Z",
       "event_id": "9536629c7d2edf902f2dd7eac0729c35",
       "home": "Los Angeles Clippers",
-      "last_update": "2026-12-22T02:29:13Z",
-      "over": -105,
-      "total": 230.5,
-      "under": -115
+      "last_update": "2026-12-22T02:33:25Z",
+      "over": -114,
+      "total": 229.5,
+      "under": -106
     },
     "pacers@lakers": {
       "away": "Indiana Pacers",
       "commence": "2026-12-22T03:10:00Z",
       "event_id": "483be8704eeb3002663fd426b539bc84",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-22T02:29:13Z",
+      "last_update": "2026-12-22T02:33:25Z",
       "over": -110,
       "total": 231.5,
       "under": -110
@@ -310,13 +318,13 @@
       "commence": "2026-12-22T01:11:00Z",
       "event_id": "f5a5219eab1cc44727004fe2bbc4ea22",
       "home": "Minnesota Timberwolves",
-      "last_update": "2026-12-22T02:29:13Z",
-      "over": -130,
-      "total": 228.5,
-      "under": -102
+      "last_update": "2026-12-22T02:33:25Z",
+      "over": -144,
+      "total": 233.5,
+      "under": 108
     }
   },
-  "odds_calls": 12,
+  "odds_calls": 13,
   "pregame": {
     "76ers@hornets": 214.5,
     "blazers@nets": 219.5,
