@@ -150,6 +150,14 @@
           "model": "possession_estimate",
           "proj": 230.2,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-21T21:32:43.236699-05:00",
+          "edge": 4.5,
+          "line": 223.5,
+          "model": "pace_fallback",
+          "proj": 228.0,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
