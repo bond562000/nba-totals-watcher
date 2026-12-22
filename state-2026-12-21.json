@@ -243,7 +243,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 95.0,
+      "last_clock": null,
       "last_eval_ts": 1797908252.762618,
       "last_period": 4
     },
@@ -329,11 +329,11 @@
       "posted_tier": "lean"
     },
     "21718330": {
-      "last_clock": 225.0,
+      "last_clock": null,
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=7 MAE=13.0 cover=57% hit=43% pushes=0; q4_2:00 n=7 MAE=4.5 cover=43% hit=71% pushes=0; q4_5:00 n=7 MAE=6.6 cover=57% hit=43% pushes=0; q4_6:30 n=7 MAE=6.8 cover=57% hit=57% pushes=0; q4_8:00 n=7 MAE=8.8 cover=43% hit=71% pushes=0",
+  "grade_sig": "q3_2:00 n=8 MAE=11.6 cover=62% hit=50% pushes=0; q4_2:00 n=8 MAE=4.0 cover=50% hit=75% pushes=0; q4_5:00 n=8 MAE=5.8 cover=62% hit=50% pushes=0; q4_6:30 n=8 MAE=6.2 cover=62% hit=62% pushes=0; q4_8:00 n=8 MAE=7.8 cover=50% hit=75% pushes=0",
   "last_lines": {
     "76ers@hornets": {
       "away": "Philadelphia 76ers",
