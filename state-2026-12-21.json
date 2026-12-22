@@ -364,7 +364,8 @@
       "away": "Denver Nuggets",
       "away_nick": "Nuggets",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -379,7 +380,7 @@
       "evals": 1,
       "home": "LA Clippers",
       "home_nick": "Clippers",
-      "last_clock": 598.0,
+      "last_clock": 527.0,
       "last_eval_ts": 1797916381.3508112,
       "last_period": 4,
       "posted": true,
