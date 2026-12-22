@@ -44,13 +44,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 661.0,
+      "last_clock": 602.0,
       "last_eval_ts": 1797904571.0565853,
       "last_period": 4
     },
     "21718322": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -88,7 +89,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 498.0,
+      "last_clock": 409.0,
       "last_eval_ts": 1797904823.1370513,
       "last_period": 4
     },
@@ -104,6 +105,14 @@
           "model": "possession_estimate",
           "proj": 242.1,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-21T21:04:33.611127-05:00",
+          "edge": 9.7,
+          "line": 237.5,
+          "model": "pace_fallback",
+          "proj": 247.2,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
@@ -112,23 +121,23 @@
       "last_period": 3
     },
     "21718325": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 666.0,
+      "last_period": 3
     },
     "21718326": {
-      "last_clock": 671.0,
+      "last_clock": 555.0,
       "last_period": 3
     },
     "21718327": {
-      "last_clock": 203.0,
+      "last_clock": 129.0,
       "last_period": 2
     },
     "21718328": {
-      "last_clock": 250.0,
+      "last_clock": 101.0,
       "last_period": 2
     },
     "21718329": {
-      "last_clock": 168.0,
+      "last_clock": null,
       "last_period": 2
     }
   },
