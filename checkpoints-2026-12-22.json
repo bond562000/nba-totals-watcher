@@ -508,6 +508,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-23T00:44:39.757865-05:00",
+      "away": "Dallas Mavericks",
+      "away_score": 114,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 416.0,
+      "expected_ot_points": 0.23,
+      "final_total": null,
+      "game_id": "21718334",
+      "hi_80": 260.94,
+      "home": "Golden State Warriors",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-23T05:26:08Z",
+      "line_over": -120,
+      "line_status": "reused",
+      "line_total": 246.5,
+      "line_under": -110,
+      "lo_80": 244.41,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8307,
+      "p_push": 0.0,
+      "p_under": 0.1693,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 252.67,
+      "proj_regulation": 252.45,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-22"
