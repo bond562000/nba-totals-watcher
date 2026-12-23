@@ -299,6 +299,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-22T22:19:47.122411-05:00",
+      "away": "Detroit Pistons",
+      "away_score": 111,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 432.0,
+      "expected_ot_points": 0.68,
+      "final_total": null,
+      "game_id": "21718333",
+      "hi_80": 262.41,
+      "home": "Oklahoma City Thunder",
+      "home_score": 106,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-23T02:55:28Z",
+      "line_over": -140,
+      "line_status": "reused",
+      "line_total": 251.5,
+      "line_under": 106,
+      "lo_80": 245.9,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6599,
+      "p_push": 0.0,
+      "p_under": 0.3401,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 254.16,
+      "proj_regulation": 253.48,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-22"

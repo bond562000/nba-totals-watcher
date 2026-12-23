@@ -56,6 +56,7 @@
       "away_nick": "Pistons",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -71,7 +72,7 @@
       "evals": 1,
       "home": "Oklahoma City Thunder",
       "home_nick": "Thunder",
-      "last_clock": 547.0,
+      "last_clock": 432.0,
       "last_eval_ts": 1797994533.4607785,
       "last_period": 4,
       "posted": true,
