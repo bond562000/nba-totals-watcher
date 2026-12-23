@@ -163,6 +163,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-22T21:25:08.900612-05:00",
+      "away": "Toronto Raptors",
+      "away_score": 93,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 166.0,
+      "expected_ot_points": 1.11,
+      "final_total": null,
+      "game_id": "21718332",
+      "hi_80": 207.18,
+      "home": "Washington Wizards",
+      "home_score": 96,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-23T02:06:42Z",
+      "line_over": -112,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -118,
+      "lo_80": 196.88,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0001,
+      "p_push": 0.0,
+      "p_under": 0.9999,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 202.03,
+      "proj_regulation": 200.92,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-22"
