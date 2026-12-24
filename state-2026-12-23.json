@@ -346,7 +346,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 187.0,
+      "last_clock": 155.0,
       "last_eval_ts": 1798081613.6034415,
       "last_period": 4
     },
@@ -396,7 +396,7 @@
       "evals": 2,
       "home": "Milwaukee Bucks",
       "home_nick": "Bucks",
-      "last_clock": 134.0,
+      "last_clock": 61.0,
       "last_eval_ts": 1798081550.8451552,
       "last_period": 4,
       "posted": true,
@@ -448,7 +448,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 75.0,
+      "last_clock": null,
       "last_eval_ts": 1798081363.6568427,
       "last_period": 4
     },
@@ -457,15 +457,15 @@
       "last_period": 3
     },
     "21718347": {
-      "last_clock": 499.0,
+      "last_clock": 340.0,
       "last_period": 1
     },
     "21718348": {
-      "last_clock": 380.0,
+      "last_clock": 244.0,
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=8 MAE=12.2 cover=62% hit=62% pushes=0; q4_2:00 n=8 MAE=7.5 cover=62% hit=62% pushes=0; q4_5:00 n=8 MAE=7.0 cover=62% hit=75% pushes=0; q4_6:30 n=8 MAE=7.5 cover=75% hit=62% pushes=0; q4_8:00 n=8 MAE=8.0 cover=75% hit=62% pushes=0",
+  "grade_sig": "q3_2:00 n=9 MAE=13.1 cover=56% hit=67% pushes=0; q4_2:00 n=9 MAE=6.9 cover=67% hit=67% pushes=0; q4_5:00 n=9 MAE=6.2 cover=67% hit=78% pushes=0; q4_6:30 n=9 MAE=7.2 cover=78% hit=67% pushes=0; q4_8:00 n=9 MAE=7.8 cover=78% hit=67% pushes=0",
   "last_lines": {
     "76ers@lakers": {
       "away": "Philadelphia 76ers",
