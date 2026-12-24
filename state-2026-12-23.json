@@ -583,13 +583,21 @@
           "model": "pace_fallback",
           "proj": 210.3,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-24T00:39:38.891348-05:00",
+          "edge": 9.7,
+          "line": 209.5,
+          "model": "pace_fallback",
+          "proj": 219.2,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 517.0,
+      "last_clock": 454.0,
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=12 MAE=11.7 cover=67% hit=67% pushes=0; q4_2:00 n=13 MAE=5.6 cover=77% hit=77% pushes=0; q4_5:00 n=13 MAE=5.6 cover=69% hit=85% pushes=0; q4_6:30 n=13 MAE=6.1 cover=85% hit=69% pushes=0; q4_8:00 n=13 MAE=6.9 cover=77% hit=77% pushes=0",
+  "grade_sig": "q3_2:00 n=13 MAE=11.3 cover=69% hit=69% pushes=0; q4_2:00 n=14 MAE=5.4 cover=79% hit=79% pushes=0; q4_5:00 n=14 MAE=5.4 cover=71% hit=86% pushes=0; q4_6:30 n=14 MAE=5.8 cover=86% hit=71% pushes=0; q4_8:00 n=14 MAE=6.5 cover=79% hit=79% pushes=0",
   "last_lines": {
     "76ers@lakers": {
       "away": "Philadelphia 76ers",
