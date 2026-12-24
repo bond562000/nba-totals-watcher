@@ -15,6 +15,7 @@
     "21718335": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -36,7 +37,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 503.0,
+      "last_clock": 388.0,
       "last_eval_ts": 1798077278.2803469,
       "last_period": 4
     },
@@ -60,7 +61,7 @@
       "evals": 1,
       "home": "Orlando Magic",
       "home_nick": "Magic",
-      "last_clock": 547.0,
+      "last_clock": 503.0,
       "last_eval_ts": 1798076964.0893674,
       "last_period": 4,
       "posted": true,
@@ -90,7 +91,7 @@
       "evals": 1,
       "home": "Washington Wizards",
       "home_nick": "Wizards",
-      "last_clock": 477.0,
+      "last_clock": 457.0,
       "last_eval_ts": 1798076900.081392,
       "last_period": 4,
       "posted": true,
@@ -100,35 +101,35 @@
       "posted_tier": "lean"
     },
     "21718338": {
-      "last_clock": 295.0,
+      "last_clock": 195.0,
       "last_period": 3
     },
     "21718339": {
-      "last_clock": 496.0,
+      "last_clock": 417.0,
       "last_period": 3
     },
     "21718340": {
-      "last_clock": 401.0,
+      "last_clock": 346.0,
       "last_period": 3
     },
     "21718341": {
-      "last_clock": 341.0,
+      "last_clock": 265.0,
       "last_period": 3
     },
     "21718342": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 675.0,
+      "last_period": 3
     },
     "21718343": {
-      "last_clock": 304.0,
+      "last_clock": 249.0,
       "last_period": 2
     },
     "21718344": {
-      "last_clock": 62.0,
-      "last_period": 2
+      "last_clock": 720.0,
+      "last_period": 3
     },
     "21718345": {
-      "last_clock": 113.0,
+      "last_clock": null,
       "last_period": 2
     }
   },
