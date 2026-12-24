@@ -495,6 +495,7 @@
     "21718347": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -517,7 +518,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 417.0,
+      "last_clock": 342.0,
       "last_eval_ts": 1798088784.4815664,
       "last_period": 4
     },
@@ -554,7 +555,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 403.0,
+      "last_clock": 385.0,
       "last_eval_ts": 1798088300.3569298,
       "last_period": 4
     },
@@ -562,7 +563,17 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 165.0,
+      "decisions": [
+        {
+          "at": "2026-12-24T00:20:31.077884-05:00",
+          "edge": 0.8,
+          "line": 209.5,
+          "model": "pace_fallback",
+          "proj": 210.3,
+          "verdict": "PASS / FALLBACK MODEL"
+        }
+      ],
+      "last_clock": 117.0,
       "last_period": 3
     }
   },
