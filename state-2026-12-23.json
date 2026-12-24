@@ -573,6 +573,7 @@
     "21718349": {
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -603,7 +604,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 344.0,
+      "last_clock": 190.0,
       "last_period": 4
     }
   },
