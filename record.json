@@ -995,6 +995,19 @@
       "slate": "2026-12-23",
       "source": "watcher",
       "tier": "lean"
+    },
+    {
+      "away": "Charlotte Hornets",
+      "away_nick": "Hornets",
+      "game_id": "21718336",
+      "home": "Orlando Magic",
+      "home_nick": "Magic",
+      "line": 231.5,
+      "posted_at": "2026-12-23T20:49:24.089623-05:00",
+      "side": "OVER",
+      "slate": "2026-12-23",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
