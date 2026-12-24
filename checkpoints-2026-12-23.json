@@ -1354,6 +1354,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-23T21:45:57.627583-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 80,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 415.0,
+      "expected_ot_points": 0.91,
+      "final_total": null,
+      "game_id": "21718339",
+      "hi_80": 197.2,
+      "home": "Brooklyn Nets",
+      "home_score": 80,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-24T02:45:36Z",
+      "line_over": -104,
+      "line_status": "fresh",
+      "line_total": 193.5,
+      "line_under": -128,
+      "lo_80": 181.17,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2452,
+      "p_push": 0.0,
+      "p_under": 0.7548,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 189.19,
+      "proj_regulation": 188.28,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-23"
