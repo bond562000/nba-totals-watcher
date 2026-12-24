@@ -493,15 +493,15 @@
       "posted_tier": "play"
     },
     "21718347": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 618.0,
+      "last_period": 3
     },
     "21718348": {
       "last_clock": null,
       "last_period": 2
     },
     "21718349": {
-      "last_clock": 401.0,
+      "last_clock": 269.0,
       "last_period": 2
     }
   },
