@@ -2188,6 +2188,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-23T22:20:19.614999-05:00",
+      "away": "Minnesota Timberwolves",
+      "away_score": 100,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 159.0,
+      "expected_ot_points": 0.21,
+      "final_total": null,
+      "game_id": "21718344",
+      "hi_80": 208.94,
+      "home": "Milwaukee Bucks",
+      "home_score": 92,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-24T03:06:49Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 207.5,
+      "line_under": -125,
+      "lo_80": 198.73,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1789,
+      "p_push": 0.0,
+      "p_under": 0.8211,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 203.83,
+      "proj_regulation": 203.62,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-23"
