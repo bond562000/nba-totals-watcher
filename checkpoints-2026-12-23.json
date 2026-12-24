@@ -1719,6 +1719,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-23T22:00:38.799159-05:00",
+      "away": "Oklahoma City Thunder",
+      "away_score": 87,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 517.0,
+      "expected_ot_points": 0.81,
+      "final_total": null,
+      "game_id": "21718345",
+      "hi_80": 221.39,
+      "home": "New Orleans Pelicans",
+      "home_score": 86,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-24T02:59:26Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 216.5,
+      "line_under": -114,
+      "lo_80": 203.47,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2802,
+      "p_push": 0.0,
+      "p_under": 0.7198,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 212.43,
+      "proj_regulation": 211.62,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-23"
