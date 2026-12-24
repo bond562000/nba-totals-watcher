@@ -22,11 +22,14 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 190.0,
+      "last_clock": 174.0,
       "last_period": 3
     },
     "21718337": {
-      "last_clock": 236.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 169.0,
       "last_period": 3
     },
     "21718338": {
@@ -46,7 +49,7 @@
       "last_period": 2
     },
     "21718342": {
-      "last_clock": 104.0,
+      "last_clock": 91.0,
       "last_period": 2
     },
     "21718343": {
@@ -54,11 +57,11 @@
       "last_period": 2
     },
     "21718344": {
-      "last_clock": 500.0,
+      "last_clock": 478.0,
       "last_period": 2
     },
     "21718345": {
-      "last_clock": 439.0,
+      "last_clock": 416.0,
       "last_period": 2
     }
   },
