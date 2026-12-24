@@ -2860,6 +2860,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-24T00:25:33.402604-05:00",
+      "away": "Dallas Mavericks",
+      "away_score": 106,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 188.0,
+      "expected_ot_points": 1.07,
+      "final_total": null,
+      "game_id": "21718348",
+      "hi_80": 230.26,
+      "home": "Sacramento Kings",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-24T05:06:19Z",
+      "line_over": -146,
+      "line_status": "reused",
+      "line_total": 232.5,
+      "line_under": 110,
+      "lo_80": 219.19,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0359,
+      "p_push": 0.0,
+      "p_under": 0.9641,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 224.72,
+      "proj_regulation": 223.65,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-23"
