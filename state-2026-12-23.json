@@ -453,11 +453,11 @@
       "last_period": 4
     },
     "21718346": {
-      "last_clock": 595.0,
+      "last_clock": 539.0,
       "last_period": 3
     },
     "21718347": {
-      "last_clock": 276.0,
+      "last_clock": 222.0,
       "last_period": 1
     },
     "21718348": {
@@ -465,7 +465,7 @@
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=10 MAE=12.2 cover=60% hit=70% pushes=0; q4_2:00 n=10 MAE=6.2 cover=70% hit=70% pushes=0; q4_5:00 n=10 MAE=6.5 cover=60% hit=80% pushes=0; q4_6:30 n=10 MAE=6.6 cover=80% hit=70% pushes=0; q4_8:00 n=10 MAE=7.1 cover=80% hit=70% pushes=0",
+  "grade_sig": "q3_2:00 n=10 MAE=12.2 cover=60% hit=70% pushes=0; q4_2:00 n=11 MAE=6.0 cover=73% hit=73% pushes=0; q4_5:00 n=11 MAE=5.9 cover=64% hit=82% pushes=0; q4_6:30 n=11 MAE=6.3 cover=82% hit=73% pushes=0; q4_8:00 n=11 MAE=7.1 cover=82% hit=73% pushes=0",
   "last_lines": {
     "76ers@lakers": {
       "away": "Philadelphia 76ers",
