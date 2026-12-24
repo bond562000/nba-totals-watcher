@@ -35,7 +35,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 700.0,
+      "last_clock": 605.0,
       "last_eval_ts": 1798077278.2803469,
       "last_period": 4
     },
@@ -58,7 +58,7 @@
       "evals": 1,
       "home": "Orlando Magic",
       "home_nick": "Magic",
-      "last_clock": 720.0,
+      "last_clock": 631.0,
       "last_eval_ts": 1798076964.0893674,
       "last_period": 4,
       "posted": true,
@@ -70,6 +70,7 @@
     "21718337": {
       "away": "Cleveland Cavaliers",
       "away_nick": "Cavaliers",
+      "buyout_posted": true,
       "checkpoints": [
         "q3_2:00"
       ],
@@ -86,7 +87,7 @@
       "evals": 1,
       "home": "Washington Wizards",
       "home_nick": "Wizards",
-      "last_clock": 720.0,
+      "last_clock": 573.0,
       "last_eval_ts": 1798076900.081392,
       "last_period": 4,
       "posted": true,
@@ -96,19 +97,19 @@
       "posted_tier": "lean"
     },
     "21718338": {
-      "last_clock": 601.0,
+      "last_clock": 400.0,
       "last_period": 3
     },
     "21718339": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 628.0,
+      "last_period": 3
     },
     "21718340": {
-      "last_clock": 720.0,
+      "last_clock": 538.0,
       "last_period": 3
     },
     "21718341": {
-      "last_clock": 566.0,
+      "last_clock": 462.0,
       "last_period": 3
     },
     "21718342": {
@@ -116,15 +117,15 @@
       "last_period": 2
     },
     "21718343": {
-      "last_clock": 500.0,
+      "last_clock": 377.0,
       "last_period": 2
     },
     "21718344": {
-      "last_clock": 312.0,
+      "last_clock": 188.0,
       "last_period": 2
     },
     "21718345": {
-      "last_clock": 246.0,
+      "last_clock": 168.0,
       "last_period": 2
     }
   },
