@@ -66,7 +66,7 @@
       "evals": 1,
       "home": "Orlando Magic",
       "home_nick": "Magic",
-      "last_clock": 90.0,
+      "last_clock": null,
       "last_eval_ts": 1798076964.0893674,
       "last_period": 4,
       "posted": true,
@@ -140,7 +140,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 535.0,
+      "last_clock": 513.0,
       "last_eval_ts": 1798079105.8222477,
       "last_period": 4
     },
@@ -194,13 +194,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 611.0,
+      "last_clock": 573.0,
       "last_eval_ts": 1798079042.821142,
       "last_period": 4
     },
     "21718341": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -221,7 +222,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 628.0,
+      "last_clock": 526.0,
       "last_eval_ts": 1798079105.8234122,
       "last_period": 4
     },
@@ -240,7 +241,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 127.0,
+      "last_clock": 102.0,
       "last_eval_ts": 1798079421.314513,
       "last_period": 3
     },
@@ -257,7 +258,7 @@
       "last_period": 3
     },
     "21718346": {
-      "last_clock": 258.0,
+      "last_clock": 208.0,
       "last_period": 1
     }
   },
