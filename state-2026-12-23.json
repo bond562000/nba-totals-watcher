@@ -604,11 +604,11 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 190.0,
+      "last_clock": null,
       "last_period": 4
     }
   },
-  "grade_sig": "q3_2:00 n=13 MAE=11.3 cover=69% hit=69% pushes=0; q4_2:00 n=14 MAE=5.4 cover=79% hit=79% pushes=0; q4_5:00 n=14 MAE=5.4 cover=71% hit=86% pushes=0; q4_6:30 n=14 MAE=5.8 cover=86% hit=71% pushes=0; q4_8:00 n=14 MAE=6.5 cover=79% hit=79% pushes=0",
+  "grade_sig": "q3_2:00 n=14 MAE=11.4 cover=64% hit=71% pushes=0; q4_2:00 n=15 MAE=5.5 cover=73% hit=80% pushes=0; q4_5:00 n=15 MAE=5.3 cover=73% hit=87% pushes=0; q4_6:30 n=15 MAE=5.8 cover=87% hit=73% pushes=0; q4_8:00 n=15 MAE=6.2 cover=80% hit=80% pushes=0",
   "last_lines": {
     "76ers@lakers": {
       "away": "Philadelphia 76ers",
