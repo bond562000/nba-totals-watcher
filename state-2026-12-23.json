@@ -515,9 +515,9 @@
         }
       ],
       "evals": 2,
-      "last_clock": null,
+      "last_clock": 700.0,
       "last_eval_ts": 1798088784.4815664,
-      "last_period": 3
+      "last_period": 4
     },
     "21718348": {
       "checkpoints": [
@@ -531,6 +531,14 @@
           "model": "possession_estimate",
           "proj": 233.3,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-24T00:07:24.874046-05:00",
+          "edge": 5.8,
+          "line": 232.5,
+          "model": "pace_fallback",
+          "proj": 238.3,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
