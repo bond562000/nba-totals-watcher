@@ -343,7 +343,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 546.0,
+      "last_clock": 513.0,
       "last_eval_ts": 1798081613.6034415,
       "last_period": 4
     },
@@ -351,6 +351,7 @@
       "away": "Minnesota Timberwolves",
       "away_nick": "Timberwolves",
       "checkpoints": [
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -391,7 +392,7 @@
       "evals": 2,
       "home": "Milwaukee Bucks",
       "home_nick": "Bucks",
-      "last_clock": 357.0,
+      "last_clock": 297.0,
       "last_eval_ts": 1798081550.8451552,
       "last_period": 4,
       "posted": true,
