@@ -33879,7 +33879,7 @@
           "probability": 0.9629629629629629,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "loss",
           "season": "26/27",
           "stat": "rebounds",
           "team": "Orlando Magic",
@@ -34032,7 +34032,7 @@
           "probability": 0.6757428399999998,
           "probability_label": "UNCALIBRATED",
           "projection": 215.8,
-          "result": null,
+          "result": "win",
           "side": "OVER"
         },
         {
