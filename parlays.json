@@ -33637,7 +33637,7 @@
           "probability": 1.0,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "27/27",
           "stat": "rebounds",
           "team": "Denver Nuggets",
@@ -33964,7 +33964,7 @@
           "probability": 0.9583333333333334,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "loss",
           "season": "23/24",
           "stat": "points",
           "team": "Los Angeles Lakers",
@@ -34008,7 +34008,7 @@
         }
       ],
       "probability_label": "UNCALIBRATED",
-      "result": null,
+      "result": "loss",
       "same_game": false,
       "slate": "2026-12-23"
     },
