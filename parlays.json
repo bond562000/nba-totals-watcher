@@ -33722,7 +33722,7 @@
           "probability": 0.967741935483871,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "30/31",
           "stat": "assists",
           "team": "San Antonio Spurs",
@@ -34080,7 +34080,7 @@
           "probability": 0.579591984,
           "probability_label": "UNCALIBRATED",
           "projection": 220.0,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         },
         {
