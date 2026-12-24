@@ -1033,6 +1033,19 @@
       "slate": "2026-12-23",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Indiana Pacers",
+      "away_nick": "Pacers",
+      "game_id": "21718346",
+      "home": "Phoenix Suns",
+      "home_nick": "Suns",
+      "line": 203.5,
+      "posted_at": "2026-12-23T23:05:15.992935-05:00",
+      "side": "UNDER",
+      "slate": "2026-12-23",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
