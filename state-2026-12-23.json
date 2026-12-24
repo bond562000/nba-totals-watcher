@@ -1,10 +1,10 @@
 {
   "credits_by_feature": {
-    "live": 22,
+    "live": 23,
     "pregame": 2
   },
-  "credits_remaining": 77,
-  "credits_used_month": 423,
+  "credits_remaining": 76,
+  "credits_used_month": 424,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -504,11 +504,19 @@
           "model": "possession_estimate",
           "proj": 250.0,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-24T00:06:24.481839-05:00",
+          "edge": 4.3,
+          "line": 246.5,
+          "model": "possession_estimate",
+          "proj": 250.8,
+          "verdict": "PASS / NO PLAY"
         }
       ],
-      "evals": 1,
+      "evals": 2,
       "last_clock": null,
-      "last_eval_ts": 1798088118.6612425,
+      "last_eval_ts": 1798088784.4815664,
       "last_period": 3
     },
     "21718348": {
@@ -526,12 +534,12 @@
         }
       ],
       "evals": 1,
-      "last_clock": 130.0,
+      "last_clock": null,
       "last_eval_ts": 1798088300.3569298,
       "last_period": 3
     },
     "21718349": {
-      "last_clock": 578.0,
+      "last_clock": 380.0,
       "last_period": 3
     }
   },
@@ -542,10 +550,10 @@
       "commence": "2026-12-25T22:00:00Z",
       "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-24T04:58:12Z",
-      "over": -110,
-      "total": 225.5,
-      "under": -110
+      "last_update": "2026-12-24T05:06:19Z",
+      "over": -114,
+      "total": 224.5,
+      "under": -106
     },
     "blazers@celtics": {
       "away": "Portland Trail Blazers",
@@ -582,7 +590,7 @@
       "commence": "2026-12-25T19:30:00Z",
       "event_id": "d60e7fc0690e4dff121a086395e24de4",
       "home": "Boston Celtics",
-      "last_update": "2026-12-24T04:58:12Z",
+      "last_update": "2026-12-24T05:06:19Z",
       "over": -112,
       "total": 227.5,
       "under": -108
@@ -612,17 +620,17 @@
       "commence": "2026-12-24T03:11:00Z",
       "event_id": "7ad4333a30fe80a84de777d5dd36bf15",
       "home": "Sacramento Kings",
-      "last_update": "2026-12-24T04:58:12Z",
-      "over": -136,
-      "total": 229.5,
-      "under": 102
+      "last_update": "2026-12-24T05:06:19Z",
+      "over": -146,
+      "total": 232.5,
+      "under": 110
     },
     "nuggets@lakers": {
       "away": "Denver Nuggets",
       "commence": "2026-12-24T03:13:00Z",
       "event_id": "1331ce0cfba4f97459eee111124cdf66",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-24T04:58:12Z",
+      "last_update": "2026-12-24T05:06:19Z",
       "over": -108,
       "total": 246.5,
       "under": -122
@@ -632,7 +640,7 @@
       "commence": "2026-12-26T03:30:00Z",
       "event_id": "85a2379bc49135f2759709e55af0c4c6",
       "home": "Golden State Warriors",
-      "last_update": "2026-12-24T04:58:12Z",
+      "last_update": "2026-12-24T05:06:19Z",
       "over": -114,
       "total": 235.5,
       "under": -106
@@ -682,7 +690,7 @@
       "commence": "2026-12-25T17:00:00Z",
       "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
       "home": "New York Knicks",
-      "last_update": "2026-12-24T04:58:12Z",
+      "last_update": "2026-12-24T05:06:19Z",
       "over": -110,
       "total": 214.5,
       "under": -110
@@ -712,7 +720,7 @@
       "commence": "2026-12-26T01:00:00Z",
       "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
       "home": "Minnesota Timberwolves",
-      "last_update": "2026-12-24T04:58:12Z",
+      "last_update": "2026-12-24T05:06:19Z",
       "over": -115,
       "total": 225.5,
       "under": -105
@@ -732,13 +740,13 @@
       "commence": "2026-12-24T03:41:00Z",
       "event_id": "869555c0d043b4f1e82dd6bba2a02ee4",
       "home": "Los Angeles Clippers",
-      "last_update": "2026-12-24T04:58:12Z",
-      "over": 114,
-      "total": 211.5,
-      "under": -152
+      "last_update": "2026-12-24T05:06:19Z",
+      "over": 108,
+      "total": 209.5,
+      "under": -144
     }
   },
-  "odds_calls": 23,
+  "odds_calls": 24,
   "pregame": {
     "76ers@lakers": 227.5,
     "blazers@celtics": 216.5,
