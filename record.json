@@ -1016,6 +1016,19 @@
       "slate": "2026-12-23",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Minnesota Timberwolves",
+      "away_nick": "Timberwolves",
+      "game_id": "21718344",
+      "home": "Milwaukee Bucks",
+      "home_nick": "Bucks",
+      "line": 207.5,
+      "posted_at": "2026-12-23T22:05:50.845392-05:00",
+      "side": "UNDER",
+      "slate": "2026-12-23",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
