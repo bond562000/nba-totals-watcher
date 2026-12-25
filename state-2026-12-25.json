@@ -43,7 +43,7 @@
       "last_period": 4
     },
     "21717865": {
-      "last_clock": 663.0,
+      "last_clock": null,
       "last_period": 1
     }
   },
@@ -151,6 +151,7 @@
       "total": 223.5
     }
   },
+  "props_done": true,
   "slate": "2026-12-25",
   "slate_posted": false
 }
