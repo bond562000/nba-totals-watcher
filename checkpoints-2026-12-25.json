@@ -41,6 +41,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-25T14:11:20.972691-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 70,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 534.0,
+      "expected_ot_points": 0.39,
+      "final_total": null,
+      "game_id": "21717864",
+      "hi_80": 173.61,
+      "home": "New York Knicks",
+      "home_score": 61,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-25T19:07:16Z",
+      "line_over": -122,
+      "line_status": "reused",
+      "line_total": 180.5,
+      "line_under": -108,
+      "lo_80": 155.44,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0121,
+      "p_push": 0.0,
+      "p_under": 0.9879,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 164.52,
+      "proj_regulation": 164.14,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-25"
