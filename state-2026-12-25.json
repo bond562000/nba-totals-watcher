@@ -1,9 +1,10 @@
 {
   "credits_by_feature": {
+    "live": 1,
     "pregame": 2
   },
-  "credits_remaining": 72,
-  "credits_used_month": 428,
+  "credits_remaining": 71,
+  "credits_used_month": 429,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -14,7 +15,19 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 168.0,
+      "decisions": [
+        {
+          "at": "2026-12-25T13:56:12.083277-05:00",
+          "edge": -7.1,
+          "line": 186.5,
+          "model": "possession_estimate",
+          "proj": 179.4,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
+      "last_clock": 144.0,
+      "last_eval_ts": 1798224972.0828116,
       "last_period": 3
     }
   },
@@ -24,20 +37,18 @@
       "commence": "2026-12-25T22:00:00Z",
       "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
       "home": "Los Angeles Lakers",
-      "last_update": "2026-12-25T17:05:55Z",
-      "over": -118,
-      "spread": 1.5,
+      "last_update": "2026-12-25T18:56:09Z",
+      "over": -110,
       "total": 219.5,
-      "under": -104
+      "under": -110
     },
     "heat@celtics": {
       "away": "Miami Heat",
       "commence": "2026-12-25T19:30:00Z",
       "event_id": "d60e7fc0690e4dff121a086395e24de4",
       "home": "Boston Celtics",
-      "last_update": "2026-12-25T17:05:55Z",
+      "last_update": "2026-12-25T18:56:09Z",
       "over": -105,
-      "spread": 6.5,
       "total": 227.5,
       "under": -115
     },
@@ -46,36 +57,33 @@
       "commence": "2026-12-26T03:30:00Z",
       "event_id": "85a2379bc49135f2759709e55af0c4c6",
       "home": "Golden State Warriors",
-      "last_update": "2026-12-25T17:05:55Z",
+      "last_update": "2026-12-25T18:56:09Z",
       "over": -115,
-      "spread": 4.5,
       "total": 235.5,
       "under": -105
     },
     "spurs@knicks": {
       "away": "San Antonio Spurs",
-      "commence": "2026-12-25T17:10:00Z",
+      "commence": "2026-12-25T17:11:00Z",
       "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
       "home": "New York Knicks",
-      "last_update": "2026-12-25T17:05:55Z",
-      "over": -104,
-      "spread": 4.5,
-      "total": 212.5,
-      "under": -118
+      "last_update": "2026-12-25T18:56:09Z",
+      "over": 100,
+      "total": 186.5,
+      "under": -132
     },
     "thunder@timberwolves": {
       "away": "Oklahoma City Thunder",
       "commence": "2026-12-26T01:00:00Z",
       "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
       "home": "Minnesota Timberwolves",
-      "last_update": "2026-12-25T17:05:55Z",
+      "last_update": "2026-12-25T18:56:09Z",
       "over": -104,
-      "spread": 4.5,
       "total": 223.5,
       "under": -118
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 2,
   "pregame": {
     "76ers@lakers": 219.5,
     "heat@celtics": 227.5,
