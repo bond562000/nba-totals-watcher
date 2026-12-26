@@ -1,0 +1,47 @@
+{
+  "calibration": "UNCALIBRATED",
+  "records": [
+    {
+      "at": "2026-12-26T14:50:13.604099-05:00",
+      "away": "Portland Trail Blazers",
+      "away_score": 76,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 176.0,
+      "expected_ot_points": 0.51,
+      "final_total": null,
+      "game_id": "21718355",
+      "hi_80": 241.31,
+      "home": "Washington Wizards",
+      "home_score": 82,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-26T17:09:18Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 219.5,
+      "line_under": -112,
+      "lo_80": 216.98,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8452,
+      "p_push": 0.0,
+      "p_under": 0.1548,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 229.15,
+      "proj_regulation": 228.64,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
+    }
+  ],
+  "slate": "2026-12-26"
+}
