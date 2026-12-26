@@ -1050,6 +1050,19 @@
       "slate": "2026-12-23",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "away_nick": "76ers",
+      "game_id": "21717866",
+      "home": "Los Angeles Lakers",
+      "home_nick": "Lakers",
+      "line": 235.5,
+      "posted_at": "2026-12-25T19:06:47.659503-05:00",
+      "side": "OVER",
+      "slate": "2026-12-25",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
