@@ -36,7 +36,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 536.0,
+      "last_clock": 441.0,
       "last_eval_ts": 1798315160.8543065,
       "last_period": 4
     }
@@ -201,6 +201,7 @@
       "total": 221.5
     }
   },
+  "props_done": true,
   "slate": "2026-12-26",
   "slate_posted": true
 }
