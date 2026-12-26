@@ -98,7 +98,7 @@
       "evals": 1,
       "home": "Los Angeles Lakers",
       "home_nick": "Lakers",
-      "last_clock": 151.0,
+      "last_clock": null,
       "last_eval_ts": 1798243607.6592443,
       "last_period": 4,
       "posted": true,
@@ -108,7 +108,7 @@
       "posted_tier": "play"
     }
   },
-  "grade_sig": "q3_2:00 n=2 MAE=7.6 cover=100% hit=100% pushes=0; q4_2:00 n=2 MAE=8.8 cover=50% hit=50% pushes=0; q4_5:00 n=2 MAE=7.7 cover=50% hit=50% pushes=0; q4_6:30 n=2 MAE=8.1 cover=50% hit=50% pushes=0; q4_8:00 n=2 MAE=12.3 cover=50% hit=50% pushes=0",
+  "grade_sig": "q3_2:00 n=3 MAE=9.4 cover=67% hit=100% pushes=0; q4_2:00 n=3 MAE=7.6 cover=33% hit=67% pushes=0; q4_5:00 n=3 MAE=6.0 cover=67% hit=67% pushes=0; q4_6:30 n=3 MAE=6.6 cover=67% hit=67% pushes=0; q4_8:00 n=3 MAE=10.2 cover=67% hit=33% pushes=0",
   "last_lines": {
     "76ers@lakers": {
       "away": "Philadelphia 76ers",
