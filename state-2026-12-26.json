@@ -64,7 +64,7 @@
       "evals": 1,
       "home": "Atlanta Hawks",
       "home_nick": "Hawks",
-      "last_clock": 526.0,
+      "last_clock": 481.0,
       "last_eval_ts": 1798323148.1011143,
       "last_period": 4,
       "posted": true,
@@ -74,7 +74,7 @@
       "posted_tier": "play"
     },
     "21718357": {
-      "last_clock": 367.0,
+      "last_clock": 195.0,
       "last_period": 1
     }
   },
