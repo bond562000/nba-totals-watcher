@@ -1,9 +1,10 @@
 {
   "credits_by_feature": {
+    "live": 1,
     "pregame": 2
   },
-  "credits_remaining": 61,
-  "credits_used_month": 439,
+  "credits_remaining": 60,
+  "credits_used_month": 440,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -15,20 +16,31 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 176.0,
+      "decisions": [
+        {
+          "at": "2026-12-26T14:53:15.867001-05:00",
+          "edge": 4.2,
+          "line": 230.5,
+          "model": "possession_estimate",
+          "proj": 234.7,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
+      "last_clock": 139.0,
+      "last_eval_ts": 1798314795.86668,
       "last_period": 3
     }
   },
   "last_lines": {
     "blazers@wizards": {
       "away": "Portland Trail Blazers",
-      "commence": "2026-12-26T18:10:00Z",
+      "commence": "2026-12-26T18:11:36Z",
       "event_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
       "home": "Washington Wizards",
-      "last_update": "2026-12-26T17:09:18Z",
-      "over": -108,
-      "spread": 7.5,
-      "total": 219.5,
+      "last_update": "2026-12-26T19:53:03Z",
+      "over": -118,
+      "total": 230.5,
       "under": -112
     },
     "grizzlies@clippers": {
@@ -36,21 +48,19 @@
       "commence": "2026-12-27T03:40:00Z",
       "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
       "home": "Los Angeles Clippers",
-      "last_update": "2026-12-26T17:09:18Z",
-      "over": -110,
-      "spread": 8.5,
-      "total": 220.5,
-      "under": -110
+      "last_update": "2026-12-26T19:53:03Z",
+      "over": -114,
+      "total": 221.5,
+      "under": -106
     },
     "hornets@hawks": {
       "away": "Charlotte Hornets",
       "commence": "2026-12-26T20:40:00Z",
       "event_id": "9309de3312832381732f0c61d63dbf50",
       "home": "Atlanta Hawks",
-      "last_update": "2026-12-26T17:09:18Z",
+      "last_update": "2026-12-26T19:53:03Z",
       "over": -106,
-      "spread": 5.5,
-      "total": 212.5,
+      "total": 211.5,
       "under": -114
     },
     "pacers@jazz": {
@@ -58,42 +68,38 @@
       "commence": "2026-12-26T22:10:00Z",
       "event_id": "6d44f442ccd625d5aa74066003030039",
       "home": "Utah Jazz",
-      "last_update": "2026-12-26T17:09:18Z",
-      "over": -115,
-      "spread": 2.5,
+      "last_update": "2026-12-26T19:53:03Z",
+      "over": -106,
       "total": 232.5,
-      "under": -105
+      "under": -114
     },
     "pelicans@nets": {
       "away": "New Orleans Pelicans",
       "commence": "2026-12-26T23:10:00Z",
       "event_id": "d9c0710852c86a326f1fc450fb4c25cd",
       "home": "Brooklyn Nets",
-      "last_update": "2026-12-26T17:09:18Z",
-      "over": -106,
-      "spread": 2.5,
-      "total": 225.5,
-      "under": -114
+      "last_update": "2026-12-26T19:53:03Z",
+      "over": -110,
+      "total": 223.5,
+      "under": -110
     },
     "pistons@bulls": {
       "away": "Detroit Pistons",
       "commence": "2026-12-27T01:10:00Z",
       "event_id": "3301eda55963f5f3b07831c63daf38c8",
       "home": "Chicago Bulls",
-      "last_update": "2026-12-26T17:09:18Z",
-      "over": -105,
-      "spread": 4.5,
-      "total": 224.5,
-      "under": -115
+      "last_update": "2026-12-26T19:53:03Z",
+      "over": -108,
+      "total": 225.5,
+      "under": -112
     },
     "raptors@magic": {
       "away": "Toronto Raptors",
       "commence": "2026-12-27T00:10:00Z",
       "event_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
       "home": "Orlando Magic",
-      "last_update": "2026-12-26T17:09:18Z",
+      "last_update": "2026-12-26T19:53:03Z",
       "over": -110,
-      "spread": 3.5,
       "total": 215.5,
       "under": -110
     },
@@ -102,14 +108,13 @@
       "commence": "2026-12-27T01:10:00Z",
       "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
       "home": "Dallas Mavericks",
-      "last_update": "2026-12-26T17:09:18Z",
+      "last_update": "2026-12-26T19:53:03Z",
       "over": -110,
-      "spread": 3.5,
-      "total": 221.5,
+      "total": 220.5,
       "under": -110
     }
   },
-  "odds_calls": 1,
+  "odds_calls": 2,
   "pregame": {
     "blazers@wizards": 219.5,
     "grizzlies@clippers": 220.5,
