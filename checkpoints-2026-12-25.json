@@ -529,6 +529,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-25T19:25:54.147956-05:00",
+      "away": "Philadelphia 76ers",
+      "away_score": 111,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 396.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "21717866",
+      "hi_80": 241.66,
+      "home": "Los Angeles Lakers",
+      "home_score": 91,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-26T00:06:37Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 235.5,
+      "line_under": -122,
+      "lo_80": 225.6,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3825,
+      "p_push": 0.0,
+      "p_under": 0.6175,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 233.63,
+      "proj_regulation": 233.62,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-25"
