@@ -953,6 +953,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-26T00:48:29.456648-05:00",
+      "away": "Denver Nuggets",
+      "away_score": 103,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 410.0,
+      "expected_ot_points": 0.22,
+      "final_total": null,
+      "game_id": "21717868",
+      "hi_80": 236.24,
+      "home": "Golden State Warriors",
+      "home_score": 92,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-26T05:36:14Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 235.5,
+      "line_under": -125,
+      "lo_80": 219.63,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1216,
+      "p_push": 0.0,
+      "p_under": 0.8784,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 227.94,
+      "proj_regulation": 227.71,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-25"
