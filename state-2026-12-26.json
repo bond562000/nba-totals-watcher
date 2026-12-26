@@ -75,11 +75,11 @@
       "posted_tier": "play"
     },
     "21718357": {
-      "last_clock": 523.0,
+      "last_clock": 254.0,
       "last_period": 2
     }
   },
-  "grade_sig": "q3_2:00 n=1 MAE=6.8 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=3.3 cover=100% hit=0% pushes=0; q4_5:00 n=1 MAE=5.6 cover=100% hit=0% pushes=0; q4_6:30 n=1 MAE=8.0 cover=100% hit=0% pushes=0; q4_8:00 n=1 MAE=3.0 cover=100% hit=0% pushes=0",
+  "grade_sig": "q3_2:00 n=2 MAE=15.1 cover=50% hit=100% pushes=0; q4_2:00 n=1 MAE=3.3 cover=100% hit=0% pushes=0; q4_5:00 n=1 MAE=5.6 cover=100% hit=0% pushes=0; q4_6:30 n=1 MAE=8.0 cover=100% hit=0% pushes=0; q4_8:00 n=2 MAE=10.2 cover=50% hit=0% pushes=0",
   "last_lines": {
     "blazers@wizards": {
       "away": "Portland Trail Blazers",
