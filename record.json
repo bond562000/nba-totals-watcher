@@ -1084,6 +1084,19 @@
       "slate": "2026-12-26",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Detroit Pistons",
+      "away_nick": "Pistons",
+      "game_id": "21718361",
+      "home": "Chicago Bulls",
+      "home_nick": "Bulls",
+      "line": 228.5,
+      "posted_at": "2026-12-26T21:53:15.386705-05:00",
+      "side": "OVER",
+      "slate": "2026-12-26",
+      "source": "watcher",
+      "tier": "lean"
     }
   ],
   "confirmed": []
