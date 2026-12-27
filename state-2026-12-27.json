@@ -14,7 +14,8 @@
   "games": {
     "21718364": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_2:00"
       ],
       "decisions": [
         {
@@ -27,9 +28,9 @@
         }
       ],
       "evals": 1,
-      "last_clock": null,
+      "last_clock": 173.0,
       "last_eval_ts": 1798410338.2350814,
-      "last_period": 3
+      "last_period": 4
     }
   },
   "last_lines": {
