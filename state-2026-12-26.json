@@ -179,7 +179,8 @@
       "away": "Detroit Pistons",
       "away_nick": "Pistons",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -194,7 +195,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 631.0,
+      "last_clock": 527.0,
       "last_eval_ts": 1798339995.386494,
       "last_period": 4,
       "posted": true,
@@ -235,7 +236,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 547.0,
+      "last_clock": 472.0,
       "last_eval_ts": 1798340298.3263063,
       "last_period": 4
     }
