@@ -181,6 +181,7 @@
       "buyout_posted": true,
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -198,7 +199,7 @@
       "evals": 1,
       "home": "Chicago Bulls",
       "home_nick": "Bulls",
-      "last_clock": 314.0,
+      "last_clock": 189.0,
       "last_eval_ts": 1798339995.386494,
       "last_period": 4,
       "posted": true,
