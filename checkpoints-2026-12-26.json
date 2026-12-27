@@ -1225,6 +1225,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-26T22:17:28.956404-05:00",
+      "away": "Detroit Pistons",
+      "away_score": 100,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 344.0,
+      "expected_ot_points": 0.71,
+      "final_total": null,
+      "game_id": "21718361",
+      "hi_80": 229.65,
+      "home": "Chicago Bulls",
+      "home_score": 95,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-27T02:57:40Z",
+      "line_over": -120,
+      "line_status": "reused",
+      "line_total": 227.5,
+      "line_under": -110,
+      "lo_80": 214.8,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1811,
+      "p_push": 0.0,
+      "p_under": 0.8189,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 222.22,
+      "proj_regulation": 221.52,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-26"
