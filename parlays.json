@@ -36578,7 +36578,7 @@
           "probability": 0.875,
           "probability_label": "UNCALIBRATED",
           "recent": "9/10",
-          "result": null,
+          "result": "win",
           "season": "28/32",
           "stat": "rebounds",
           "team": "New Orleans Pelicans",
@@ -36694,7 +36694,7 @@
           "probability": 0.5877875,
           "probability_label": "UNCALIBRATED",
           "projection": 220.6,
-          "result": null,
+          "result": "win",
           "side": "UNDER"
         },
         {
