@@ -28,11 +28,12 @@
         }
       ],
       "evals": 1,
-      "last_clock": 173.0,
+      "last_clock": null,
       "last_eval_ts": 1798410338.2350814,
       "last_period": 4
     }
   },
+  "grade_sig": "q3_2:00 n=1 MAE=2.6 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=1.8 cover=100% hit=100% pushes=0",
   "last_lines": {
     "76ers@clippers": {
       "away": "Philadelphia 76ers",
