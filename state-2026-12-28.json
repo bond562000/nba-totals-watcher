@@ -1,10 +1,99 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 24,
+  "credits_used_month": 476,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "cavaliers@celtics": {
+      "away": "Cleveland Cavaliers",
+      "commence": "2026-12-29T01:10:00Z",
+      "event_id": "c8af0d9a043ca46ba977a5446546b950",
+      "home": "Boston Celtics",
+      "last_update": "2026-12-28T17:14:35Z",
+      "over": -110,
+      "spread": 10.5,
+      "total": 222.5,
+      "under": -110
+    },
+    "pelicans@raptors": {
+      "away": "New Orleans Pelicans",
+      "commence": "2026-12-29T00:40:00Z",
+      "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+      "home": "Toronto Raptors",
+      "last_update": "2026-12-28T17:14:35Z",
+      "over": -108,
+      "spread": 4.5,
+      "total": 223.5,
+      "under": -112
+    },
+    "timberwolves@nuggets": {
+      "away": "Minnesota Timberwolves",
+      "commence": "2026-12-29T03:40:00Z",
+      "event_id": "0089ab0a60332be8537d525b8b1f2d65",
+      "home": "Denver Nuggets",
+      "last_update": "2026-12-28T17:14:35Z",
+      "over": -106,
+      "spread": 5.5,
+      "total": 230.5,
+      "under": -114
+    },
+    "warriors@suns": {
+      "away": "Golden State Warriors",
+      "commence": "2026-12-29T02:10:00Z",
+      "event_id": "df23cf6e2b3e81783be2f4e3a763b484",
+      "home": "Phoenix Suns",
+      "last_update": "2026-12-28T17:14:35Z",
+      "over": -110,
+      "spread": 9.5,
+      "total": 219.5,
+      "under": -110
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "cavaliers@celtics": 222.5,
+    "pelicans@raptors": 223.5,
+    "timberwolves@nuggets": 230.5,
+    "warriors@suns": 219.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "cavaliers@celtics": {
+      "away": "Cleveland Cavaliers",
+      "event_id": "c8af0d9a043ca46ba977a5446546b950",
+      "home": "Boston Celtics",
+      "key": "cavaliers@celtics",
+      "spread": 10.5,
+      "total": 222.5
+    },
+    "pelicans@raptors": {
+      "away": "New Orleans Pelicans",
+      "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+      "home": "Toronto Raptors",
+      "key": "pelicans@raptors",
+      "spread": 4.5,
+      "total": 223.5
+    },
+    "timberwolves@nuggets": {
+      "away": "Minnesota Timberwolves",
+      "event_id": "0089ab0a60332be8537d525b8b1f2d65",
+      "home": "Denver Nuggets",
+      "key": "timberwolves@nuggets",
+      "spread": 5.5,
+      "total": 230.5
+    },
+    "warriors@suns": {
+      "away": "Golden State Warriors",
+      "event_id": "df23cf6e2b3e81783be2f4e3a763b484",
+      "home": "Phoenix Suns",
+      "key": "warriors@suns",
+      "spread": 9.5,
+      "total": 219.5
+    }
+  },
   "slate": "2026-12-28",
-  "slate_posted": false
+  "slate_posted": true
 }
