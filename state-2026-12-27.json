@@ -37,6 +37,7 @@
       "away_nick": "Wizards",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -53,7 +54,7 @@
       "evals": 1,
       "home": "Cleveland Cavaliers",
       "home_nick": "Cavaliers",
-      "last_clock": 419.0,
+      "last_clock": 336.0,
       "last_eval_ts": 1798418841.946939,
       "last_period": 4,
       "posted": true,
@@ -95,7 +96,8 @@
       "away": "Brooklyn Nets",
       "away_nick": "Nets",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -118,7 +120,7 @@
       "evals": 2,
       "home": "New York Knicks",
       "home_nick": "Knicks",
-      "last_clock": 565.0,
+      "last_clock": 516.0,
       "last_eval_ts": 1798419702.3274667,
       "last_period": 4,
       "posted": true,
@@ -159,13 +161,14 @@
         }
       ],
       "evals": 2,
-      "last_clock": 485.0,
+      "last_clock": 452.0,
       "last_eval_ts": 1798419394.5990162,
       "last_period": 4
     },
     "21718369": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -188,12 +191,12 @@
         }
       ],
       "evals": 2,
-      "last_clock": 417.0,
+      "last_clock": 298.0,
       "last_eval_ts": 1798419272.2907972,
       "last_period": 4
     },
     "21718370": {
-      "last_clock": 287.0,
+      "last_clock": 206.0,
       "last_period": 2
     },
     "21718371": {
