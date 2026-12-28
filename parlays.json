@@ -38086,7 +38086,7 @@
           "probability": 0.6406710200000004,
           "probability_label": "UNCALIBRATED",
           "projection": 226.0,
-          "result": null,
+          "result": "win",
           "side": "OVER"
         },
         {
