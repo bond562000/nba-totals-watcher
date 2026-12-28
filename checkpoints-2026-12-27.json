@@ -384,6 +384,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-27T20:03:45.148696-05:00",
+      "away": "Milwaukee Bucks",
+      "away_score": 74,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 538.0,
+      "expected_ot_points": 0.14,
+      "final_total": null,
+      "game_id": "21718368",
+      "hi_80": 209.68,
+      "home": "Orlando Magic",
+      "home_score": 88,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T01:01:21Z",
+      "line_over": -130,
+      "line_status": "reused",
+      "line_total": 205.5,
+      "line_under": -102,
+      "lo_80": 191.42,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.2435,
+      "p_push": 0.0,
+      "p_under": 0.7565,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 200.55,
+      "proj_regulation": 200.41,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-27"
