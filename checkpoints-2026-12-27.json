@@ -1224,6 +1224,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-27T20:53:51.366308-05:00",
+      "away": "Portland Trail Blazers",
+      "away_score": 54,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 187.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "21718370",
+      "hi_80": 215.23,
+      "home": "Detroit Pistons",
+      "home_score": 83,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T01:47:28Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 206.5,
+      "line_under": -114,
+      "lo_80": 190.55,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3539,
+      "p_push": 0.0,
+      "p_under": 0.6461,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 202.89,
+      "proj_regulation": 202.88,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-27"
