@@ -504,6 +504,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-27T20:05:47.415924-05:00",
+      "away": "Utah Jazz",
+      "away_score": 102,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 417.0,
+      "expected_ot_points": 0.9,
+      "final_total": null,
+      "game_id": "21718369",
+      "hi_80": 248.63,
+      "home": "Sacramento Kings",
+      "home_score": 103,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T01:01:21Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 247.5,
+      "line_under": -130,
+      "lo_80": 232.0,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.1339,
+      "p_push": 0.0,
+      "p_under": 0.8661,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 240.31,
+      "proj_regulation": 239.42,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-27"
