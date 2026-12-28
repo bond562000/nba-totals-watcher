@@ -1,10 +1,10 @@
 {
   "credits_by_feature": {
-    "live": 4,
+    "live": 5,
     "pregame": 2
   },
-  "credits_remaining": 41,
-  "credits_used_month": 459,
+  "credits_remaining": 40,
+  "credits_used_month": 460,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -51,7 +51,7 @@
       "evals": 1,
       "home": "Cleveland Cavaliers",
       "home_nick": "Cavaliers",
-      "last_clock": 682.0,
+      "last_clock": 658.0,
       "last_eval_ts": 1798418841.946939,
       "last_period": 4,
       "posted": true,
@@ -92,7 +92,19 @@
       "checkpoints": [
         "q3_2:00"
       ],
-      "last_clock": 160.0,
+      "decisions": [
+        {
+          "at": "2026-12-27T19:55:33.394549-05:00",
+          "edge": -0.7,
+          "line": 222.5,
+          "model": "possession_estimate",
+          "proj": 221.8,
+          "verdict": "PASS / NO PLAY"
+        }
+      ],
+      "evals": 1,
+      "last_clock": 127.0,
+      "last_eval_ts": 1798419333.394383,
       "last_period": 3
     },
     "21718368": {
@@ -107,6 +119,14 @@
           "model": "possession_estimate",
           "proj": 206.5,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2026-12-27T19:55:33.395152-05:00",
+          "edge": -0.9,
+          "line": 208.5,
+          "model": "pace_fallback",
+          "proj": 207.6,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
@@ -137,9 +157,9 @@
         }
       ],
       "evals": 2,
-      "last_clock": null,
+      "last_clock": 720.0,
       "last_eval_ts": 1798419272.2907972,
-      "last_period": 3
+      "last_period": 4
     },
     "21718370": {
       "last_clock": 509.0,
@@ -273,7 +293,7 @@
       "under": -102
     }
   },
-  "odds_calls": 5,
+  "odds_calls": 6,
   "pregame": {
     "76ers@clippers": 220.5,
     "blazers@pistons": 217.5,
