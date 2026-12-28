@@ -80,7 +80,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 651.0,
+      "last_clock": 599.0,
       "last_eval_ts": 1798418842.5905807,
       "last_period": 4,
       "posted": true,
@@ -116,7 +116,7 @@
       "evals": 2,
       "home": "New York Knicks",
       "home_nick": "Knicks",
-      "last_clock": 720.0,
+      "last_clock": 660.0,
       "last_eval_ts": 1798419702.3274667,
       "last_period": 4,
       "posted": true,
@@ -162,7 +162,8 @@
     },
     "21718369": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -183,7 +184,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 575.0,
+      "last_clock": 524.0,
       "last_eval_ts": 1798419272.2907972,
       "last_period": 4
     },
