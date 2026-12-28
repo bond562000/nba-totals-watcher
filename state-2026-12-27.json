@@ -88,7 +88,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 178.0,
+      "last_clock": 60.0,
       "last_eval_ts": 1798418842.5905807,
       "last_period": 4,
       "posted": true,
@@ -127,7 +127,7 @@
       "evals": 2,
       "home": "New York Knicks",
       "home_nick": "Knicks",
-      "last_clock": 262.0,
+      "last_clock": 237.0,
       "last_eval_ts": 1798419702.3274667,
       "last_period": 4,
       "posted": true,
@@ -211,15 +211,15 @@
       "last_period": 2
     },
     "21718371": {
-      "last_clock": 553.0,
+      "last_clock": 477.0,
       "last_period": 3
     },
     "21718372": {
-      "last_clock": 262.0,
+      "last_clock": 259.0,
       "last_period": 1
     }
   },
-  "grade_sig": "q3_2:00 n=2 MAE=6.7 cover=100% hit=100% pushes=0; q4_2:00 n=2 MAE=1.0 cover=100% hit=100% pushes=0; q4_5:00 n=1 MAE=3.5 cover=100% hit=0% pushes=0; q4_6:30 n=1 MAE=1.5 cover=100% hit=100% pushes=0; q4_8:00 n=1 MAE=3.1 cover=100% hit=100% pushes=0",
+  "grade_sig": "q3_2:00 n=3 MAE=4.6 cover=100% hit=100% pushes=0; q4_2:00 n=3 MAE=2.1 cover=100% hit=67% pushes=0; q4_5:00 n=2 MAE=2.1 cover=100% hit=0% pushes=0; q4_6:30 n=2 MAE=3.1 cover=100% hit=100% pushes=0; q4_8:00 n=2 MAE=3.8 cover=100% hit=100% pushes=0",
   "last_lines": {
     "76ers@clippers": {
       "away": "Philadelphia 76ers",
