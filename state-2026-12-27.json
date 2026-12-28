@@ -37,6 +37,7 @@
       "away_nick": "Wizards",
       "checkpoints": [
         "q3_2:00",
+        "q4_2:00",
         "q4_5:00",
         "q4_6:30",
         "q4_8:00"
@@ -54,7 +55,7 @@
       "evals": 1,
       "home": "Cleveland Cavaliers",
       "home_nick": "Cavaliers",
-      "last_clock": 218.0,
+      "last_clock": 163.0,
       "last_eval_ts": 1798418841.946939,
       "last_period": 4,
       "posted": true,
