@@ -1620,6 +1620,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-27T21:59:28.095886-05:00",
+      "away": "Indiana Pacers",
+      "away_score": 79,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 546.0,
+      "expected_ot_points": 0.06,
+      "final_total": null,
+      "game_id": "21718372",
+      "hi_80": 226.47,
+      "home": "Denver Nuggets",
+      "home_score": 96,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T02:55:03Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 216.5,
+      "line_under": -122,
+      "lo_80": 207.42,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5237,
+      "p_push": 0.0,
+      "p_under": 0.4763,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 216.94,
+      "proj_regulation": 216.88,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-27"
