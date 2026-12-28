@@ -784,6 +784,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-27T20:13:57.017096-05:00",
+      "away": "Charlotte Hornets",
+      "away_score": 114,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 312.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "21718366",
+      "hi_80": 241.68,
+      "home": "Miami Heat",
+      "home_score": 96,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T01:01:21Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 242.5,
+      "line_under": -114,
+      "lo_80": 227.91,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0757,
+      "p_push": 0.0,
+      "p_under": 0.9243,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 234.79,
+      "proj_regulation": 234.79,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-27"
