@@ -55,7 +55,7 @@
       "evals": 1,
       "home": "Cleveland Cavaliers",
       "home_nick": "Cavaliers",
-      "last_clock": 90.0,
+      "last_clock": null,
       "last_eval_ts": 1798418841.946939,
       "last_period": 4,
       "posted": true,
@@ -87,7 +87,7 @@
       "evals": 1,
       "home": "Miami Heat",
       "home_nick": "Heat",
-      "last_clock": 266.0,
+      "last_clock": 198.0,
       "last_eval_ts": 1798418842.5905807,
       "last_period": 4,
       "posted": true,
@@ -101,6 +101,7 @@
       "away_nick": "Nets",
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -125,7 +126,7 @@
       "evals": 2,
       "home": "New York Knicks",
       "home_nick": "Knicks",
-      "last_clock": 366.0,
+      "last_clock": 315.0,
       "last_eval_ts": 1798419702.3274667,
       "last_period": 4,
       "posted": true,
@@ -169,7 +170,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 183.0,
+      "last_clock": 150.0,
       "last_eval_ts": 1798419394.5990162,
       "last_period": 4
     },
@@ -209,11 +210,11 @@
       "last_period": 2
     },
     "21718371": {
-      "last_clock": 691.0,
+      "last_clock": 623.0,
       "last_period": 3
     },
     "21718372": {
-      "last_clock": 525.0,
+      "last_clock": 415.0,
       "last_period": 1
     }
   },
