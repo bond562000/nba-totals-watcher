@@ -1087,6 +1087,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-27T20:31:27.024960-05:00",
+      "away": "Brooklyn Nets",
+      "away_score": 102,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 153.0,
+      "expected_ot_points": 0.12,
+      "final_total": null,
+      "game_id": "21718367",
+      "hi_80": 229.82,
+      "home": "New York Knicks",
+      "home_score": 111,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T01:01:21Z",
+      "line_over": -102,
+      "line_status": "reused",
+      "line_total": 220.5,
+      "line_under": -128,
+      "lo_80": 220.0,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8753,
+      "p_push": 0.0,
+      "p_under": 0.1247,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 224.91,
+      "proj_regulation": 224.8,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-27"
