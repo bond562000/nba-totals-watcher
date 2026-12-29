@@ -10,7 +10,23 @@
     "fails": 0
   },
   "final_board_posted": true,
-  "games": {},
+  "games": {
+    "21718376": {
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 139.0,
+      "last_period": 3
+    },
+    "21718377": {
+      "last_clock": null,
+      "last_period": 2
+    },
+    "21718378": {
+      "last_clock": 501.0,
+      "last_period": 1
+    }
+  },
   "last_lines": {
     "cavaliers@celtics": {
       "away": "Cleveland Cavaliers",
