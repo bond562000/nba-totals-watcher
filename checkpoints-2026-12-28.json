@@ -477,6 +477,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-28T22:55:43.335856-05:00",
+      "away": "Golden State Warriors",
+      "away_score": 88,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 535.0,
+      "expected_ot_points": 0.45,
+      "final_total": null,
+      "game_id": "21718378",
+      "hi_80": 235.34,
+      "home": "Phoenix Suns",
+      "home_score": 96,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T17:14:35Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 219.5,
+      "line_under": -110,
+      "lo_80": 216.81,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8185,
+      "p_push": 0.0,
+      "p_under": 0.1815,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 226.08,
+      "proj_regulation": 225.62,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-28"
