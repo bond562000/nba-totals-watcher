@@ -36,11 +36,21 @@
       "checkpoints": [
         "q3_2:00"
       ],
+      "decisions": [
+        {
+          "at": "2026-12-28T22:08:14.144292-05:00",
+          "edge": 26.6,
+          "line": 222.5,
+          "model": "pace_fallback",
+          "proj": 249.1,
+          "verdict": "PASS / FALLBACK MODEL"
+        }
+      ],
       "last_clock": null,
       "last_period": 3
     },
     "21718378": {
-      "last_clock": 90.0,
+      "last_clock": null,
       "last_period": 2
     }
   },
