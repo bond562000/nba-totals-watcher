@@ -123,6 +123,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-28T21:45:55.056344-05:00",
+      "away": "New Orleans Pelicans",
+      "away_score": 77,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 337.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "21718376",
+      "hi_80": 204.38,
+      "home": "Toronto Raptors",
+      "home_score": 96,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T17:14:35Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 223.5,
+      "line_under": -112,
+      "lo_80": 189.53,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0,
+      "p_push": 0.0,
+      "p_under": 1.0,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 196.95,
+      "proj_regulation": 196.95,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-28"
