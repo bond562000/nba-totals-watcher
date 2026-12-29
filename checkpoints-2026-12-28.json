@@ -341,6 +341,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-28T22:24:25.691655-05:00",
+      "away": "Cleveland Cavaliers",
+      "away_score": 108,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 332.0,
+      "expected_ot_points": 0.13,
+      "final_total": null,
+      "game_id": "21718377",
+      "hi_80": 264.2,
+      "home": "Boston Celtics",
+      "home_score": 120,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-28T17:14:35Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 222.5,
+      "line_under": -110,
+      "lo_80": 249.22,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 1.0,
+      "p_push": 0.0,
+      "p_under": 0.0,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 256.71,
+      "proj_regulation": 256.58,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-28"
