@@ -296,6 +296,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-29T21:07:21.826761-05:00",
+      "away": "Chicago Bulls",
+      "away_score": 92,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 329.0,
+      "expected_ot_points": 0.9,
+      "final_total": null,
+      "game_id": "21718381",
+      "hi_80": 220.56,
+      "home": "Atlanta Hawks",
+      "home_score": 95,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-29T17:13:37Z",
+      "line_over": -105,
+      "line_status": "reused",
+      "line_total": 233.5,
+      "line_under": -115,
+      "lo_80": 205.29,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0003,
+      "p_push": 0.0,
+      "p_under": 0.9997,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 212.93,
+      "proj_regulation": 212.03,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-29"
