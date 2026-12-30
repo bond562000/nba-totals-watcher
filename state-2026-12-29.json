@@ -123,7 +123,7 @@
       "last_period": 4
     },
     "21718384": {
-      "last_clock": 374.0,
+      "last_clock": 362.0,
       "last_period": 3
     },
     "21718385": {
@@ -144,6 +144,14 @@
           "line": 226.5,
           "model": "pace_fallback",
           "proj": 219.8,
+          "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-29T21:49:04.562308-05:00",
+          "edge": -5.4,
+          "line": 226.5,
+          "model": "pace_fallback",
+          "proj": 221.1,
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
