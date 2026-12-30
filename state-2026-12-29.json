@@ -25,11 +25,11 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 120.0,
+      "last_clock": null,
       "last_period": 3
     },
     "21718382": {
-      "last_clock": 343.0,
+      "last_clock": 199.0,
       "last_period": 3
     },
     "21718383": {
@@ -44,21 +44,29 @@
           "model": "pace_fallback",
           "proj": 232.8,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-29T20:53:01.107056-05:00",
+          "edge": 10.8,
+          "line": 224.5,
+          "model": "pace_fallback",
+          "proj": 235.3,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 161.0,
+      "last_clock": null,
       "last_period": 3
     },
     "21718384": {
-      "last_clock": 720.0,
+      "last_clock": 544.0,
       "last_period": 2
     },
     "21718385": {
-      "last_clock": 508.0,
+      "last_clock": 418.0,
       "last_period": 2
     },
     "21718386": {
-      "last_clock": 477.0,
+      "last_clock": 369.0,
       "last_period": 2
     }
   },
