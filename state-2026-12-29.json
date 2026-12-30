@@ -74,7 +74,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 81.0,
+      "last_clock": null,
       "last_period": 4
     },
     "21718383": {
@@ -119,7 +119,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 185.0,
+      "last_clock": 109.0,
       "last_period": 4
     },
     "21718384": {
@@ -127,14 +127,15 @@
       "last_period": 2
     },
     "21718385": {
-      "last_clock": 643.0,
+      "last_clock": 531.0,
       "last_period": 3
     },
     "21718386": {
-      "last_clock": 592.0,
+      "last_clock": 467.0,
       "last_period": 3
     }
   },
+  "grade_sig": "q3_2:00 n=1 MAE=3.5 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=0.3 cover=100% hit=100% pushes=0; q4_5:00 n=1 MAE=2.8 cover=100% hit=100% pushes=0; q4_6:30 n=1 MAE=7.1 cover=100% hit=100% pushes=0; q4_8:00 n=1 MAE=6.9 cover=100% hit=100% pushes=0",
   "last_lines": {
     "76ers@kings": {
       "away": "Philadelphia 76ers",
