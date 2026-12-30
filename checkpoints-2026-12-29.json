@@ -378,6 +378,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-29T21:13:29.084810-05:00",
+      "away": "Orlando Magic",
+      "away_score": 70,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 417.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "21718382",
+      "hi_80": 196.18,
+      "home": "Charlotte Hornets",
+      "home_score": 90,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-29T17:13:37Z",
+      "line_over": -112,
+      "line_status": "reused",
+      "line_total": 203.5,
+      "line_under": -108,
+      "lo_80": 180.08,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.0072,
+      "p_push": 0.0,
+      "p_under": 0.9928,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 188.13,
+      "proj_regulation": 188.12,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-29"
