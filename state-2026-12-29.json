@@ -14,6 +14,7 @@
     "21718381": {
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -34,7 +35,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 435.0,
+      "last_clock": 413.0,
       "last_period": 4
     },
     "21718382": {
@@ -67,7 +68,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 697.0,
+      "last_clock": 650.0,
       "last_period": 4
     },
     "21718383": {
@@ -93,19 +94,19 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 534.0,
+      "last_clock": 495.0,
       "last_period": 4
     },
     "21718384": {
-      "last_clock": 399.0,
+      "last_clock": 344.0,
       "last_period": 2
     },
     "21718385": {
-      "last_clock": 226.0,
+      "last_clock": 149.0,
       "last_period": 2
     },
     "21718386": {
-      "last_clock": 101.0,
+      "last_clock": 73.0,
       "last_period": 2
     }
   },
