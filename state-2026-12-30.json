@@ -5,6 +5,7 @@
   "credits_remaining": 20,
   "credits_used_month": 480,
   "early_board_posted": true,
+  "final_board_posted": true,
   "games": {},
   "last_lines": {
     "76ers@suns": {
@@ -134,6 +135,7 @@
       "total": 217.5
     }
   },
+  "props_done": true,
   "slate": "2026-12-30",
   "slate_posted": true
 }
