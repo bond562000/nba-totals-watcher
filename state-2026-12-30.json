@@ -133,7 +133,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 395.0,
+      "last_clock": 375.0,
       "last_period": 4
     },
     "21718394": {
@@ -145,7 +145,7 @@
       "last_period": 2
     }
   },
-  "grade_sig": "q3_2:00 n=1 MAE=5.1 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=7.4 cover=0% hit=100% pushes=0; q4_5:00 n=1 MAE=6.2 cover=100% hit=100% pushes=0; q4_6:30 n=1 MAE=1.2 cover=100% hit=100% pushes=0; q4_8:00 n=1 MAE=2.8 cover=100% hit=100% pushes=0",
+  "grade_sig": "q3_2:00 n=2 MAE=9.2 cover=50% hit=50% pushes=0; q4_2:00 n=2 MAE=4.5 cover=50% hit=100% pushes=0; q4_5:00 n=2 MAE=4.1 cover=100% hit=100% pushes=0; q4_6:30 n=2 MAE=2.5 cover=100% hit=100% pushes=0; q4_8:00 n=2 MAE=4.1 cover=100% hit=50% pushes=0",
   "last_lines": {
     "76ers@suns": {
       "away": "Philadelphia 76ers",
