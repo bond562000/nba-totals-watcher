@@ -310,6 +310,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-31T16:43:26.141883-05:00",
+      "away": "LA Clippers",
+      "away_score": 76,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 183.0,
+      "expected_ot_points": 0.25,
+      "final_total": null,
+      "game_id": "21718399",
+      "hi_80": 251.66,
+      "home": "Cleveland Cavaliers",
+      "home_score": 89,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-31T17:14:15Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 229.5,
+      "line_under": -112,
+      "lo_80": 227.2,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.851,
+      "p_push": 0.0,
+      "p_under": 0.149,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 239.43,
+      "proj_regulation": 239.18,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-31"
