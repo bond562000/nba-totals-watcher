@@ -854,6 +854,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-30T23:19:47.437111-05:00",
+      "away": "New York Knicks",
+      "away_score": 93,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 509.0,
+      "expected_ot_points": 0.81,
+      "final_total": null,
+      "game_id": "21718395",
+      "hi_80": 237.08,
+      "home": "Utah Jazz",
+      "home_score": 94,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-30T17:10:37Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 225.5,
+      "line_under": -110,
+      "lo_80": 218.76,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.6326,
+      "p_push": 0.0,
+      "p_under": 0.3674,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 227.92,
+      "proj_regulation": 227.11,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-30"
