@@ -688,6 +688,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-31T17:10:52.217458-05:00",
+      "away": "Milwaukee Bucks",
+      "away_score": 106,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 138.0,
+      "expected_ot_points": 0.02,
+      "final_total": null,
+      "game_id": "21718398",
+      "hi_80": 238.95,
+      "home": "Atlanta Hawks",
+      "home_score": 117,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-31T17:14:15Z",
+      "line_over": -110,
+      "line_status": "reused",
+      "line_total": 228.5,
+      "line_under": -110,
+      "lo_80": 229.39,
+      "missing_inputs": [
+        "quarter_splits",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.9358,
+      "p_push": 0.0,
+      "p_under": 0.0642,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 234.17,
+      "proj_regulation": 234.15,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-31"
