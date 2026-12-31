@@ -43,6 +43,7 @@
     "21718392": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -94,9 +95,17 @@
           "model": "pace_fallback",
           "proj": 216.8,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-30T21:57:48.746794-05:00",
+          "edge": -2.6,
+          "line": 217.5,
+          "model": "pace_fallback",
+          "proj": 214.9,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 349.0,
+      "last_clock": 326.0,
       "last_period": 4
     },
     "21718393": {
@@ -113,11 +122,11 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": null,
-      "last_period": 3
+      "last_clock": 673.0,
+      "last_period": 4
     },
     "21718394": {
-      "last_clock": 415.0,
+      "last_clock": 339.0,
       "last_period": 2
     },
     "21718395": {
