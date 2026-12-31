@@ -26,8 +26,20 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 420.0,
+      "last_clock": 387.0,
       "last_period": 4
+    },
+    "21718398": {
+      "last_clock": 601.0,
+      "last_period": 1
+    },
+    "21718399": {
+      "last_clock": 580.0,
+      "last_period": 1
+    },
+    "21718400": {
+      "last_clock": 617.0,
+      "last_period": 1
     }
   },
   "last_lines": {
@@ -218,6 +230,7 @@
       "total": 206.5
     }
   },
+  "props_done": true,
   "slate": "2026-12-31",
   "slate_posted": true
 }
