@@ -106,7 +106,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 128.0,
+      "last_clock": null,
       "last_period": 4
     },
     "21718393": {
@@ -122,17 +122,25 @@
           "model": "pace_fallback",
           "proj": 236.7,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-30T22:07:56.386639-05:00",
+          "edge": -2.9,
+          "line": 226.5,
+          "model": "pace_fallback",
+          "proj": 223.6,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 528.0,
+      "last_clock": 440.0,
       "last_period": 4
     },
     "21718394": {
-      "last_clock": 197.0,
+      "last_clock": null,
       "last_period": 2
     },
     "21718395": {
-      "last_clock": 334.0,
+      "last_clock": 222.0,
       "last_period": 2
     }
   },
