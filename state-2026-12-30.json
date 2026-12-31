@@ -87,19 +87,22 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 545.0,
+      "last_clock": 452.0,
       "last_period": 4
     },
     "21718393": {
-      "last_clock": 304.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 171.0,
       "last_period": 3
     },
     "21718394": {
-      "last_clock": null,
-      "last_period": 1
+      "last_clock": 680.0,
+      "last_period": 2
     },
     "21718395": {
-      "last_clock": 97.0,
+      "last_clock": null,
       "last_period": 1
     }
   },
