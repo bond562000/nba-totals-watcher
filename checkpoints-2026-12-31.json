@@ -917,6 +917,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-31T18:08:53.169499-05:00",
+      "away": "Denver Nuggets",
+      "away_score": 105,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 417.0,
+      "expected_ot_points": 0.36,
+      "final_total": null,
+      "game_id": "21718401",
+      "hi_80": 243.62,
+      "home": "Minnesota Timberwolves",
+      "home_score": 96,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-31T17:14:15Z",
+      "line_over": -105,
+      "line_status": "reused",
+      "line_total": 231.5,
+      "line_under": -115,
+      "lo_80": 226.92,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.7186,
+      "p_push": 0.0,
+      "p_under": 0.2814,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 235.27,
+      "proj_regulation": 234.91,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-31"
