@@ -88,9 +88,17 @@
           "model": "pace_fallback",
           "proj": 246.1,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-31T17:01:43.627720-05:00",
+          "edge": 21.7,
+          "line": 229.5,
+          "model": "pace_fallback",
+          "proj": 251.2,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 538.0,
+      "last_clock": 481.0,
       "last_period": 4
     },
     "21718400": {
@@ -107,11 +115,11 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 665.0,
+      "last_clock": 624.0,
       "last_period": 4
     },
     "21718401": {
-      "last_clock": 303.0,
+      "last_clock": 236.0,
       "last_period": 2
     }
   },
