@@ -515,6 +515,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-30T22:08:56.974327-05:00",
+      "away": "Boston Celtics",
+      "away_score": 103,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_6:30",
+      "clock_secs": 395.0,
+      "expected_ot_points": 0.12,
+      "final_total": null,
+      "game_id": "21718393",
+      "hi_80": 231.85,
+      "home": "Chicago Bulls",
+      "home_score": 90,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-30T17:10:37Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 226.5,
+      "line_under": -114,
+      "lo_80": 215.89,
+      "missing_inputs": [
+        "recent_window_efficiency",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.3363,
+      "p_push": 0.0,
+      "p_under": 0.6637,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 223.87,
+      "proj_regulation": 223.75,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-30"
