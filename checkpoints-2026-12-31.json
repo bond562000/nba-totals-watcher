@@ -132,6 +132,48 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-31T15:16:53.021114-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 97,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 331.0,
+      "expected_ot_points": 0.13,
+      "final_total": null,
+      "game_id": "21718397",
+      "hi_80": 212.91,
+      "home": "Charlotte Hornets",
+      "home_score": 85,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-31T17:14:15Z",
+      "line_over": -106,
+      "line_status": "reused",
+      "line_total": 206.5,
+      "line_under": -114,
+      "lo_80": 198.76,
+      "missing_inputs": [
+        "recent_window_efficiency",
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4521,
+      "p_push": 0.0,
+      "p_under": 0.5479,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 205.84,
+      "proj_regulation": 205.71,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-31"
