@@ -37,7 +37,7 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 63.0,
+      "last_clock": null,
       "last_period": 4
     },
     "21718392": {
@@ -76,24 +76,33 @@
           "model": "pace_fallback",
           "proj": 217.4,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2026-12-30T21:36:34.355510-05:00",
+          "edge": 0.4,
+          "line": 217.5,
+          "model": "pace_fallback",
+          "proj": 217.9,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": 720.0,
+      "last_clock": 687.0,
       "last_period": 4
     },
     "21718393": {
-      "last_clock": 392.0,
+      "last_clock": 344.0,
       "last_period": 3
     },
     "21718394": {
-      "last_clock": 110.0,
+      "last_clock": null,
       "last_period": 1
     },
     "21718395": {
-      "last_clock": 192.0,
+      "last_clock": 148.0,
       "last_period": 1
     }
   },
+  "grade_sig": "q3_2:00 n=1 MAE=5.1 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=7.4 cover=0% hit=100% pushes=0; q4_5:00 n=1 MAE=6.2 cover=100% hit=100% pushes=0; q4_6:30 n=1 MAE=1.2 cover=100% hit=100% pushes=0; q4_8:00 n=1 MAE=2.8 cover=100% hit=100% pushes=0",
   "last_lines": {
     "76ers@suns": {
       "away": "Philadelphia 76ers",
