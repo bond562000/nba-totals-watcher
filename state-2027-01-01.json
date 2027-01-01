@@ -1,10 +1,139 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 498,
+  "credits_used_month": 2,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "76ers@bucks": {
+      "away": "Philadelphia 76ers",
+      "commence": "2027-01-02T01:10:00Z",
+      "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+      "home": "Milwaukee Bucks",
+      "last_update": "2027-01-01T17:07:52Z",
+      "over": -114,
+      "spread": 12.5,
+      "total": 229.5,
+      "under": -106
+    },
+    "celtics@jazz": {
+      "away": "Boston Celtics",
+      "commence": "2027-01-02T02:40:00Z",
+      "event_id": "1ab2241c43e97bc22420e000a1521e9e",
+      "home": "Utah Jazz",
+      "last_update": "2027-01-01T17:07:52Z",
+      "over": -110,
+      "spread": 8.5,
+      "total": 225.5,
+      "under": -110
+    },
+    "clippers@raptors": {
+      "away": "Los Angeles Clippers",
+      "commence": "2027-01-02T00:40:00Z",
+      "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+      "home": "Toronto Raptors",
+      "last_update": "2027-01-01T17:07:52Z",
+      "over": -106,
+      "spread": 9.5,
+      "total": 219.5,
+      "under": -114
+    },
+    "magic@pistons": {
+      "away": "Orlando Magic",
+      "commence": "2027-01-02T00:40:00Z",
+      "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "home": "Detroit Pistons",
+      "last_update": "2027-01-01T17:07:52Z",
+      "over": -110,
+      "spread": 7.5,
+      "total": 210.5,
+      "under": -110
+    },
+    "mavericks@rockets": {
+      "away": "Dallas Mavericks",
+      "commence": "2027-01-02T01:40:00Z",
+      "event_id": "73848306120bddb1683f27c1ce84357a",
+      "home": "Houston Rockets",
+      "last_update": "2027-01-01T17:07:52Z",
+      "over": -110,
+      "spread": 13.5,
+      "total": 219.5,
+      "under": -110
+    },
+    "spurs@wizards": {
+      "away": "San Antonio Spurs",
+      "commence": "2027-01-01T22:10:00Z",
+      "event_id": "6aaf2faa33b42f9639075b084d480ddb",
+      "home": "Washington Wizards",
+      "last_update": "2027-01-01T17:07:52Z",
+      "over": -108,
+      "spread": 12.5,
+      "total": 217.5,
+      "under": -112
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "76ers@bucks": 229.5,
+    "celtics@jazz": 225.5,
+    "clippers@raptors": 219.5,
+    "magic@pistons": 210.5,
+    "mavericks@rockets": 219.5,
+    "spurs@wizards": 217.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "76ers@bucks": {
+      "away": "Philadelphia 76ers",
+      "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+      "home": "Milwaukee Bucks",
+      "key": "76ers@bucks",
+      "spread": 12.5,
+      "total": 229.5
+    },
+    "celtics@jazz": {
+      "away": "Boston Celtics",
+      "event_id": "1ab2241c43e97bc22420e000a1521e9e",
+      "home": "Utah Jazz",
+      "key": "celtics@jazz",
+      "spread": 8.5,
+      "total": 225.5
+    },
+    "clippers@raptors": {
+      "away": "Los Angeles Clippers",
+      "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+      "home": "Toronto Raptors",
+      "key": "clippers@raptors",
+      "spread": 9.5,
+      "total": 219.5
+    },
+    "magic@pistons": {
+      "away": "Orlando Magic",
+      "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "home": "Detroit Pistons",
+      "key": "magic@pistons",
+      "spread": 7.5,
+      "total": 210.5
+    },
+    "mavericks@rockets": {
+      "away": "Dallas Mavericks",
+      "event_id": "73848306120bddb1683f27c1ce84357a",
+      "home": "Houston Rockets",
+      "key": "mavericks@rockets",
+      "spread": 13.5,
+      "total": 219.5
+    },
+    "spurs@wizards": {
+      "away": "San Antonio Spurs",
+      "event_id": "6aaf2faa33b42f9639075b084d480ddb",
+      "home": "Washington Wizards",
+      "key": "spurs@wizards",
+      "spread": 12.5,
+      "total": 217.5
+    }
+  },
   "slate": "2027-01-01",
-  "slate_posted": false
+  "slate_posted": true
 }
