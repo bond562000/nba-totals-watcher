@@ -1,0 +1,47 @@
+{
+  "calibration": "UNCALIBRATED",
+  "records": [
+    {
+      "at": "2027-01-01T18:44:32.372453-05:00",
+      "away": "San Antonio Spurs",
+      "away_score": 93,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 170.0,
+      "expected_ot_points": 0.01,
+      "final_total": null,
+      "game_id": "21718407",
+      "hi_80": 238.13,
+      "home": "Washington Wizards",
+      "home_score": 64,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2027-01-01T17:07:52Z",
+      "line_over": -108,
+      "line_status": "reused",
+      "line_total": 217.5,
+      "line_under": -112,
+      "lo_80": 214.4,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8282,
+      "p_push": 0.0,
+      "p_under": 0.1718,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 226.27,
+      "proj_regulation": 226.26,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
+    }
+  ],
+  "slate": "2027-01-01"
+}
