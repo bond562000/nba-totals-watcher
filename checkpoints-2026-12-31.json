@@ -1847,6 +1847,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-31T23:34:15.471109-05:00",
+      "away": "New York Knicks",
+      "away_score": 98,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_2:00",
+      "clock_secs": 170.0,
+      "expected_ot_points": 0.0,
+      "final_total": null,
+      "game_id": "21718406",
+      "hi_80": 234.38,
+      "home": "Phoenix Suns",
+      "home_score": 118,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-31T17:14:15Z",
+      "line_over": -105,
+      "line_status": "reused",
+      "line_total": 214.5,
+      "line_under": -115,
+      "lo_80": 224.15,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.9999,
+      "p_push": 0.0,
+      "p_under": 0.0001,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 229.26,
+      "proj_regulation": 229.26,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-31"
