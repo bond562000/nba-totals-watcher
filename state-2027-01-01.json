@@ -40,6 +40,14 @@
           "model": "pace_fallback",
           "proj": 229.2,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2027-01-01T18:51:37.230171-05:00",
+          "edge": 11.7,
+          "line": 217.5,
+          "model": "pace_fallback",
+          "proj": 229.2,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "last_clock": 720.0,
