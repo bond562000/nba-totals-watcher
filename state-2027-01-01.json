@@ -1,10 +1,11 @@
 {
   "credits_by_feature": {
+    "live": 1,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 492,
-  "credits_used_month": 8,
+  "credits_remaining": 491,
+  "credits_used_month": 9,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -48,9 +49,19 @@
           "model": "pace_fallback",
           "proj": 229.2,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2027-01-01T18:52:37.787904-05:00",
+          "edge": 2.7,
+          "line": 223.5,
+          "model": "possession_estimate",
+          "proj": 226.2,
+          "verdict": "PASS / NO PLAY"
         }
       ],
+      "evals": 1,
       "last_clock": 720.0,
+      "last_eval_ts": 1798847557.7876523,
       "last_period": 4
     }
   },
@@ -60,21 +71,19 @@
       "commence": "2027-01-02T01:10:00Z",
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
       "home": "Milwaukee Bucks",
-      "last_update": "2027-01-01T17:07:52Z",
-      "over": -114,
-      "spread": 12.5,
+      "last_update": "2027-01-01T23:52:36Z",
+      "over": -112,
       "total": 229.5,
-      "under": -106
+      "under": -108
     },
     "celtics@jazz": {
       "away": "Boston Celtics",
       "commence": "2027-01-02T02:40:00Z",
       "event_id": "1ab2241c43e97bc22420e000a1521e9e",
       "home": "Utah Jazz",
-      "last_update": "2027-01-01T17:07:52Z",
+      "last_update": "2027-01-01T23:52:36Z",
       "over": -110,
-      "spread": 8.5,
-      "total": 225.5,
+      "total": 223.5,
       "under": -110
     },
     "clippers@raptors": {
@@ -82,47 +91,63 @@
       "commence": "2027-01-02T00:40:00Z",
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
       "home": "Toronto Raptors",
-      "last_update": "2027-01-01T17:07:52Z",
-      "over": -106,
-      "spread": 9.5,
-      "total": 219.5,
-      "under": -114
+      "last_update": "2027-01-01T23:52:36Z",
+      "over": -112,
+      "total": 218.5,
+      "under": -108
+    },
+    "lakers@bulls": {
+      "away": "Los Angeles Lakers",
+      "commence": "2027-01-03T01:10:00Z",
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "last_update": "2027-01-01T23:52:36Z",
+      "over": -105,
+      "total": 232.5,
+      "under": -115
     },
     "magic@pistons": {
       "away": "Orlando Magic",
       "commence": "2027-01-02T00:40:00Z",
       "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
       "home": "Detroit Pistons",
-      "last_update": "2027-01-01T17:07:52Z",
-      "over": -110,
-      "spread": 7.5,
-      "total": 210.5,
-      "under": -110
+      "last_update": "2027-01-01T23:52:36Z",
+      "over": -105,
+      "total": 213.5,
+      "under": -115
     },
     "mavericks@rockets": {
       "away": "Dallas Mavericks",
       "commence": "2027-01-02T01:40:00Z",
       "event_id": "73848306120bddb1683f27c1ce84357a",
       "home": "Houston Rockets",
-      "last_update": "2027-01-01T17:07:52Z",
+      "last_update": "2027-01-01T23:52:36Z",
       "over": -110,
-      "spread": 13.5,
       "total": 219.5,
       "under": -110
     },
     "spurs@wizards": {
       "away": "San Antonio Spurs",
-      "commence": "2027-01-01T22:10:00Z",
+      "commence": "2027-01-01T22:12:00Z",
       "event_id": "6aaf2faa33b42f9639075b084d480ddb",
       "home": "Washington Wizards",
-      "last_update": "2027-01-01T17:07:52Z",
-      "over": -108,
-      "spread": 12.5,
-      "total": 217.5,
+      "last_update": "2027-01-01T23:52:36Z",
+      "over": -118,
+      "total": 223.5,
       "under": -112
+    },
+    "timberwolves@pacers": {
+      "away": "Minnesota Timberwolves",
+      "commence": "2027-01-03T00:10:00Z",
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "last_update": "2027-01-01T23:52:36Z",
+      "over": -110,
+      "total": 226.5,
+      "under": -110
     }
   },
-  "odds_calls": 3,
+  "odds_calls": 4,
   "pregame": {
     "76ers@bucks": 229.5,
     "celtics@jazz": 225.5,
