@@ -1085,6 +1085,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2026-12-31T20:02:24.942023-05:00",
+      "away": "Brooklyn Nets",
+      "away_score": 104,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 545.0,
+      "expected_ot_points": 0.05,
+      "final_total": null,
+      "game_id": "21718402",
+      "hi_80": 243.4,
+      "home": "Sacramento Kings",
+      "home_score": 86,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2026-12-31T17:14:15Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 224.5,
+      "line_under": -106,
+      "lo_80": 224.36,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.8965,
+      "p_push": 0.0,
+      "p_under": 0.1035,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 233.88,
+      "proj_regulation": 233.83,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2026-12-31"

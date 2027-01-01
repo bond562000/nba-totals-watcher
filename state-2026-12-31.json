@@ -157,7 +157,8 @@
     },
     "21718402": {
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -169,8 +170,8 @@
           "verdict": "PASS / FALLBACK MODEL"
         }
       ],
-      "last_clock": null,
-      "last_period": 3
+      "last_clock": 545.0,
+      "last_period": 4
     }
   },
   "grade_sig": "q3_2:00 n=4 MAE=13.3 cover=50% hit=100% pushes=0; q4_2:00 n=5 MAE=3.7 cover=60% hit=80% pushes=0; q4_5:00 n=5 MAE=4.9 cover=80% hit=80% pushes=0; q4_6:30 n=5 MAE=6.1 cover=80% hit=80% pushes=0; q4_8:00 n=5 MAE=8.8 cover=60% hit=80% pushes=0",
