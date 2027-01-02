@@ -880,6 +880,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2027-01-01T22:30:15.157022-05:00",
+      "away": "Dallas Mavericks",
+      "away_score": 99,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 537.0,
+      "expected_ot_points": 0.03,
+      "final_total": null,
+      "game_id": "21718411",
+      "hi_80": 229.2,
+      "home": "Houston Rockets",
+      "home_score": 80,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2027-01-02T03:25:44Z",
+      "line_over": 100,
+      "line_status": "reused",
+      "line_total": 219.5,
+      "line_under": -132,
+      "lo_80": 210.82,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.5284,
+      "p_push": 0.0,
+      "p_under": 0.4716,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 220.01,
+      "proj_regulation": 219.98,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2027-01-01"
