@@ -254,7 +254,8 @@
       "away": "Boston Celtics",
       "away_nick": "Celtics",
       "checkpoints": [
-        "q3_2:00"
+        "q3_2:00",
+        "q4_8:00"
       ],
       "decisions": [
         {
@@ -269,7 +270,7 @@
       "evals": 1,
       "home": "Utah Jazz",
       "home_nick": "Jazz",
-      "last_clock": 663.0,
+      "last_clock": 533.0,
       "last_eval_ts": 1798863773.1624725,
       "last_period": 4,
       "posted": true,
