@@ -81,6 +81,7 @@
       "away_nick": "Magic",
       "checkpoints": [
         "q3_2:00",
+        "q4_6:30",
         "q4_8:00"
       ],
       "decisions": [
@@ -96,7 +97,7 @@
       "evals": 1,
       "home": "Detroit Pistons",
       "home_nick": "Pistons",
-      "last_clock": 474.0,
+      "last_clock": 422.0,
       "last_eval_ts": 1798856634.7712843,
       "last_period": 4,
       "posted": true,
