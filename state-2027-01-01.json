@@ -1,11 +1,11 @@
 {
   "credits_by_feature": {
-    "live": 4,
+    "live": 5,
     "pregame": 2,
     "props": 6
   },
-  "credits_remaining": 488,
-  "credits_used_month": 12,
+  "credits_remaining": 487,
+  "credits_used_month": 13,
   "early_board_posted": true,
   "espn": {
     "backoff_until": 0,
@@ -95,7 +95,7 @@
       "evals": 1,
       "home": "Detroit Pistons",
       "home_nick": "Pistons",
-      "last_clock": 61.0,
+      "last_clock": null,
       "last_eval_ts": 1798856634.7712843,
       "last_period": 3,
       "posted": true,
@@ -140,19 +140,27 @@
           "model": "pace_fallback",
           "proj": 214.4,
           "verdict": "PASS / FALLBACK MODEL"
+        },
+        {
+          "at": "2027-01-01T21:29:02.065937-05:00",
+          "edge": -3.9,
+          "line": 215.5,
+          "model": "possession_estimate",
+          "proj": 211.6,
+          "verdict": "PASS / NO PLAY"
         }
       ],
-      "evals": 1,
-      "last_clock": 720.0,
-      "last_eval_ts": 1798856206.16827,
+      "evals": 2,
+      "last_clock": 714.0,
+      "last_eval_ts": 1798856942.065701,
       "last_period": 4
     },
     "21718410": {
-      "last_clock": 558.0,
+      "last_clock": 519.0,
       "last_period": 3
     },
     "21718411": {
-      "last_clock": 348.0,
+      "last_clock": 338.0,
       "last_period": 2
     }
   },
@@ -163,17 +171,17 @@
       "commence": "2027-01-02T01:11:00Z",
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
       "home": "Milwaukee Bucks",
-      "last_update": "2027-01-02T02:23:30Z",
-      "over": -108,
-      "total": 214.5,
-      "under": -122
+      "last_update": "2027-01-02T02:28:56Z",
+      "over": -118,
+      "total": 212.5,
+      "under": -112
     },
     "cavaliers@hornets": {
       "away": "Cleveland Cavaliers",
       "commence": "2027-01-02T18:10:00Z",
       "event_id": "52c3d3c0342683f1f7798a376a252ea6",
       "home": "Charlotte Hornets",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -110,
       "total": 219.5,
       "under": -110
@@ -183,7 +191,7 @@
       "commence": "2027-01-02T02:40:00Z",
       "event_id": "1ab2241c43e97bc22420e000a1521e9e",
       "home": "Utah Jazz",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -110,
       "total": 224.5,
       "under": -110
@@ -193,17 +201,17 @@
       "commence": "2027-01-02T00:42:00Z",
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
       "home": "Toronto Raptors",
-      "last_update": "2027-01-02T02:23:30Z",
-      "over": -118,
-      "total": 216.5,
-      "under": -112
+      "last_update": "2027-01-02T02:28:56Z",
+      "over": -114,
+      "total": 215.5,
+      "under": -114
     },
     "heat@pelicans": {
       "away": "Miami Heat",
       "commence": "2027-01-03T00:10:00Z",
       "event_id": "96a3741b1258a8a7e316ccab01eeb271",
       "home": "New Orleans Pelicans",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -105,
       "total": 232.5,
       "under": -115
@@ -213,7 +221,7 @@
       "commence": "2027-01-03T02:10:00Z",
       "event_id": "4689bc57e22f0b88c6634d587940099d",
       "home": "Phoenix Suns",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -110,
       "total": 224.5,
       "under": -110
@@ -223,7 +231,7 @@
       "commence": "2027-01-02T22:10:00Z",
       "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
       "home": "Denver Nuggets",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -106,
       "total": 225.5,
       "under": -114
@@ -233,7 +241,7 @@
       "commence": "2027-01-03T01:10:00Z",
       "event_id": "9d23a2619260a71988e5161681c994de",
       "home": "Chicago Bulls",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -105,
       "total": 232.5,
       "under": -115
@@ -243,27 +251,27 @@
       "commence": "2027-01-02T00:41:00Z",
       "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
       "home": "Detroit Pistons",
-      "last_update": "2027-01-02T02:23:30Z",
-      "over": -112,
-      "total": 233.5,
-      "under": -118
+      "last_update": "2027-01-02T02:28:56Z",
+      "over": -132,
+      "total": 234.5,
+      "under": 100
     },
     "mavericks@rockets": {
       "away": "Dallas Mavericks",
       "commence": "2027-01-02T01:41:00Z",
       "event_id": "73848306120bddb1683f27c1ce84357a",
       "home": "Houston Rockets",
-      "last_update": "2027-01-02T02:23:30Z",
-      "over": -110,
-      "total": 211.5,
-      "under": -120
+      "last_update": "2027-01-02T02:28:56Z",
+      "over": -108,
+      "total": 216.5,
+      "under": -122
     },
     "nets@warriors": {
       "away": "Brooklyn Nets",
       "commence": "2027-01-03T01:40:00Z",
       "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
       "home": "Golden State Warriors",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -110,
       "total": 225.5,
       "under": -110
@@ -283,13 +291,13 @@
       "commence": "2027-01-03T00:10:00Z",
       "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
       "home": "Indiana Pacers",
-      "last_update": "2027-01-02T02:23:30Z",
+      "last_update": "2027-01-02T02:28:56Z",
       "over": -110,
       "total": 226.5,
       "under": -110
     }
   },
-  "odds_calls": 7,
+  "odds_calls": 8,
   "pregame": {
     "76ers@bucks": 229.5,
     "celtics@jazz": 225.5,
