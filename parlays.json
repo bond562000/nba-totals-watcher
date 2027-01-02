@@ -44213,7 +44213,7 @@
           "probability": 0.9444444444444444,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "loss",
           "season": "17/18",
           "stat": "rebounds",
           "team": "Utah Jazz",
@@ -44221,7 +44221,7 @@
         }
       ],
       "probability_label": "UNCALIBRATED",
-      "result": null,
+      "result": "loss",
       "same_game": true,
       "slate": "2027-01-01"
     },
@@ -44625,7 +44625,7 @@
           "probability": 0.9,
           "probability_label": "UNCALIBRATED",
           "recent": "9/10",
-          "result": null,
+          "result": "win",
           "season": "30/33",
           "stat": "points",
           "team": "Utah Jazz",
@@ -44643,7 +44643,7 @@
           "probability": 0.9,
           "probability_label": "UNCALIBRATED",
           "recent": "9/10",
-          "result": null,
+          "result": "win",
           "season": "30/33",
           "stat": "assists",
           "team": "Utah Jazz",
@@ -44705,7 +44705,7 @@
         }
       ],
       "probability_label": "UNCALIBRATED",
-      "result": null,
+      "result": "win",
       "same_game": true,
       "slate": "2027-01-01"
     },
