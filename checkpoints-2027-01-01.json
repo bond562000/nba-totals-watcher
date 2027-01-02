@@ -1046,6 +1046,47 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2027-01-01T23:19:51.581547-05:00",
+      "away": "Boston Celtics",
+      "away_score": 92,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q3_2:00",
+      "clock_secs": 178.0,
+      "expected_ot_points": 0.4,
+      "final_total": null,
+      "game_id": "21718412",
+      "hi_80": 263.92,
+      "home": "Utah Jazz",
+      "home_score": 83,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2027-01-02T03:25:44Z",
+      "line_over": -118,
+      "line_status": "reused",
+      "line_total": 236.5,
+      "line_under": -112,
+      "lo_80": 239.39,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "OVER",
+      "p_over": 0.9433,
+      "p_push": 0.0,
+      "p_under": 0.0567,
+      "period": 3,
+      "prob_label": "UNCALIBRATED",
+      "proj": 251.65,
+      "proj_regulation": 251.25,
+      "quality_issues": [
+        "line_stale",
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2027-01-01"
