@@ -287,6 +287,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2027-01-01T21:34:09.865253-05:00",
+      "away": "LA Clippers",
+      "away_score": 79,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_8:00",
+      "clock_secs": 529.0,
+      "expected_ot_points": 0.08,
+      "final_total": null,
+      "game_id": "21718409",
+      "hi_80": 223.19,
+      "home": "Toronto Raptors",
+      "home_score": 95,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2027-01-02T02:28:56Z",
+      "line_over": -114,
+      "line_status": "reused",
+      "line_total": 215.5,
+      "line_under": -114,
+      "lo_80": 204.47,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4098,
+      "p_push": 0.0,
+      "p_under": 0.5902,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 213.83,
+      "proj_regulation": 213.75,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2027-01-01"
