@@ -1169,6 +1169,19 @@
       "slate": "2027-01-01",
       "source": "watcher",
       "tier": "play"
+    },
+    {
+      "away": "Boston Celtics",
+      "away_nick": "Celtics",
+      "game_id": "21718412",
+      "home": "Utah Jazz",
+      "home_nick": "Jazz",
+      "line": 246.5,
+      "posted_at": "2027-01-01T23:22:53.162713-05:00",
+      "side": "OVER",
+      "slate": "2027-01-01",
+      "source": "watcher",
+      "tier": "play"
     }
   ],
   "confirmed": []
