@@ -44177,7 +44177,7 @@
           "probability": 0.9666666666666667,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "29/30",
           "stat": "points",
           "team": "Houston Rockets",
@@ -44262,7 +44262,7 @@
           "probability": 0.9375,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "30/32",
           "stat": "points",
           "team": "Houston Rockets",
@@ -44280,7 +44280,7 @@
           "probability": 0.9354838709677419,
           "probability_label": "UNCALIBRATED",
           "recent": "10/10",
-          "result": null,
+          "result": "win",
           "season": "29/31",
           "stat": "rebounds",
           "team": "Houston Rockets",
@@ -44558,7 +44558,7 @@
           "probability": 0.9,
           "probability_label": "UNCALIBRATED",
           "recent": "9/10",
-          "result": null,
+          "result": "win",
           "season": "28/30",
           "stat": "rebounds",
           "team": "Houston Rockets",
@@ -44576,7 +44576,7 @@
           "probability": 0.9,
           "probability_label": "UNCALIBRATED",
           "recent": "9/10",
-          "result": null,
+          "result": "win",
           "season": "30/32",
           "stat": "rebounds",
           "team": "Houston Rockets",
@@ -44729,7 +44729,7 @@
           "probability": 0.6253841360000002,
           "probability_label": "UNCALIBRATED",
           "projection": 226.3,
-          "result": null,
+          "result": "loss",
           "side": "OVER"
         },
         {
@@ -44782,7 +44782,7 @@
         }
       ],
       "probability_label": "UNCALIBRATED",
-      "result": null,
+      "result": "loss",
       "same_game": false,
       "slate": "2027-01-01"
     }
