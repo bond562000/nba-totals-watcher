@@ -75,6 +75,25 @@
       "last_clock": null,
       "last_eval_ts": 1798848407.900181,
       "last_period": 4
+    },
+    "21718408": {
+      "last_clock": 317.0,
+      "last_period": 3
+    },
+    "21718409": {
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 147.0,
+      "last_period": 3
+    },
+    "21718410": {
+      "last_clock": null,
+      "last_period": 2
+    },
+    "21718411": {
+      "last_clock": 698.0,
+      "last_period": 2
     }
   },
   "grade_sig": "q3_2:00 n=1 MAE=5.3 cover=100% hit=100% pushes=0; q4_2:00 n=1 MAE=0.7 cover=100% hit=100% pushes=0; q4_5:00 n=1 MAE=0.7 cover=100% hit=100% pushes=0; q4_6:30 n=1 MAE=5.8 cover=100% hit=100% pushes=0; q4_8:00 n=1 MAE=8.8 cover=100% hit=0% pushes=0",
