@@ -95,7 +95,7 @@
       "evals": 1,
       "home": "Detroit Pistons",
       "home_nick": "Pistons",
-      "last_clock": 140.0,
+      "last_clock": 75.0,
       "last_eval_ts": 1798856634.7712843,
       "last_period": 3,
       "posted": true,
@@ -116,6 +116,14 @@
           "model": "possession_estimate",
           "proj": 218.4,
           "verdict": "PASS / NO PLAY"
+        },
+        {
+          "at": "2027-01-01T21:25:57.968926-05:00",
+          "edge": -1.6,
+          "line": 216.5,
+          "model": "pace_fallback",
+          "proj": 214.9,
+          "verdict": "PASS / FALLBACK MODEL"
         }
       ],
       "evals": 1,
@@ -124,8 +132,8 @@
       "last_period": 3
     },
     "21718410": {
-      "last_clock": null,
-      "last_period": 2
+      "last_clock": 660.0,
+      "last_period": 3
     },
     "21718411": {
       "last_clock": 415.0,
