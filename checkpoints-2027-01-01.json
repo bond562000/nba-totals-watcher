@@ -753,6 +753,46 @@
       ],
       "settlement": "full_game_including_ot",
       "timing": "on_time"
+    },
+    {
+      "at": "2027-01-01T22:07:53.359662-05:00",
+      "away": "Philadelphia 76ers",
+      "away_score": 96,
+      "calibration": "UNCALIBRATED",
+      "checkpoint": "q4_5:00",
+      "clock_secs": 316.0,
+      "expected_ot_points": 0.82,
+      "final_total": null,
+      "game_id": "21718410",
+      "hi_80": 219.34,
+      "home": "Milwaukee Bucks",
+      "home_score": 92,
+      "interval_label": "UNCALIBRATED",
+      "line_last_update": "2027-01-02T03:02:29Z",
+      "line_over": -138,
+      "line_status": "reused",
+      "line_total": 213.5,
+      "line_under": 104,
+      "lo_80": 205.43,
+      "missing_inputs": [
+        "possession_arrow",
+        "timeouts_remaining",
+        "season_team_ratings"
+      ],
+      "model": "possession_estimate",
+      "model_side": "UNDER",
+      "p_over": 0.4188,
+      "p_push": 0.0,
+      "p_under": 0.5812,
+      "period": 4,
+      "prob_label": "UNCALIBRATED",
+      "proj": 212.39,
+      "proj_regulation": 211.57,
+      "quality_issues": [
+        "lineup_not_live"
+      ],
+      "settlement": "full_game_including_ot",
+      "timing": "on_time"
     }
   ],
   "slate": "2027-01-01"
