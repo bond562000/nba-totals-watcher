@@ -77,7 +77,10 @@
       "last_period": 4
     },
     "21718408": {
-      "last_clock": 284.0,
+      "checkpoints": [
+        "q3_2:00"
+      ],
+      "last_clock": 157.0,
       "last_period": 3
     },
     "21718409": {
@@ -95,7 +98,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 141.0,
+      "last_clock": 88.0,
       "last_eval_ts": 1798856206.16827,
       "last_period": 3
     },
@@ -104,7 +107,7 @@
       "last_period": 2
     },
     "21718411": {
-      "last_clock": 689.0,
+      "last_clock": 602.0,
       "last_period": 2
     }
   },
