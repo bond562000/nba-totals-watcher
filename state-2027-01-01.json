@@ -97,7 +97,7 @@
       "evals": 1,
       "home": "Detroit Pistons",
       "home_nick": "Pistons",
-      "last_clock": 422.0,
+      "last_clock": 376.0,
       "last_eval_ts": 1798856634.7712843,
       "last_period": 4,
       "posted": true,
@@ -109,6 +109,7 @@
     "21718409": {
       "checkpoints": [
         "q3_2:00",
+        "q4_5:00",
         "q4_6:30",
         "q4_8:00"
       ],
@@ -155,7 +156,7 @@
         }
       ],
       "evals": 2,
-      "last_clock": 421.0,
+      "last_clock": 317.0,
       "last_eval_ts": 1798856942.065701,
       "last_period": 4
     },
@@ -174,7 +175,7 @@
         }
       ],
       "evals": 1,
-      "last_clock": 170.0,
+      "last_clock": 93.0,
       "last_eval_ts": 1798857863.3032665,
       "last_period": 3
     },
@@ -183,7 +184,7 @@
       "last_period": 2
     },
     "21718412": {
-      "last_clock": 617.0,
+      "last_clock": 569.0,
       "last_period": 1
     }
   },
