@@ -1,10 +1,219 @@
 {
-  "credits_remaining": null,
+  "credits_by_feature": {
+    "pregame": 2
+  },
+  "credits_remaining": 480,
+  "credits_used_month": 20,
   "early_board_posted": true,
   "games": {},
-  "odds_calls": 0,
-  "pregame": {},
-  "pregame_done": false,
+  "last_lines": {
+    "cavaliers@hornets": {
+      "away": "Cleveland Cavaliers",
+      "commence": "2027-01-02T18:10:00Z",
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "home": "Charlotte Hornets",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -114,
+      "spread": 2.5,
+      "total": 216.5,
+      "under": -106
+    },
+    "celtics@blazers": {
+      "away": "Boston Celtics",
+      "commence": "2027-01-03T03:10:00Z",
+      "event_id": "ed918300f9d1e14479a4abc1524783f5",
+      "home": "Portland Trail Blazers",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -114,
+      "spread": 1.5,
+      "total": 222.5,
+      "under": -106
+    },
+    "heat@pelicans": {
+      "away": "Miami Heat",
+      "commence": "2027-01-03T00:10:00Z",
+      "event_id": "96a3741b1258a8a7e316ccab01eeb271",
+      "home": "New Orleans Pelicans",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -114,
+      "spread": 6.5,
+      "total": 230.5,
+      "under": -106
+    },
+    "jazz@thunder": {
+      "away": "Utah Jazz",
+      "commence": "2027-01-03T01:10:00Z",
+      "event_id": "1e7f8e612c3e7710a92ac41b14e3b051",
+      "home": "Oklahoma City Thunder",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -114,
+      "spread": 11.5,
+      "total": 228.5,
+      "under": -106
+    },
+    "kings@suns": {
+      "away": "Sacramento Kings",
+      "commence": "2027-01-03T02:10:00Z",
+      "event_id": "4689bc57e22f0b88c6634d587940099d",
+      "home": "Phoenix Suns",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -110,
+      "spread": 13.5,
+      "total": 225.5,
+      "under": -110
+    },
+    "knicks@nuggets": {
+      "away": "New York Knicks",
+      "commence": "2027-01-02T22:10:00Z",
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "home": "Denver Nuggets",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -106,
+      "spread": 4.5,
+      "total": 226.5,
+      "under": -114
+    },
+    "lakers@bulls": {
+      "away": "Los Angeles Lakers",
+      "commence": "2027-01-03T01:10:00Z",
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -106,
+      "spread": 7.5,
+      "total": 231.5,
+      "under": -114
+    },
+    "mavericks@hawks": {
+      "away": "Dallas Mavericks",
+      "commence": "2027-01-03T00:40:00Z",
+      "event_id": "024295dee1d8fc6528906b7700f1d87a",
+      "home": "Atlanta Hawks",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -115,
+      "spread": 6.5,
+      "total": 224.5,
+      "under": -105
+    },
+    "nets@warriors": {
+      "away": "Brooklyn Nets",
+      "commence": "2027-01-03T01:40:00Z",
+      "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "home": "Golden State Warriors",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -106,
+      "spread": 7.5,
+      "total": 227.5,
+      "under": -114
+    },
+    "timberwolves@pacers": {
+      "away": "Minnesota Timberwolves",
+      "commence": "2027-01-03T00:10:00Z",
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "last_update": "2027-01-02T17:10:20Z",
+      "over": -115,
+      "spread": 2.5,
+      "total": 226.5,
+      "under": -105
+    }
+  },
+  "odds_calls": 1,
+  "pregame": {
+    "cavaliers@hornets": 216.5,
+    "celtics@blazers": 222.5,
+    "heat@pelicans": 230.5,
+    "jazz@thunder": 228.5,
+    "kings@suns": 225.5,
+    "knicks@nuggets": 226.5,
+    "lakers@bulls": 231.5,
+    "mavericks@hawks": 224.5,
+    "nets@warriors": 227.5,
+    "timberwolves@pacers": 226.5
+  },
+  "pregame_done": true,
+  "pregame_meta": {
+    "cavaliers@hornets": {
+      "away": "Cleveland Cavaliers",
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "home": "Charlotte Hornets",
+      "key": "cavaliers@hornets",
+      "spread": 2.5,
+      "total": 216.5
+    },
+    "celtics@blazers": {
+      "away": "Boston Celtics",
+      "event_id": "ed918300f9d1e14479a4abc1524783f5",
+      "home": "Portland Trail Blazers",
+      "key": "celtics@blazers",
+      "spread": 1.5,
+      "total": 222.5
+    },
+    "heat@pelicans": {
+      "away": "Miami Heat",
+      "event_id": "96a3741b1258a8a7e316ccab01eeb271",
+      "home": "New Orleans Pelicans",
+      "key": "heat@pelicans",
+      "spread": 6.5,
+      "total": 230.5
+    },
+    "jazz@thunder": {
+      "away": "Utah Jazz",
+      "event_id": "1e7f8e612c3e7710a92ac41b14e3b051",
+      "home": "Oklahoma City Thunder",
+      "key": "jazz@thunder",
+      "spread": 11.5,
+      "total": 228.5
+    },
+    "kings@suns": {
+      "away": "Sacramento Kings",
+      "event_id": "4689bc57e22f0b88c6634d587940099d",
+      "home": "Phoenix Suns",
+      "key": "kings@suns",
+      "spread": 13.5,
+      "total": 225.5
+    },
+    "knicks@nuggets": {
+      "away": "New York Knicks",
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "home": "Denver Nuggets",
+      "key": "knicks@nuggets",
+      "spread": 4.5,
+      "total": 226.5
+    },
+    "lakers@bulls": {
+      "away": "Los Angeles Lakers",
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "key": "lakers@bulls",
+      "spread": 7.5,
+      "total": 231.5
+    },
+    "mavericks@hawks": {
+      "away": "Dallas Mavericks",
+      "event_id": "024295dee1d8fc6528906b7700f1d87a",
+      "home": "Atlanta Hawks",
+      "key": "mavericks@hawks",
+      "spread": 6.5,
+      "total": 224.5
+    },
+    "nets@warriors": {
+      "away": "Brooklyn Nets",
+      "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "home": "Golden State Warriors",
+      "key": "nets@warriors",
+      "spread": 7.5,
+      "total": 227.5
+    },
+    "timberwolves@pacers": {
+      "away": "Minnesota Timberwolves",
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "key": "timberwolves@pacers",
+      "spread": 2.5,
+      "total": 226.5
+    }
+  },
   "slate": "2027-01-02",
-  "slate_posted": false
+  "slate_posted": true
 }
